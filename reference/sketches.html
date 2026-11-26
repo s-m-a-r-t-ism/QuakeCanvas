@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Quake Canvas: approved sketches (fake data)</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:900px;margin:2rem auto;padding:0 1rem;color:#222;background:#fafafa}
+canvas{width:100%;display:block;border-radius:8px}
+p{font-size:14px;color:#555;margin:6px 0 28px}
+h2{font-size:16px;font-weight:500;margin:0 0 8px}
+</style>
+</head>
+<body>
+<!-- Reference only. Fake data: 140 quakes along nothing in particular. Real implementation uses USGS data, M>=2.5. -->
+<p><button id="re">Another fake day</button></p>
+<h2>Suminagashi (default, light)</h2>
+<canvas id="c2"></canvas>
+<p>Each quake is an ink drop on water, in time order; later drops push earlier ink aside. Colour = depth, size = magnitude, largest in vermilion. Angle = time of day, distance from centre = depth.</p>
+<h2>Helicorder (alternate, dark)</h2>
+<canvas id="c3"></canvas>
+<p>24 rows, one per UTC hour. Each quake is a wave packet at its minute; the S-wave arrives later the deeper the quake. Row with the day's largest quake in red.</p>
+<script>
+const W=680,H=400,dpr=Math.min(2,window.devicePixelRatio||1);
+function rng(s){return()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function setup(id){const c=document.getElementById(id);c.width=W*dpr;c.height=H*dpr;c.style.aspectRatio=W+'/'+H;const x=c.getContext('2d');x.setTransform(dpr,0,0,dpr,0,0);return x}
+// Fake day: t in hours (0-24), M magnitude, d depth km, j/k jitter in [0,1)
+function day(seed){const r=rng(seed),Q=[];for(let i=0;i<140;i++){const u=r();Q.push({t:r()*24,M:Math.min(5.3,2.5-Math.log10(r()+1e-4)*0.85),d:u<.7?3+r()*60:u<.9?70+r()*230:300+r()*380,px:r(),py:r(),s:r()<.5?-1:1,j:r()})}
+Q[0].M=6+r()*1.3;Q[1].M=5+r()*.7;Q[2].M=4.8+r()*.5;Q.sort((a,b)=>a.t-b.t);const big=Q.reduce((a,b)=>b.M>a.M?b:a);return{Q,r,big}}
+function grain(ctx,r,n,c){for(let i=0;i<n;i++){ctx.fillStyle=`rgba(${c},${r()*.07})`;ctx.fillRect(r()*W,r()*H,1,1)}}
+
+function suminagashi(D){
+  const ctx=setup('c2'),{Q,big}=D,bg='#eee6d4';
+  ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);
+  const polys=[];
+  function drop(cx,cy,rad,col){
+    const r2=rad*rad;
+    for(const p of polys){
+      const a=p.pts;
+      for(let i=0;i<a.length;i+=2){
+        const dx=a[i]-cx,dy=a[i+1]-cy,f=Math.sqrt(1+r2/(dx*dx+dy*dy+1e-6));
+        a[i]=cx+dx*f;a[i+1]=cy+dy*f;
+      }
+      if(a.length<3000){ // refine: insert midpoints on long edges
+        const o=[],n=a.length;
+        for(let i=0;i<n;i+=2){const x=a[i],y=a[i+1],x2=a[(i+2)%n],y2=a[(i+3)%n];o.push(x,y);if((x2-x)**2+(y2-y)**2>9)o.push((x+x2)/2,(y+y2)/2)}
+        p.pts=o;
+      }
+    }
+    const n=Math.max(36,Math.round(rad*3)),pts=[];
+    for(let i=0;i<n;i++){const t=i/n*6.2832;pts.push(cx+Math.cos(t)*rad,cy+Math.sin(t)*rad)}
+    polys.push({pts,col});
+  }
+  for(const q of Q){
+    const th=q.t/24*6.2832-1.5708;
+    const R=25+Math.sqrt(q.d/680)*H*.5+q.j*25;
+    const cx=W/2+Math.cos(th)*R*1.35, cy=H/2+Math.sin(th)*R*.8;
+    const rad=3.5*Math.pow(1.6,q.M-2.5);
+    const col=q===big?'#b8432c':q.d<70?'#18181d':q.d<300?'#27385f':'#b98b3d';
+    drop(cx,cy,rad,col);   // ink
+    drop(cx,cy,rad*.6,bg); // clear water -> ring
+  }
+  for(const p of polys){const a=p.pts;ctx.beginPath();ctx.moveTo(a[0],a[1]);for(let i=2;i<a.length;i+=2)ctx.lineTo(a[i],a[i+1]);ctx.closePath();ctx.fillStyle=p.col;ctx.fill()}
+  grain(ctx,D.r,3000,'60,40,20');
+}
+
+function helicorder(D){
+  const ctx=setup('c3'),{Q,r,big}=D,bg='#131418';
+  ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);
+  const rows=24,top=62,bot=22,gap=(H-top-bot)/rows,x0=70,w=W-140,K=320;
+  for(let h=0;h<rows;h++){
+    const yb=top+h*gap,v=new Float32Array(K);
+    let nz=0;for(let k=0;k<K;k++){nz=nz*.85+(r()-.5)*.5;v[k]=nz*.6}
+    let hot=false;
+    for(const q of Q){
+      if(Math.floor(q.t)!==h)continue;
+      if(q===big)hot=true;
+      const xs=(q.t-h)*K,amp=Math.min(gap*5,.55*Math.pow(q.M-1.8,2.2)),dec=5+4*(q.M-2.5),lag=6+q.d/35;
+      for(let k=Math.ceil(xs);k<K;k++){
+        const dx=k-xs;
+        let s=amp*.5*Math.exp(-dx/dec)*(1-Math.exp(-dx/1.5))*Math.sin(dx*1.1+q.j*6);
+        if(dx>lag){const d2=dx-lag;s+=amp*Math.exp(-d2/(dec*1.4))*(1-Math.exp(-d2/2))*Math.sin(d2*.7)}
+        v[k]+=s;
+      }
+    }
+    // occlude what is below this line
+    ctx.beginPath();ctx.moveTo(x0,yb);for(let k=0;k<K;k++)ctx.lineTo(x0+k/(K-1)*w,yb-v[k]);ctx.lineTo(x0+w,H);ctx.lineTo(x0,H);ctx.closePath();ctx.fillStyle=bg;ctx.fill();
+    ctx.beginPath();for(let k=0;k<K;k++){const X=x0+k/(K-1)*w,Y=yb-v[k];k?ctx.lineTo(X,Y):ctx.moveTo(X,Y)}
+    ctx.strokeStyle=hot?'#e0603f':'rgba(236,229,214,.88)';ctx.lineWidth=hot?1.3:1;ctx.stroke();
+  }
+}
+
+function draw(seed){suminagashi(day(seed));helicorder(day(seed))}
+let sd=20261126;draw(sd);document.getElementById('re').onclick=()=>draw(++sd*7919);
+</script>
+</body>
+</html>
