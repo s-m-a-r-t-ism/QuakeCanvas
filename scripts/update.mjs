@@ -12,7 +12,9 @@
 
 import { readFile, writeFile, mkdir, readdir, access } from 'node:fs/promises';
 import { ARCHIVE_START, usgsDayUrl } from '../src/config.js';
+import { createCanvas, loadImage } from '@napi-rs/canvas';
 import { renderPng, VERSIONS } from './render.mjs';
+import { buildSite } from './build-site.mjs';
 
 const DAYS_DIR = 'data/days';
 const IMG_DIR = 'public/img';
@@ -70,13 +72,39 @@ async function ensureDayFile(date) {
   return dayFile;
 }
 
+// Lighter copies for the pages, scaled down from the frozen PNG.
+// The full PNG stays the download and the social preview image.
+export const WEBP_SIZES = [2400, 1200, 600];
+const GROUND = { suminagashi: [0xee, 0xe6, 0xd4], helicorder: [0x13, 0x14, 0x18] };
+
 async function ensureImages(dayFile) {
   for (const name of Object.keys(VERSIONS)) {
-    const path = `${IMG_DIR}/${dayFile.date}-${name}.png`;
-    if (await exists(path)) continue;
-    const t0 = performance.now();
-    await writeFile(path, renderPng(name, dayFile), { flag: 'wx' });
-    console.log(`${dayFile.date}: rendered ${name} in ${Math.round(performance.now() - t0)} ms`);
+    const base = `${IMG_DIR}/${dayFile.date}-${name}`;
+    if (!(await exists(`${base}.png`))) {
+      const t0 = performance.now();
+      await writeFile(`${base}.png`, renderPng(name, dayFile), { flag: 'wx' });
+      console.log(`${dayFile.date}: rendered ${name} in ${Math.round(performance.now() - t0)} ms`);
+    }
+    let png = null;
+    for (const w of WEBP_SIZES) {
+      const path = `${base}-${w}.webp`;
+      if (await exists(path)) continue;
+      png ??= await loadImage(await readFile(`${base}.png`));
+      const h = Math.round((w * png.height) / png.width);
+      const canvas = createCanvas(w, h);
+      const ctx = canvas.getContext('2d');
+      ctx.drawImage(png, 0, 0, w, h);
+      // Pixels that are exactly the ground colour become transparent, so the
+      // page colour shows through and lossy WebP colour drift leaves no visible box.
+      const [r0, g0, b0] = GROUND[name];
+      const im = ctx.getImageData(0, 0, w, h);
+      const px = im.data;
+      for (let i = 0; i < px.length; i += 4) {
+        if (Math.abs(px[i] - r0) <= 1 && Math.abs(px[i + 1] - g0) <= 1 && Math.abs(px[i + 2] - b0) <= 1) px[i + 3] = 0;
+      }
+      ctx.putImageData(im, 0, 0);
+      await writeFile(path, canvas.toBuffer('image/webp', w >= 2400 ? 88 : 85), { flag: 'wx' });
+    }
   }
 }
 
@@ -115,3 +143,4 @@ await mkdir(DAYS_DIR, { recursive: true });
 await mkdir(IMG_DIR, { recursive: true });
 for (const date of dates) await ensureImages(await ensureDayFile(date));
 await rebuildIndex();
+await buildSite();

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" class="v-suminagashi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quake Canvas · About</title>
+<meta name="description" content="Each day&#39;s earthquakes, worldwide, as two abstract artworks.">
+<link rel="canonical" href="https://quakecanvas.smartism.art/about/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<meta property="og:site_name" content="Quake Canvas">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Quake Canvas · About">
+<meta property="og:description" content="Each day&#39;s earthquakes, worldwide, as two abstract artworks.">
+<meta property="og:url" content="https://quakecanvas.smartism.art/about/">
+<meta property="og:image" content="https://quakecanvas.smartism.art/img/2026-11-26-suminagashi.png">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1500">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://quakecanvas.smartism.art/img/2026-11-26-suminagashi.png">
+<script>try{if(localStorage.getItem('qc-version')==='helicorder')document.documentElement.className='v-helicorder'}catch(e){}</script>
+</head>
+<body>
+<main class="about">
+<h1>About</h1>
+<p>Quake Canvas turns each day's earthquakes into two abstract artworks. Every completed UTC day, all earthquakes worldwide of magnitude 2.5 or more are drawn, once, and then left as they are.</p>
+<h2>Suminagashi</h2>
+<p>Each earthquake is a drop of ink on water, dropped in the order the earthquakes happened. Every new drop pushes the ink already there aside, so the day's earliest earthquakes end up stretched into thin bands and the latest stay nearly round. As in rock layers, what is most intact is youngest.</p>
+<p>The angle around the centre is the time of day, with midnight at the top, running clockwise. Distance from the centre grows with depth. Larger magnitudes make larger drops. Colour shows depth: black for shallow earthquakes (less than 70 km), indigo for intermediate ones (70 to 300 km), ochre for deep ones (more than 300 km). The day's largest earthquake is vermilion.</p>
+<h2>Helicorder</h2>
+<p>Twenty-four rows, one for each UTC hour, from midnight at the top, like the paper drum of an old seismograph. Each earthquake is a wave packet that starts at its minute in its hour and carries on into the next row if it is still ringing. Larger earthquakes swing wider and ring longer; the deeper the earthquake, the later its second wave arrives. The row with the day's largest earthquake is drawn in red.</p>
+<h2>Data</h2>
+<p>Earthquake data: <a href="https://earthquake.usgs.gov/">U.S. Geological Survey</a>, from its public FDSN event service. Each day is fetched shortly after it ends in UTC and is never updated afterwards, so later revisions by the USGS do not change an artwork.</p>
+<p>The artworks are not maps: positions show time and depth, not geography.</p>
+</main>
+<footer class="foot">
+  <nav><a href="/">Latest</a><a href="/gallery/">Gallery</a><a href="/about/">About</a></nav>
+  <p>Earthquake data: <a href="https://earthquake.usgs.gov/">U.S. Geological Survey</a></p>
+</footer>
+<button class="toggle" type="button" aria-label="Switch between Suminagashi and Helicorder" title="Switch artwork">
+  <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg>
+</button>
+<script src="/site.js" type="module"></script>
+</body>
+</html>
