@@ -6,6 +6,7 @@
     "spike": "node scripts/spike.mjs"
   },
   "devDependencies": {
-    "@napi-rs/canvas": "^1.2.1"
+    "@napi-rs/canvas": "^1.2.1",
+    "wrangler": "^4.169.0"
   }
 }

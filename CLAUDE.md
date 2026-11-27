@@ -103,6 +103,8 @@ Proposed simple pipeline:
 
 If the repo would grow too large over the years, move images and day JSON to **R2** later; keep paths abstracted so that swap is easy. Not needed for v1.
 
+**As built (Nov 2026):** `scripts/update.mjs` is the whole pipeline (fetch missing days from `ARCHIVE_START` to yesterday, render, WebP copies, `data/index.json`, then `scripts/build-site.mjs` writes the pages into `public/`). `.github/workflows/daily.yml` runs it and commits to `main`. Hosting is a Cloudflare **Worker with static assets only** (`wrangler.jsonc`, worker name `quakecanvas`), deployed by Workers Builds on every push to `main`; `public/_headers` makes `/img/*` immutable. Checked in Cloudflare's docs (Nov 2026), Workers Free: static asset requests are free and unlimited; max **20,000 files** per Worker version and 25 MiB per file; Workers Builds 3,000 build minutes/month. At ~9 files per day the file limit is reached after roughly 6 years: move images to R2 before that.
+
 Static site, no framework needed. Plain HTML/CSS/JS (ES modules) is preferred; a tiny build step (e.g. Vite) is fine if it earns its place.
 
 ---

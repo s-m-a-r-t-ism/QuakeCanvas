@@ -1,0 +1,13 @@
+// Cloudflare Workers, static assets only (no Worker script).
+// Deployed by Workers Builds on every push to main. The Worker name in the
+// Cloudflare dashboard must match "name" below.
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "quakecanvas",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}
