@@ -91,12 +91,6 @@ a:hover { color: var(--strong); text-decoration-color: currentColor; }
   text-decoration: none;
   color: var(--text);
 }
-.download {
-  margin: 0.4rem 0 0;
-  text-align: center;
-  font-size: 0.75rem;
-}
-
 /* Footer */
 .foot {
   display: flex;

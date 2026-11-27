@@ -35,7 +35,7 @@ const HEAD_SCRIPT =
   "<script>try{if(localStorage.getItem('qc-version')==='helicorder')" +
   "document.documentElement.className='v-helicorder'}catch(e){}</script>";
 
-function page({ title, description, path, ogImage, body, extraHead = '' }) {
+function page({ title, description, path, ogImage, body, extraHead = '', footerLinks = '' }) {
   const url = SITE_URL + path;
   return `<!doctype html>
 <html lang="en" class="v-suminagashi">
@@ -62,7 +62,7 @@ ${extraHead}${HEAD_SCRIPT}
 <body>
 ${body}
 <footer class="foot">
-  <nav><a href="/">Latest</a><a href="/gallery/">Gallery</a><a href="/about/">About</a></nav>
+  <nav><a href="/">Latest</a><a href="/gallery/">Gallery</a><a href="/about/">About</a>${footerLinks}</nav>
   <p>Earthquake data: <a href="${USGS_URL}">U.S. Geological Survey</a></p>
 </footer>
 <button class="toggle" type="button" aria-label="Switch between Suminagashi and Helicorder" title="Switch artwork">
@@ -97,11 +97,14 @@ function dayBody(day, prev, next) {
     <p><time datetime="${day.date}">${when}</time> <span class="facts">${esc(summary(day))}</span></p>
     ${nav(next, 'next', 'Next day', '→')}
   </div>
-  <p class="download">
-    <a class="only-suminagashi" href="${img(day.date, 'suminagashi', '.png')}" download>Download PNG</a>
-    <a class="only-helicorder" href="${img(day.date, 'helicorder', '.png')}" download>Download PNG</a>
-  </p>
 </main>`;
+}
+
+// Quiet download link for the footer, next to About.
+function downloadLinks(date) {
+  return ['suminagashi', 'helicorder']
+    .map((v) => `<a class="only-${v}" href="${img(date, v, '.png')}" download>Download PNG</a>`)
+    .join('');
 }
 
 function galleryBody(days) {
@@ -150,6 +153,7 @@ export async function buildSite() {
       path: `/day/${day.date}/`,
       ogImage: img(day.date, 'suminagashi', '.png'),
       body: dayBody(day, prev, next),
+      footerLinks: downloadLinks(day.date),
     });
     await mkdir(`${OUT}/day/${day.date}`, { recursive: true });
     await writeFile(`${OUT}/day/${day.date}/index.html`, html);
