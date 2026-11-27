@@ -1,0 +1,348 @@
+{
+ "date": "2026-11-22",
+ "fetchedAt": "2026-11-27T19:31:24.063Z",
+ "quakes": [
+  {
+   "id": "aka2026xchufl",
+   "time": 1795306810528,
+   "mag": 3,
+   "depth": 76.7,
+   "place": "73 km WNW of Aleneva, Alaska",
+   "lat": 58.238,
+   "lon": -154.113
+  },
+  {
+   "id": "aka2026xcnbny",
+   "time": 1795316306394,
+   "mag": 2.8,
+   "depth": 3.9,
+   "place": "49 km ESE of Atka, Alaska",
+   "lat": 51.96,
+   "lon": -173.593
+  },
+  {
+   "id": "aka2026xcnrlv",
+   "time": 1795317414388,
+   "mag": 3,
+   "depth": 14,
+   "place": "112 km ESE of Akutan, Alaska",
+   "lat": 53.683,
+   "lon": -164.251
+  },
+  {
+   "id": "aka2026xcoxth",
+   "time": 1795319653821,
+   "mag": 3.6,
+   "depth": 16.3,
+   "place": "196 km WSW of Adak, Alaska",
+   "lat": 51.091,
+   "lon": -179.172
+  },
+  {
+   "id": "aka2026xcqggs",
+   "time": 1795322039507,
+   "mag": 2.5,
+   "depth": 97,
+   "place": "89 km WNW of Aleneva, Alaska",
+   "lat": 58.41,
+   "lon": -154.274
+  },
+  {
+   "id": "us6000ucqn",
+   "time": 1795324196350,
+   "mag": 4.3,
+   "depth": 150.169,
+   "place": "57 km N of Pucallpa, Peru",
+   "lat": -7.8618,
+   "lon": -74.5078
+  },
+  {
+   "id": "aka2026xcrtkj",
+   "time": 1795324743714,
+   "mag": 2.7,
+   "depth": 50.9,
+   "place": "15 km SE of Soldotna, Alaska",
+   "lat": 60.371,
+   "lon": -150.898
+  },
+  {
+   "id": "us6000ucqt",
+   "time": 1795326069161,
+   "mag": 2.8,
+   "depth": 8.687,
+   "place": "32 km SSE of Hope, New Mexico",
+   "lat": 32.5266,
+   "lon": -104.6332
+  },
+  {
+   "id": "us6000ucqu",
+   "time": 1795326718624,
+   "mag": 5,
+   "depth": 108.134,
+   "place": "15 km NNE of Carhuamayo, Peru",
+   "lat": -10.7957,
+   "lon": -75.9635
+  },
+  {
+   "id": "us6000ucr3",
+   "time": 1795331218521,
+   "mag": 4.9,
+   "depth": 5.573,
+   "place": "246 km ESE of Sarangani, Philippines",
+   "lat": 4.56,
+   "lon": 127.5165
+  },
+  {
+   "id": "us6000ucr4",
+   "time": 1795331569426,
+   "mag": 4.4,
+   "depth": 10,
+   "place": "57 km ESE of Dabajuro, Venezuela",
+   "lat": 10.758,
+   "lon": -70.2291
+  },
+  {
+   "id": "aka2026xcvvkr",
+   "time": 1795332085995,
+   "mag": 3.2,
+   "depth": 38.2,
+   "place": "151 km S of Cordova, Alaska",
+   "lat": 59.182,
+   "lon": -145.684
+  },
+  {
+   "id": "us6000ucrb",
+   "time": 1795334080056,
+   "mag": 5.4,
+   "depth": 43.705,
+   "place": "224 km NE of Bitung, Indonesia",
+   "lat": 3.0314,
+   "lon": 126.3861
+  },
+  {
+   "id": "us6000ucrp",
+   "time": 1795338508009,
+   "mag": 5.1,
+   "depth": 10,
+   "place": "45 km SE of Ürümqi, China",
+   "lat": 43.4743,
+   "lon": 87.9381
+  },
+  {
+   "id": "aka2026xczstl",
+   "time": 1795339097540,
+   "mag": 2.9,
+   "depth": 35.9,
+   "place": "153 km S of Cordova, Alaska",
+   "lat": 59.166,
+   "lon": -145.661
+  },
+  {
+   "id": "us6000ucs1",
+   "time": 1795344367004,
+   "mag": 4.9,
+   "depth": 82.906,
+   "place": "south of the Fiji Islands",
+   "lat": -24.3316,
+   "lon": -176.3814
+  },
+  {
+   "id": "pr71539733",
+   "time": 1795349207280,
+   "mag": 3.07,
+   "depth": 16.6,
+   "place": "82 km N of Culebra, Puerto Rico",
+   "lat": 19.0438333333333,
+   "lon": -65.317
+  },
+  {
+   "id": "nm60629086",
+   "time": 1795359859540,
+   "mag": 3.09,
+   "depth": 6.7,
+   "place": "11 km WSW of Dyersburg, Tennessee",
+   "lat": 36.0103333333333,
+   "lon": -89.5095
+  },
+  {
+   "id": "us6000uct0",
+   "time": 1795359946361,
+   "mag": 4.6,
+   "depth": 10,
+   "place": "55 km S of Kūh Sefīd, Iran",
+   "lat": 28.7784,
+   "lon": 56.8102
+  },
+  {
+   "id": "aka2026xdlzci",
+   "time": 1795361121414,
+   "mag": 3.6,
+   "depth": 101.2,
+   "place": "52 km W of Happy Valley, Alaska",
+   "lat": 59.996,
+   "lon": -152.675
+  },
+  {
+   "id": "tx2026wzuvop",
+   "time": 1795363229622,
+   "mag": 2.8,
+   "depth": 7.0227,
+   "place": "54 km NW of Toyah, Texas",
+   "lat": 31.675,
+   "lon": -104.184
+  },
+  {
+   "id": "aka2026xdnmqb",
+   "time": 1795363860178,
+   "mag": 2.6,
+   "depth": 0.5,
+   "place": "32 km NE of Igiugig, Alaska",
+   "lat": 59.508,
+   "lon": -155.452
+  },
+  {
+   "id": "us6000uctd",
+   "time": 1795366233642,
+   "mag": 2.8,
+   "depth": 10,
+   "place": "168 km NNE of Yakutat, Alaska",
+   "lat": 60.9304,
+   "lon": -138.4936
+  },
+  {
+   "id": "us6000ucth",
+   "time": 1795369571214,
+   "mag": 4.4,
+   "depth": 10,
+   "place": "6 km NW of Tsunagi, Japan",
+   "lat": 32.2817,
+   "lon": 130.4273
+  },
+  {
+   "id": "us6000uctj",
+   "time": 1795370604057,
+   "mag": 4.6,
+   "depth": 533.96,
+   "place": "south of the Fiji Islands",
+   "lat": -24.8265,
+   "lon": 179.6648
+  },
+  {
+   "id": "nc75470722",
+   "time": 1795377028580,
+   "mag": 2.98,
+   "depth": 20.2000007629395,
+   "place": "55 km W of Petrolia, CA",
+   "lat": 40.3540000915527,
+   "lon": -124.938499450684
+  },
+  {
+   "id": "uw714140882",
+   "time": 1795377209590,
+   "mag": 2.73,
+   "depth": 24.88,
+   "place": "26 km WNW of Yachats, Oregon",
+   "lat": 44.373,
+   "lon": -124.4255
+  },
+  {
+   "id": "us6000ucu7",
+   "time": 1795380892753,
+   "mag": 4.7,
+   "depth": 115.367,
+   "place": "25 km WSW of Isangel, Vanuatu",
+   "lat": -19.6421,
+   "lon": 169.0592
+  },
+  {
+   "id": "us6000ucu8",
+   "time": 1795381181943,
+   "mag": 4.5,
+   "depth": 381.828,
+   "place": "south of the Fiji Islands",
+   "lat": -22.0776,
+   "lon": -178.1773
+  },
+  {
+   "id": "aka2026xdxwen",
+   "time": 1795382517224,
+   "mag": 2.5,
+   "depth": 12,
+   "place": "71 km S of Ivanof Bay, Alaska",
+   "lat": 55.273,
+   "lon": -159.294
+  },
+  {
+   "id": "tx2026xafpjg",
+   "time": 1795382783560,
+   "mag": 2.5,
+   "depth": 8.0481,
+   "place": "55 km S of Whites City, New Mexico",
+   "lat": 31.672,
+   "lon": -104.354
+  },
+  {
+   "id": "us6000ucuf",
+   "time": 1795383331763,
+   "mag": 5.4,
+   "depth": 117.396,
+   "place": "9 km N of Carhuamayo, Peru",
+   "lat": -10.8345,
+   "lon": -76.0169
+  },
+  {
+   "id": "us6000ucuj",
+   "time": 1795384052112,
+   "mag": 4.5,
+   "depth": 123.268,
+   "place": "54 km NNE of Calama, Chile",
+   "lat": -21.9972,
+   "lon": -68.7311
+  },
+  {
+   "id": "us6000ucuk",
+   "time": 1795384695571,
+   "mag": 4.9,
+   "depth": 10,
+   "place": "170 km WNW of Port-Olry, Vanuatu",
+   "lat": -14.1955,
+   "lon": 165.7555
+  },
+  {
+   "id": "aka2026xebyhe",
+   "time": 1795389856401,
+   "mag": 2.7,
+   "depth": 26.9,
+   "place": "85 km W of Akhiok, Alaska",
+   "lat": 56.871,
+   "lon": -155.576
+  },
+  {
+   "id": "nc75470822",
+   "time": 1795390256600,
+   "mag": 2.8,
+   "depth": 5.98000001907349,
+   "place": "9 km NW of Pinnacles, CA",
+   "lat": 36.59033203125,
+   "lon": -121.210334777832
+  },
+  {
+   "id": "us6000ucv1",
+   "time": 1795390969074,
+   "mag": 4.2,
+   "depth": 14.644,
+   "place": "33 km WSW of Pánormos, Greece",
+   "lat": 36.86,
+   "lon": 26.5913
+  },
+  {
+   "id": "us6000ucv2",
+   "time": 1795391444048,
+   "mag": 4.7,
+   "depth": 40.004,
+   "place": "226 km NW of Tobelo, Indonesia",
+   "lat": 3.0639,
+   "lon": 126.468
+  }
+ ]
+}

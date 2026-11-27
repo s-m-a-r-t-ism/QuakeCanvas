@@ -1,0 +1,366 @@
+{
+ "date": "2026-11-26",
+ "fetchedAt": "2026-11-27T19:31:25.935Z",
+ "quakes": [
+  {
+   "id": "us6000udjj",
+   "time": 1795653451620,
+   "mag": 3,
+   "depth": 22.891,
+   "place": "90 km SE of False Pass, Alaska",
+   "lat": 54.2127,
+   "lon": -162.5413
+  },
+  {
+   "id": "pr71540048",
+   "time": 1795654201330,
+   "mag": 3.39,
+   "depth": 10.09,
+   "place": "112 km NNE of Vieques, Puerto Rico",
+   "lat": 19.3623333333333,
+   "lon": -65.4306666666667
+  },
+  {
+   "id": "nc75469351",
+   "time": 1795655539150,
+   "mag": 2.98,
+   "depth": 5.17999982833862,
+   "place": "8 km NNE of Walker, CA",
+   "lat": 38.5834999084473,
+   "lon": -119.459831237793
+  },
+  {
+   "id": "aka2026xjtpuu",
+   "time": 1795655547123,
+   "mag": 2.5,
+   "depth": 20.4,
+   "place": "80 km ENE of Ouzinkie, Alaska",
+   "lat": 58.252,
+   "lon": -151.287
+  },
+  {
+   "id": "us6000udjw",
+   "time": 1795656225826,
+   "mag": 4.4,
+   "depth": 584.486,
+   "place": "222 km E of Levuka, Fiji",
+   "lat": -17.9154,
+   "lon": -178.5923
+  },
+  {
+   "id": "us6000udjx",
+   "time": 1795657724213,
+   "mag": 5.2,
+   "depth": 12.687,
+   "place": "183 km N of Hicks Bay, New Zealand",
+   "lat": -35.9665,
+   "lon": 178.6429
+  },
+  {
+   "id": "us6000udjz",
+   "time": 1795658957972,
+   "mag": 5,
+   "depth": 10,
+   "place": "184 km N of Hicks Bay, New Zealand",
+   "lat": -35.934,
+   "lon": 178.26
+  },
+  {
+   "id": "us6000udk5",
+   "time": 1795660325646,
+   "mag": 4.3,
+   "depth": 37.219,
+   "place": "283 km ESE of Attu Station, Alaska",
+   "lat": 51.5804,
+   "lon": 176.7852
+  },
+  {
+   "id": "us6000udlz",
+   "time": 1795661264683,
+   "mag": 3.7,
+   "depth": 5.079,
+   "place": "117 km SSW of Nikolski, Alaska",
+   "lat": 52.0457,
+   "lon": -169.7865
+  },
+  {
+   "id": "aka2026xjxyti",
+   "time": 1795663368564,
+   "mag": 3,
+   "depth": 54.8,
+   "place": "22 km SSW of Nanwalek, Alaska",
+   "lat": 59.177,
+   "lon": -152.095
+  },
+  {
+   "id": "us6000udki",
+   "time": 1795663828511,
+   "mag": 4.6,
+   "depth": 10,
+   "place": "97 km SW of Puerto Madero, Mexico",
+   "lat": 14.164,
+   "lon": -93.126
+  },
+  {
+   "id": "us6000udkm",
+   "time": 1795665519504,
+   "mag": 4.2,
+   "depth": 84.228,
+   "place": "19 km S of Intipucá, El Salvador",
+   "lat": 13.0191,
+   "lon": -88.0545
+  },
+  {
+   "id": "nc75469411",
+   "time": 1795669705120,
+   "mag": 2.83,
+   "depth": 16.5200004577637,
+   "place": "3 km SW of Ferndale, CA",
+   "lat": 40.5598335266113,
+   "lon": -124.293502807617
+  },
+  {
+   "id": "us6000udlu",
+   "time": 1795673839522,
+   "mag": 4.4,
+   "depth": 10,
+   "place": "western Indian-Antarctic Ridge",
+   "lat": -48.7996,
+   "lon": 123.8744
+  },
+  {
+   "id": "us6000udla",
+   "time": 1795673999369,
+   "mag": 4.4,
+   "depth": 10,
+   "place": "Carlsberg Ridge",
+   "lat": 9.8196,
+   "lon": 57.8378
+  },
+  {
+   "id": "ci41580392",
+   "time": 1795677641080,
+   "mag": 3.58,
+   "depth": 10.63,
+   "place": "27 km NW of Ocotillo, CA",
+   "lat": 32.87883,
+   "lon": -116.2315
+  },
+  {
+   "id": "ci41580416",
+   "time": 1795677802240,
+   "mag": 2.82,
+   "depth": 10.25,
+   "place": "27 km NW of Ocotillo, CA",
+   "lat": 32.87467,
+   "lon": -116.22733
+  },
+  {
+   "id": "tx2026xgpmsr",
+   "time": 1795683030980,
+   "mag": 3,
+   "depth": 6.3562,
+   "place": "49 km NW of Toyah, Texas",
+   "lat": 31.652,
+   "lon": -104.138
+  },
+  {
+   "id": "us6000udm5",
+   "time": 1795683641073,
+   "mag": 4.8,
+   "depth": 10,
+   "place": "225 km S of Taliwang, Indonesia",
+   "lat": -10.773,
+   "lon": 117.1007
+  },
+  {
+   "id": "us6000udm8",
+   "time": 1795684120640,
+   "mag": 5.5,
+   "depth": 15.139,
+   "place": "204 km S of Taliwang, Indonesia",
+   "lat": -10.5618,
+   "lon": 117.1955
+  },
+  {
+   "id": "us6000udmc",
+   "time": 1795684965352,
+   "mag": 5.2,
+   "depth": 493.861,
+   "place": "265 km WNW of Houma, Tonga",
+   "lat": -20.5363,
+   "lon": -177.7629
+  },
+  {
+   "id": "aka2026xkkapt",
+   "time": 1795685061171,
+   "mag": 3.5,
+   "depth": 0.9,
+   "place": "193 km SE of Perryville, Alaska",
+   "lat": 54.696,
+   "lon": -156.964
+  },
+  {
+   "id": "ci41580488",
+   "time": 1795695391040,
+   "mag": 2.71,
+   "depth": 9.92,
+   "place": "27 km NW of Ocotillo, CA",
+   "lat": 32.87583,
+   "lon": -116.228
+  },
+  {
+   "id": "us6000udmu",
+   "time": 1795695889393,
+   "mag": 4.4,
+   "depth": 50.689,
+   "place": "99 km S of Acajutla, El Salvador",
+   "lat": 12.6963,
+   "lon": -89.7824
+  },
+  {
+   "id": "aka2026xkuaks",
+   "time": 1795703059434,
+   "mag": 2.5,
+   "depth": 0,
+   "place": "39 km WSW of Chenega, Alaska",
+   "lat": 59.88,
+   "lon": -148.608
+  },
+  {
+   "id": "us6000udnj",
+   "time": 1795703726720,
+   "mag": 2.5,
+   "depth": 5,
+   "place": "19 km S of Weston, Colorado",
+   "lat": 36.9594,
+   "lon": -104.8388
+  },
+  {
+   "id": "pr71540088",
+   "time": 1795706762140,
+   "mag": 3.13,
+   "depth": 20.67,
+   "place": "59 km N of Isabela, Puerto Rico",
+   "lat": 19.0353333333333,
+   "lon": -67.0755
+  },
+  {
+   "id": "us6000udq5",
+   "time": 1795706804294,
+   "mag": 5.7,
+   "depth": 10,
+   "place": "Revilla Gigedo Islands region",
+   "lat": 19.8135,
+   "lon": -109.2958
+  },
+  {
+   "id": "us6000udqa",
+   "time": 1795709880760,
+   "mag": 4.5,
+   "depth": 173.297,
+   "place": "95 km SSE of Sarangani, Philippines",
+   "lat": 4.6618,
+   "lon": 125.9086
+  },
+  {
+   "id": "pr2026330000",
+   "time": 1795716287530,
+   "mag": 3.88,
+   "depth": 23,
+   "place": "72 km N of Charlotte Amalie, U.S. Virgin Islands",
+   "lat": 18.9948,
+   "lon": -65.018
+  },
+  {
+   "id": "us6000udry",
+   "time": 1795721588628,
+   "mag": 5.1,
+   "depth": 84.59,
+   "place": "Bonin Islands, Japan region",
+   "lat": 28.3661,
+   "lon": 141.2639
+  },
+  {
+   "id": "aka2026xlfucd",
+   "time": 1795724212876,
+   "mag": 2.6,
+   "depth": 13.6,
+   "place": "23 km NW of Fishhook, Alaska",
+   "lat": 61.89,
+   "lon": -149.563
+  },
+  {
+   "id": "pr71540143",
+   "time": 1795728822450,
+   "mag": 3.21,
+   "depth": 21.12,
+   "place": "63 km ENE of Punta Cana, Dominican Republic",
+   "lat": 18.861,
+   "lon": -67.874
+  },
+  {
+   "id": "aka2026xlirbf",
+   "time": 1795729400452,
+   "mag": 3.3,
+   "depth": 15.1,
+   "place": "61 km SSW of Kaktovik, Alaska",
+   "lat": 69.597,
+   "lon": -144.032
+  },
+  {
+   "id": "nc75469766",
+   "time": 1795730768690,
+   "mag": 2.5,
+   "depth": 6.88000011444092,
+   "place": "10 km NE of Talmage, CA",
+   "lat": 39.191333770752,
+   "lon": -123.079170227051
+  },
+  {
+   "id": "aka2026xljyim",
+   "time": 1795731704644,
+   "mag": 3.1,
+   "depth": 73.3,
+   "place": "40 km SE of Cantwell, Alaska",
+   "lat": 63.1,
+   "lon": -148.469
+  },
+  {
+   "id": "tx2026xhqmyr",
+   "time": 1795731930606,
+   "mag": 2.7,
+   "depth": 2.0264,
+   "place": "19 km NNW of Goldsmith, Texas",
+   "lat": 32.14,
+   "lon": -102.7
+  },
+  {
+   "id": "us6000udsy",
+   "time": 1795732825258,
+   "mag": 2.9,
+   "depth": 16.661,
+   "place": "55 km NE of Valmy, Nevada",
+   "lat": 41.1445,
+   "lon": -116.6574
+  },
+  {
+   "id": "us6000udt4",
+   "time": 1795735867918,
+   "mag": 4.1,
+   "depth": 31.156,
+   "place": "64 km SSE of Kaş, Turkey",
+   "lat": 35.6479,
+   "lon": 29.8422
+  },
+  {
+   "id": "aka2026xlmznw",
+   "time": 1795737179392,
+   "mag": 3.8,
+   "depth": 13.4,
+   "place": "132 km NNW of Nikolski, Alaska",
+   "lat": 54.087,
+   "lon": -169.403
+  }
+ ]
+}

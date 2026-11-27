@@ -1,0 +1,726 @@
+{
+ "date": "2026-11-24",
+ "fetchedAt": "2026-11-27T19:31:24.943Z",
+ "quakes": [
+  {
+   "id": "us6000ud34",
+   "time": 1795478997793,
+   "mag": 3.9,
+   "depth": 10.484,
+   "place": "4 km SSE of Hoback, Wyoming",
+   "lat": 43.2472,
+   "lon": -110.7547
+  },
+  {
+   "id": "pr71539818",
+   "time": 1795480723520,
+   "mag": 2.81,
+   "depth": 11.79,
+   "place": "4 km W of Fuig, Puerto Rico",
+   "lat": 17.9863333333333,
+   "lon": -66.9575
+  },
+  {
+   "id": "us6000udhn",
+   "time": 1795483216308,
+   "mag": 2.7,
+   "depth": 10,
+   "place": "55 km SSE of Atka, Alaska",
+   "lat": 51.7263,
+   "lon": -173.9124
+  },
+  {
+   "id": "us6000ud3i",
+   "time": 1795483962417,
+   "mag": 5.3,
+   "depth": 10,
+   "place": "67 km WNW of Mangan, India",
+   "lat": 27.8328,
+   "lon": 87.9467
+  },
+  {
+   "id": "us6000ud3m",
+   "time": 1795485357417,
+   "mag": 4.5,
+   "depth": 15.655,
+   "place": "9 km NNW of La Tronosa, Panama",
+   "lat": 7.5171,
+   "lon": -80.6224
+  },
+  {
+   "id": "pr71539833",
+   "time": 1795485656730,
+   "mag": 3.26,
+   "depth": 13.51,
+   "place": "104 km NNE of Cruz Bay, U.S. Virgin Islands",
+   "lat": 19.217,
+   "lon": -64.449
+  },
+  {
+   "id": "aka2026xgdfty",
+   "time": 1795485729468,
+   "mag": 2.6,
+   "depth": 1.9,
+   "place": "109 km E of Chignik, Alaska",
+   "lat": 56.242,
+   "lon": -156.641
+  },
+  {
+   "id": "aka2026xgdhpr",
+   "time": 1795485855849,
+   "mag": 2.7,
+   "depth": 2.7,
+   "place": "81 km S of Adak, Alaska",
+   "lat": 51.156,
+   "lon": -176.431
+  },
+  {
+   "id": "aka2026xgdmie",
+   "time": 1795486185146,
+   "mag": 2.7,
+   "depth": 16.4,
+   "place": "99 km S of Sand Point, Alaska",
+   "lat": 54.445,
+   "lon": -160.493
+  },
+  {
+   "id": "us6000ud3q",
+   "time": 1795486585675,
+   "mag": 4.3,
+   "depth": 10,
+   "place": "27 km S of Surab, Pakistan",
+   "lat": 28.2447,
+   "lon": 66.2542
+  },
+  {
+   "id": "hv75075652",
+   "time": 1795487821380,
+   "mag": 3.27,
+   "depth": 30.83,
+   "place": "2 km WNW of Pāhala, Hawaii",
+   "lat": 19.2098333333333,
+   "lon": -155.501166666667
+  },
+  {
+   "id": "aka2026xgetvu",
+   "time": 1795488505965,
+   "mag": 2.7,
+   "depth": 54.2,
+   "place": "126 km E of Chignik, Alaska",
+   "lat": 56.506,
+   "lon": -156.393
+  },
+  {
+   "id": "nc75471412",
+   "time": 1795488899250,
+   "mag": 2.99,
+   "depth": 7.17999982833862,
+   "place": "7 km NW of Pinnacles, CA",
+   "lat": 36.576831817627,
+   "lon": -121.203002929688
+  },
+  {
+   "id": "us6000ud41",
+   "time": 1795489944992,
+   "mag": 4.4,
+   "depth": 514.284,
+   "place": "153 km N of Likisá, Timor Leste",
+   "lat": -7.21,
+   "lon": 125.1897
+  },
+  {
+   "id": "us6000udia",
+   "time": 1795490000640,
+   "mag": 3,
+   "depth": 189.714,
+   "place": "119 km WNW of Nikolski, Alaska",
+   "lat": 53.5059,
+   "lon": -170.3882
+  },
+  {
+   "id": "aka2026xggtot",
+   "time": 1795492081416,
+   "mag": 2.6,
+   "depth": 87.6,
+   "place": "41 km W of Salamatof, Alaska",
+   "lat": 60.673,
+   "lon": -152.06
+  },
+  {
+   "id": "pr71539848",
+   "time": 1795493337750,
+   "mag": 2.81,
+   "depth": 29.43,
+   "place": "71 km N of Tierras Nuevas Poniente, Puerto Rico",
+   "lat": 19.1093333333333,
+   "lon": -66.4608333333333
+  },
+  {
+   "id": "pr71539853",
+   "time": 1795493712000,
+   "mag": 3.4,
+   "depth": 81.06,
+   "place": "22 km N of Hatillo, Puerto Rico",
+   "lat": 18.6876666666667,
+   "lon": -66.8603333333333
+  },
+  {
+   "id": "aka2026xghxxa",
+   "time": 1795494182820,
+   "mag": 2.6,
+   "depth": 24.8,
+   "place": "63 km SSW of Nikolski, Alaska",
+   "lat": 52.453,
+   "lon": -169.348
+  },
+  {
+   "id": "us6000udie",
+   "time": 1795494390723,
+   "mag": 2.5,
+   "depth": 35,
+   "place": "70 km SSW of Nikolski, Alaska",
+   "lat": 52.3798,
+   "lon": -169.3634
+  },
+  {
+   "id": "aka2026xgicod",
+   "time": 1795494506710,
+   "mag": 3,
+   "depth": 54.7,
+   "place": "63 km E of Chignik, Alaska",
+   "lat": 56.396,
+   "lon": -157.39
+  },
+  {
+   "id": "aka2026xgiljz",
+   "time": 1795495114208,
+   "mag": 2.8,
+   "depth": 7.2,
+   "place": "135 km SE of Unalaska, Alaska",
+   "lat": 52.943,
+   "lon": -165.22
+  },
+  {
+   "id": "aka2026xgirqj",
+   "time": 1795495537298,
+   "mag": 2.5,
+   "depth": 201,
+   "place": "89 km W of Salamatof, Alaska",
+   "lat": 60.754,
+   "lon": -152.936
+  },
+  {
+   "id": "nc75471482",
+   "time": 1795495900750,
+   "mag": 3.37,
+   "depth": 22.1900005340576,
+   "place": "57 km W of Petrolia, CA",
+   "lat": 40.3786659240723,
+   "lon": -124.956832885742
+  },
+  {
+   "id": "aka2026xgiywm",
+   "time": 1795496054566,
+   "mag": 2.8,
+   "depth": 33.7,
+   "place": "52 km SSE of Port Graham, Alaska",
+   "lat": 58.943,
+   "lon": -151.384
+  },
+  {
+   "id": "aka2026xgjcfp",
+   "time": 1795496280133,
+   "mag": 2.5,
+   "depth": 2.4,
+   "place": "51 km NW of Beluga, Alaska",
+   "lat": 61.473,
+   "lon": -151.752
+  },
+  {
+   "id": "aka2026xgkfdp",
+   "time": 1795498281002,
+   "mag": 2.5,
+   "depth": 19.3,
+   "place": "44 km SSE of Nelchina, Alaska",
+   "lat": 61.625,
+   "lon": -146.413
+  },
+  {
+   "id": "pr71539868",
+   "time": 1795499158390,
+   "mag": 2.57,
+   "depth": 9.01,
+   "place": "5 km S of Guánica, Puerto Rico",
+   "lat": 17.921,
+   "lon": -66.9098333333333
+  },
+  {
+   "id": "aka2026xglcyp",
+   "time": 1795499931536,
+   "mag": 2.5,
+   "depth": 37.3,
+   "place": "51 km ESE of Chignik, Alaska",
+   "lat": 56.141,
+   "lon": -157.615
+  },
+  {
+   "id": "aka2026xglhrm",
+   "time": 1795500255367,
+   "mag": 2.7,
+   "depth": 24.1,
+   "place": "104 km SE of Akutan, Alaska",
+   "lat": 53.539,
+   "lon": -164.544
+  },
+  {
+   "id": "aka2026xgljmr",
+   "time": 1795500376527,
+   "mag": 2.9,
+   "depth": 23.1,
+   "place": "97 km SSE of Nikolski, Alaska",
+   "lat": 52.129,
+   "lon": -168.313
+  },
+  {
+   "id": "tx2026xctesx",
+   "time": 1795501448390,
+   "mag": 2.7,
+   "depth": 6.1589,
+   "place": "17 km S of Nixon, Texas",
+   "lat": 29.111,
+   "lon": -97.776
+  },
+  {
+   "id": "aka2026xgnvxj",
+   "time": 1795504838948,
+   "mag": 2.9,
+   "depth": 13.3,
+   "place": "86 km SW of Nikolski, Alaska",
+   "lat": 52.399,
+   "lon": -169.774
+  },
+  {
+   "id": "aka2026xgoecu",
+   "time": 1795505406534,
+   "mag": 2.9,
+   "depth": 16.9,
+   "place": "87 km SW of Nikolski, Alaska",
+   "lat": 52.415,
+   "lon": -169.827
+  },
+  {
+   "id": "us6000ud66",
+   "time": 1795506213711,
+   "mag": 3.7,
+   "depth": 10,
+   "place": "48 km SSW of Adak, Alaska",
+   "lat": 51.4484,
+   "lon": -176.7824
+  },
+  {
+   "id": "aka2026xgoqiv",
+   "time": 1795506254742,
+   "mag": 2.8,
+   "depth": 28,
+   "place": "74 km SE of False Pass, Alaska",
+   "lat": 54.312,
+   "lon": -162.726
+  },
+  {
+   "id": "aka2026xgpqpn",
+   "time": 1795508070281,
+   "mag": 2.5,
+   "depth": 1.1,
+   "place": "9 km SE of Portage Creek, Alaska",
+   "lat": 58.851,
+   "lon": -157.583
+  },
+  {
+   "id": "aka2026xgqbwo",
+   "time": 1795508844075,
+   "mag": 2.8,
+   "depth": 14,
+   "place": "84 km SW of Nikolski, Alaska",
+   "lat": 52.419,
+   "lon": -169.782
+  },
+  {
+   "id": "aka2026xgqvme",
+   "time": 1795510199183,
+   "mag": 2.7,
+   "depth": 12.9,
+   "place": "75 km SSE of King Cove, Alaska",
+   "lat": 54.488,
+   "lon": -161.688
+  },
+  {
+   "id": "aka2026xgqwqa",
+   "time": 1795510286943,
+   "mag": 2.6,
+   "depth": 31.2,
+   "place": "113 km SSE of Ugashik, Alaska",
+   "lat": 56.617,
+   "lon": -156.52
+  },
+  {
+   "id": "aka2026xgrbne",
+   "time": 1795510627301,
+   "mag": 3.4,
+   "depth": 58.3,
+   "place": "17 km E of Clam Gulch, Alaska",
+   "lat": 60.211,
+   "lon": -151.073
+  },
+  {
+   "id": "tx2026xcyrjw",
+   "time": 1795511385540,
+   "mag": 2.7,
+   "depth": 6.7194,
+   "place": "16 km S of Nixon, Texas",
+   "lat": 29.12,
+   "lon": -97.777
+  },
+  {
+   "id": "tx2026xcznni",
+   "time": 1795512914034,
+   "mag": 2.5,
+   "depth": 6.1519,
+   "place": "16 km S of Nixon, Texas",
+   "lat": 29.121,
+   "lon": -97.777
+  },
+  {
+   "id": "aka2026xgtyxl",
+   "time": 1795515841187,
+   "mag": 2.5,
+   "depth": 4.3,
+   "place": "51 km W of Nikolski, Alaska",
+   "lat": 52.886,
+   "lon": -169.628
+  },
+  {
+   "id": "aka2026xgudxu",
+   "time": 1795516188440,
+   "mag": 3.1,
+   "depth": 11.5,
+   "place": "33 km NNE of Stevens Village, Alaska",
+   "lat": 66.288,
+   "lon": -148.861
+  },
+  {
+   "id": "aka2026xguggs",
+   "time": 1795516388538,
+   "mag": 2.6,
+   "depth": 11.7,
+   "place": "84 km SW of Nikolski, Alaska",
+   "lat": 52.395,
+   "lon": -169.739
+  },
+  {
+   "id": "aka2026xgvajp",
+   "time": 1795517736859,
+   "mag": 3.4,
+   "depth": 1,
+   "place": "88 km SSE of Sand Point, Alaska",
+   "lat": 54.583,
+   "lon": -160.082
+  },
+  {
+   "id": "us6000ud6h",
+   "time": 1795518374036,
+   "mag": 6.4,
+   "depth": 10,
+   "place": "Mauritius - Reunion region",
+   "lat": -17.7049,
+   "lon": 65.6995
+  },
+  {
+   "id": "tx2026xdcvpg",
+   "time": 1795518907349,
+   "mag": 3,
+   "depth": 7.2983,
+   "place": "17 km S of Nixon, Texas",
+   "lat": 29.109,
+   "lon": -97.775
+  },
+  {
+   "id": "us6000ud6z",
+   "time": 1795521104702,
+   "mag": 5.2,
+   "depth": 35,
+   "place": "93 km WSW of Puerto Madero, Mexico",
+   "lat": 14.442,
+   "lon": -93.2417
+  },
+  {
+   "id": "us6000ud73",
+   "time": 1795521313018,
+   "mag": 5,
+   "depth": 107.571,
+   "place": "24 km WNW of Piti Village, Guam",
+   "lat": 13.5637,
+   "lon": 144.4957
+  },
+  {
+   "id": "us6000ud7h",
+   "time": 1795526558945,
+   "mag": 4.8,
+   "depth": 33.412,
+   "place": "71 km W of Vallenar, Chile",
+   "lat": -28.6118,
+   "lon": -71.4886
+  },
+  {
+   "id": "us6000ud7i",
+   "time": 1795528145678,
+   "mag": 4.2,
+   "depth": 518.612,
+   "place": "south of the Fiji Islands",
+   "lat": -24.9776,
+   "lon": 179.7383
+  },
+  {
+   "id": "pr2026328000",
+   "time": 1795529514950,
+   "mag": 3.73,
+   "depth": 25,
+   "place": "72 km N of Charlotte Amalie, U.S. Virgin Islands",
+   "lat": 18.9913,
+   "lon": -65.0265
+  },
+  {
+   "id": "us6000udb1",
+   "time": 1795531290739,
+   "mag": 3.3,
+   "depth": 10,
+   "place": "171 km SSE of Atka, Alaska",
+   "lat": 50.8393,
+   "lon": -173.0394
+  },
+  {
+   "id": "us6000udb4",
+   "time": 1795534611362,
+   "mag": 3.3,
+   "depth": 17.55,
+   "place": "92 km SW of Nikolski, Alaska",
+   "lat": 52.3559,
+   "lon": -169.8284
+  },
+  {
+   "id": "us6000ud7z",
+   "time": 1795534783392,
+   "mag": 4.7,
+   "depth": 10,
+   "place": "18 km ESE of Güvercinlik, Turkey",
+   "lat": 37.0918,
+   "lon": 27.779
+  },
+  {
+   "id": "us6000ud82",
+   "time": 1795535722846,
+   "mag": 4.2,
+   "depth": 10,
+   "place": "14 km SSE of Kónitsa, Greece",
+   "lat": 39.9395,
+   "lon": 20.8439
+  },
+  {
+   "id": "hv75075932",
+   "time": 1795537580580,
+   "mag": 2.54,
+   "depth": 27.24,
+   "place": "27 km SW of Laupāhoehoe, Hawaii",
+   "lat": 19.7776666666667,
+   "lon": -155.385666666667
+  },
+  {
+   "id": "aka2026xhgksb",
+   "time": 1795538251591,
+   "mag": 4.2,
+   "depth": 44.6,
+   "place": "10 km WSW of Point MacKenzie, Alaska",
+   "lat": 61.32,
+   "lon": -150.154
+  },
+  {
+   "id": "us6000ud9h",
+   "time": 1795538461365,
+   "mag": 4.4,
+   "depth": 136.304,
+   "place": "15 km SW of Kobayashi, Japan",
+   "lat": 31.8911,
+   "lon": 130.8637
+  },
+  {
+   "id": "aka2026xhhuwq",
+   "time": 1795540751533,
+   "mag": 2.5,
+   "depth": 29.4,
+   "place": "128 km WSW of Adak, Alaska",
+   "lat": 51.299,
+   "lon": -178.235
+  },
+  {
+   "id": "aka2026xhiowe",
+   "time": 1795542142686,
+   "mag": 2.8,
+   "depth": 0.6,
+   "place": "88 km SSE of Sand Point, Alaska",
+   "lat": 54.621,
+   "lon": -159.892
+  },
+  {
+   "id": "aka2026xhjlso",
+   "time": 1795543717204,
+   "mag": 2.6,
+   "depth": 75.6,
+   "place": "42 km W of Nanwalek, Alaska",
+   "lat": 59.429,
+   "lon": -152.653
+  },
+  {
+   "id": "aka2026xhkdci",
+   "time": 1795544919411,
+   "mag": 2.9,
+   "depth": 44.2,
+   "place": "10 km WSW of Point MacKenzie, Alaska",
+   "lat": 61.339,
+   "lon": -150.161
+  },
+  {
+   "id": "us6000udau",
+   "time": 1795546046086,
+   "mag": 4.3,
+   "depth": 10,
+   "place": "12 km S of Changning, China",
+   "lat": 28.4712,
+   "lon": 104.9434
+  },
+  {
+   "id": "aka2026xhlzkg",
+   "time": 1795548260450,
+   "mag": 2.5,
+   "depth": 28.2,
+   "place": "32 km SW of Lake Minchumina, Alaska",
+   "lat": 63.649,
+   "lon": -152.711
+  },
+  {
+   "id": "aka2026xhmdpp",
+   "time": 1795548552272,
+   "mag": 2.7,
+   "depth": 5,
+   "place": "133 km E of Chignik, Alaska",
+   "lat": 56.452,
+   "lon": -156.27
+  },
+  {
+   "id": "us6000udb8",
+   "time": 1795552077411,
+   "mag": 4.6,
+   "depth": 50.858,
+   "place": "49 km SW of Ovalle, Chile",
+   "lat": -30.9455,
+   "lon": -71.5206
+  },
+  {
+   "id": "pr71539908",
+   "time": 1795552884350,
+   "mag": 3.39,
+   "depth": 91.28,
+   "place": "38 km SSE of Boca de Yuma, Dominican Republic",
+   "lat": 18.066,
+   "lon": -68.4511666666667
+  },
+  {
+   "id": "aka2026xhounu",
+   "time": 1795553323436,
+   "mag": 3.3,
+   "depth": 79.8,
+   "place": "15 km W of Nikiski, Alaska",
+   "lat": 60.692,
+   "lon": -151.568
+  },
+  {
+   "id": "tx2026xdvvyp",
+   "time": 1795553329586,
+   "mag": 2.8,
+   "depth": 5.8176,
+   "place": "19 km S of Nixon, Texas",
+   "lat": 29.093,
+   "lon": -97.774
+  },
+  {
+   "id": "us6000udbn",
+   "time": 1795554701618,
+   "mag": 5,
+   "depth": 10,
+   "place": "209 km SE of Kokopo, Papua New Guinea",
+   "lat": -5.6002,
+   "lon": 153.6843
+  },
+  {
+   "id": "aka2026xhpzak",
+   "time": 1795555518524,
+   "mag": 2.7,
+   "depth": 11,
+   "place": "51 km S of Chiniak, Alaska",
+   "lat": 57.151,
+   "lon": -152.137
+  },
+  {
+   "id": "aka2026xhqjlg",
+   "time": 1795556151670,
+   "mag": 3.3,
+   "depth": 39.8,
+   "place": "7 km SW of Fox River, Alaska",
+   "lat": 59.806,
+   "lon": -151.037
+  },
+  {
+   "id": "us6000udci",
+   "time": 1795556202151,
+   "mag": 2.8,
+   "depth": 11.313,
+   "place": "56 km NW of Dutch Harbor, Alaska",
+   "lat": 54.2804,
+   "lon": -167.1012
+  },
+  {
+   "id": "us6000udcc",
+   "time": 1795559790355,
+   "mag": 4.5,
+   "depth": 10,
+   "place": "64 km W of San Juan, Peru",
+   "lat": -15.3841,
+   "lon": -75.766
+  },
+  {
+   "id": "aka2026xhtdas",
+   "time": 1795561096413,
+   "mag": 2.5,
+   "depth": 124.7,
+   "place": "69 km ESE of Denali National Park, Alaska",
+   "lat": 63.342,
+   "lon": -150.4
+  },
+  {
+   "id": "us6000udck",
+   "time": 1795562995097,
+   "mag": 4.7,
+   "depth": 35.846,
+   "place": "2 km NNW of Cabatuan, Philippines",
+   "lat": 10.9039,
+   "lon": 122.4796
+  },
+  {
+   "id": "aka2026xhuxyw",
+   "time": 1795564338150,
+   "mag": 3.5,
+   "depth": 5,
+   "place": "240 km SSW of Adak, Alaska",
+   "lat": 49.964,
+   "lon": -178.238
+  }
+ ]
+}

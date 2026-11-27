@@ -1,0 +1,60 @@
+{
+ "days": [
+  {
+   "date": "2026-11-26",
+   "count": 40,
+   "largest": {
+    "mag": 5.7,
+    "place": "Revilla Gigedo Islands region"
+   }
+  },
+  {
+   "date": "2026-11-25",
+   "count": 55,
+   "largest": {
+    "mag": 5.9,
+    "place": "Balleny Islands region"
+   }
+  },
+  {
+   "date": "2026-11-24",
+   "count": 80,
+   "largest": {
+    "mag": 6.4,
+    "place": "Mauritius - Reunion region"
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "count": 49,
+   "largest": {
+    "mag": 6.5,
+    "place": "Vanuatu region"
+   }
+  },
+  {
+   "date": "2026-11-22",
+   "count": 38,
+   "largest": {
+    "mag": 5.4,
+    "place": "224 km NE of Bitung, Indonesia"
+   }
+  },
+  {
+   "date": "2026-11-21",
+   "count": 48,
+   "largest": {
+    "mag": 6.8,
+    "place": "105 km NE of Lospalos, Timor Leste"
+   }
+  },
+  {
+   "date": "2026-11-20",
+   "count": 55,
+   "largest": {
+    "mag": 5.6,
+    "place": "southeast of the Loyalty Islands"
+   }
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+name: Daily canvas
+
+on:
+  schedule:
+    - cron: '30 0 * * *' # 00:30 UTC, for the previous UTC day
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'Only this UTC day (YYYY-MM-DD). Leave empty to fill every missing day.'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-canvas
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Fetch, render and index
+        env:
+          DAY: ${{ inputs.date }}
+        run: node scripts/update.mjs $DAY
+
+      - name: Commit new days
+        run: |
+          git add data public
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+            exit 0
+          fi
+          git config user.name "quakecanvas-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add day(s): $(git diff --cached --name-only data/days | sed 's#.*/##; s#\.json##' | paste -sd ' ')"
+          git push
