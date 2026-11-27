@@ -74,8 +74,13 @@ Reference sketches with fake data are in `reference/sketches.html`. Open it in a
 
 - Seeded PRNG (e.g. mulberry32) seeded from the date string; per-quake jitter/phase from a hash of the USGS event id. No `Math.random()` anywhere in render code.
 - One render module, written against the **Canvas 2D API**, used both in the browser and in Node (via `@napi-rs/canvas` or `skia-canvas`), so the PNG and the on-screen art match exactly.
-- Aspect ratio ~16:10. Render on screen at device resolution; PNG at 2400 px wide.
+- Aspect ratio ~16:10. PNG at 2400 px wide (2400×1500).
+- **The pages show the pre-rendered PNG, not a live render (decided by Mart, Nov 2026).** Rendering is cheap on normal days (0.2 to 0.4 s in Node) but takes 6 to 9 s on extreme days, which is too slow live on a phone. The shared module still runs in the browser (`preview/index.html`; matches the Node PNG pixel for pixel in Chromium), so a live layer, e.g. for hover details in step 5, stays possible.
+- Node's built-in `fetch` ignores `HTTPS_PROXY`; in the Claude cloud sandbox run fetching scripts with `NODE_USE_ENV_PROXY=1`. Not needed in GitHub Actions.
 - Edge cases: a day with 0 quakes ≥ 2.5 (practically never, but handle it: blank paper / flat lines, with a quiet caption); a day with a M8+ (make sure sizes are capped so one drop cannot swallow the canvas).
+- **Very busy days (decided by Mart, Nov 2026):** on days with hundreds of quakes (e.g. Tohoku 2011-03-11, 587 quakes) the combined ink of all drops fills the whole canvas and runs off the edges, with no paper left around it. This is intended: an honest picture of that day. Do not scale drops down on busy days.
+- **Day's largest quake in Suminagashi:** when many later quakes follow it, the vermilion drop is stretched into a thin rim and can almost disappear. Mart likes this; leave it.
+- **Helicorder trace is continuous:** one day-long trace cut into 24 hour rows, so a wave packet that starts late in an hour carries on at the start of the next row (never clipped at the right edge). Packets still ringing at 24:00 run off the end of the sheet. Only the row in which the largest quake starts is drawn in red.
 
 ---
 
