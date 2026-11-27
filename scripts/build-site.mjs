@@ -105,9 +105,15 @@ function dayBody(day, prev, next) {
 }
 
 function galleryBody(days) {
+  // Phones show one full-width column, so they need the 1200 px copy;
+  // wider screens show several columns of about 15-19rem.
+  const thumb = (date, v) => `<img class="only-${v}" src="${img(date, v, '-600.webp')}"
+      srcset="${img(date, v, '-600.webp')} 600w, ${img(date, v, '-1200.webp')} 1200w"
+      sizes="(max-width: 699px) calc(100vw - 32px), (max-width: 1100px) 44vw, 19rem"
+      width="600" height="375" loading="lazy" decoding="async" alt="">`;
   const items = days.map((d) => `  <li><a href="/day/${d.date}/">
-    <img class="only-suminagashi" src="${img(d.date, 'suminagashi', '-600.webp')}" width="600" height="375" loading="lazy" decoding="async" alt="">
-    <img class="only-helicorder" src="${img(d.date, 'helicorder', '-600.webp')}" width="600" height="375" loading="lazy" decoding="async" alt="">
+    ${thumb(d.date, 'suminagashi')}
+    ${thumb(d.date, 'helicorder')}
     <span>${longDate(d.date)}</span></a></li>`).join('\n');
   return `<main class="gallery">
 <h1>Gallery</h1>
