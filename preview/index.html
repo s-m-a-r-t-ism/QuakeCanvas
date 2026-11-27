@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quake Canvas renderer preview</title>
+<style>
+  body { margin: 0; background: #888; }
+  canvas { display: block; width: 100%; height: auto; }
+</style>
+</head>
+<body>
+<!-- Dev-only preview of the shared renderers in the browser.
+     Usage: /preview/?day=/spike-out/2026-10-24.json&v=suminagashi&w=2400 -->
+<canvas id="art"></canvas>
+<script type="module">
+  import { prepareDay } from '../src/render/day.js';
+  import { renderSuminagashi } from '../src/render/suminagashi.js';
+  import { renderHelicorder } from '../src/render/helicorder.js';
+
+  const p = new URLSearchParams(location.search);
+  const versions = { suminagashi: renderSuminagashi, helicorder: renderHelicorder };
+  const render = versions[p.get('v') || 'suminagashi'];
+  const width = Number(p.get('w')) || Math.round(innerWidth * devicePixelRatio);
+  const height = Math.round((width * 10) / 16);
+  const dayFile = await (await fetch(p.get('day'))).json();
+  const canvas = document.getElementById('art');
+  canvas.width = width;
+  canvas.height = height;
+  const t0 = performance.now();
+  render(canvas.getContext('2d'), width, height, prepareDay(dayFile));
+  document.title = 'done ' + Math.round(performance.now() - t0);
+</script>
+</body>
+</html>

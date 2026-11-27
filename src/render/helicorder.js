@@ -24,35 +24,46 @@ export function renderHelicorder(ctx, width, height, day) {
   const gap = (H - top - bot) / rows;
   const x0 = 70, w = W - 140, K = SAMPLES;
 
-  // Bucket quakes by hour once.
-  const byHour = Array.from({ length: rows }, () => []);
-  for (const q of day.quakes) byHour[Math.floor(q.t)].push(q);
+  // One continuous trace for the whole day, cut into 24 hour rows afterwards,
+  // like the paper on a drum recorder: a wave packet that starts late in an
+  // hour carries on at the start of the next row. Packets still ringing at
+  // 24:00 run off the end of the day's sheet.
+  const total = rows * K;
+  const trace = new Float32Array(total);
 
+  // Background noise, row by row (same sequence as the approved sketch).
   for (let h = 0; h < rows; h++) {
-    const yb = top + h * gap;
-    const v = new Float32Array(K);
     let nz = 0;
     for (let k = 0; k < K; k++) {
       nz = nz * 0.85 + (rng() - 0.5) * 0.5;
-      v[k] = nz * 0.6;
+      trace[h * K + k] = nz * 0.6;
     }
-    let hot = false;
-    for (const q of byHour[h]) {
-      if (q === day.big) hot = true;
-      const xs = (q.t - h) * K;
-      const amp = Math.min(gap * 5, 0.55 * Math.pow(Math.max(0, q.M - 1.8), 2.2));
-      const dec = 5 + 4 * (q.M - 2.5);
-      const lag = 6 + q.d / 35;
-      for (let k = Math.ceil(xs); k < K; k++) {
-        const dx = k - xs;
-        let s = amp * 0.5 * Math.exp(-dx / dec) * (1 - Math.exp(-dx / 1.5)) * Math.sin(dx * 1.1 + q.phase * 6);
-        if (dx > lag) {
-          const d2 = dx - lag;
-          s += amp * Math.exp(-d2 / (dec * 1.4)) * (1 - Math.exp(-d2 / 2)) * Math.sin(d2 * 0.7);
-        }
-        v[k] += s;
+  }
+
+  for (const q of day.quakes) {
+    const xs = q.t * K; // position on the day-long trace, in samples
+    const amp = Math.min(gap * 5, 0.55 * Math.pow(Math.max(0, q.M - 1.8), 2.2));
+    const dec = 5 + 4 * (q.M - 2.5);
+    const lag = 6 + q.d / 35;
+    const len = lag + dec * 1.4 * 12; // beyond this the packet is below 1e-5 of its amplitude
+    const end = Math.min(total, Math.ceil(xs + len));
+    for (let k = Math.ceil(xs); k < end; k++) {
+      const dx = k - xs;
+      let s = amp * 0.5 * Math.exp(-dx / dec) * (1 - Math.exp(-dx / 1.5)) * Math.sin(dx * 1.1 + q.phase * 6);
+      if (dx > lag) {
+        const d2 = dx - lag;
+        s += amp * Math.exp(-d2 / (dec * 1.4)) * (1 - Math.exp(-d2 / 2)) * Math.sin(d2 * 0.7);
       }
+      trace[k] += s;
     }
+  }
+
+  const bigHour = day.big ? Math.floor(day.big.t) : -1;
+
+  for (let h = 0; h < rows; h++) {
+    const yb = top + h * gap;
+    const v = trace.subarray(h * K, (h + 1) * K);
+    const hot = h === bigHour;
     // Occlude what lies below this line (ridgeline look).
     ctx.beginPath();
     ctx.moveTo(x0, yb);
