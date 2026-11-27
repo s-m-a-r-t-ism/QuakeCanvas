@@ -3,7 +3,7 @@
 A website that turns each day's earthquakes into two abstract artworks.
 Live at **https://quakecanvas.smartism.art** (may move to its own domain later, e.g. dailyquakecanvas.com — keep the domain in config, never hard-coded).
 
-Owner: Mart (GitHub `s-m-a-r-t-ism`). Mart is a geologist and painter, not a full-time developer. He works mostly in the Claude desktop app or on his phone, rarely in a terminal.
+Owner: Mart (GitHub `s-m-a-r-t-ism`). Mart is a geologist and painter, not a full-time developer. He works mostly in the Claude desktop app or on his phone (Android, no iPhone: test mobile layouts with Android devices such as Pixel or Galaxy), rarely in a terminal.
 **Talk to Mart in Dutch.** All site copy, code, comments and commit messages are in **English**.
 When a step needs Mart to do something by hand (accounts, secrets, DNS, GitHub settings), say so explicitly and give click-by-click steps for a web UI, not CLI commands.
 

@@ -27,7 +27,7 @@ function summary(day) {
   if (!day.count) return `No earthquakes of magnitude ${MIN_MAGNITUDE} or more`;
   const n = `${day.count} earthquake${day.count === 1 ? '' : 's'}`;
   // Non-breaking space keeps "M 6.4" together on narrow screens.
-  return day.largest ? `${n} · largest M ${fmtMag(day.largest.mag)} · ${day.largest.place ?? 'unknown place'}` : n;
+  return day.largest ? `${n}\u00a0· largest M ${fmtMag(day.largest.mag)}\u00a0· ${day.largest.place ?? 'unknown place'}` : n;
 }
 
 // Runs before first paint, so the remembered version shows without a flash.
@@ -94,7 +94,7 @@ function dayBody(day, prev, next) {
   </figure>
   <div class="caption">
     ${nav(prev, 'prev', 'Previous day', '←')}
-    <p><time datetime="${day.date}">${when}</time> <span class="facts">${esc(summary(day))}</span></p>
+    <p><time datetime="${day.date}">${when}</time>&nbsp;<span class="facts">${esc(summary(day))}</span></p>
     ${nav(next, 'next', 'Next day', '→')}
   </div>
 </main>`;
