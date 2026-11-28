@@ -1,0 +1,258 @@
+{
+ "date": "2026-11-27",
+ "fetchedAt": "2026-11-28T08:14:53.998Z",
+ "quakes": [
+  {
+   "id": "us6000udt9",
+   "time": 1795738020857,
+   "mag": 5.1,
+   "depth": 74.064,
+   "place": "107 km SSE of Auki, Solomon Islands",
+   "lat": -9.5793,
+   "lon": 161.2358
+  },
+  {
+   "id": "us6000udtu",
+   "time": 1795745601018,
+   "mag": 5,
+   "depth": 8.982,
+   "place": "89 km SSE of Sola, Vanuatu",
+   "lat": -14.6253,
+   "lon": 167.8571
+  },
+  {
+   "id": "us6000udu6",
+   "time": 1795753030107,
+   "mag": 4.6,
+   "depth": 42.538,
+   "place": "155 km WNW of Tobelo, Indonesia",
+   "lat": 2.0437,
+   "lon": 126.6462
+  },
+  {
+   "id": "us6000udua",
+   "time": 1795754676196,
+   "mag": 5,
+   "depth": 10,
+   "place": "Off the coast of Aisen, Chile",
+   "lat": -44.568,
+   "lon": -79.7614
+  },
+  {
+   "id": "pr71540173",
+   "time": 1795766205290,
+   "mag": 3.31,
+   "depth": 7.76,
+   "place": "13 km SSW of Guánica, Puerto Rico",
+   "lat": 17.8646666666667,
+   "lon": -66.9663333333333
+  },
+  {
+   "id": "us6000udvv",
+   "time": 1795773788388,
+   "mag": 4.1,
+   "depth": 554.031,
+   "place": "Fiji region",
+   "lat": -20.0627,
+   "lon": -177.9493
+  },
+  {
+   "id": "us6000udw4",
+   "time": 1795777345335,
+   "mag": 4.8,
+   "depth": 35.488,
+   "place": "183 km SSE of Vilyuchinsk, Russia",
+   "lat": 51.3928,
+   "lon": 159.3662
+  },
+  {
+   "id": "pr2026331000",
+   "time": 1795781252020,
+   "mag": 3.52,
+   "depth": 9,
+   "place": "73 km NNW of San Antonio, Puerto Rico",
+   "lat": 19.1303,
+   "lon": -67.2811
+  },
+  {
+   "id": "ci41580744",
+   "time": 1795781985900,
+   "mag": 2.9,
+   "depth": 5.99,
+   "place": "23 km N of Ridgecrest, CA",
+   "lat": 35.8275,
+   "lon": -117.6685
+  },
+  {
+   "id": "us6000udwh",
+   "time": 1795783696841,
+   "mag": 4.5,
+   "depth": 271.603,
+   "place": "131 km WNW of Neiafu, Tonga",
+   "lat": -18.3294,
+   "lon": -175.1805
+  },
+  {
+   "id": "aka2026xmoffn",
+   "time": 1795786154854,
+   "mag": 2.6,
+   "depth": 49.2,
+   "place": "74 km SSW of Nanwalek, Alaska",
+   "lat": 58.704,
+   "lon": -152.196
+  },
+  {
+   "id": "us6000udwp",
+   "time": 1795786806122,
+   "mag": 4.3,
+   "depth": 65.91,
+   "place": "211 km WSW of Tual, Indonesia",
+   "lat": -6.1581,
+   "lon": 130.9194
+  },
+  {
+   "id": "pr71540203",
+   "time": 1795789113210,
+   "mag": 3.37,
+   "depth": 27.26,
+   "place": "115 km N of Charlotte Amalie, U.S. Virgin Islands",
+   "lat": 19.378,
+   "lon": -64.8366666666667
+  },
+  {
+   "id": "hv75077137",
+   "time": 1795789161720,
+   "mag": 2.68,
+   "depth": 6.45,
+   "place": "58 km W of Hawaiian Ocean View, Hawaii",
+   "lat": 19.0118333333333,
+   "lon": -156.319166666667
+  },
+  {
+   "id": "nc75470091",
+   "time": 1795795485450,
+   "mag": 2.78,
+   "depth": 11.8500003814697,
+   "place": "20 km SE of Pinnacles, CA",
+   "lat": 36.425666809082,
+   "lon": -120.958000183105
+  },
+  {
+   "id": "hv75077177",
+   "time": 1795797380380,
+   "mag": 2.6,
+   "depth": 45.74,
+   "place": "53 km W of Hawaiian Ocean View, Hawaii",
+   "lat": 18.9858333333333,
+   "lon": -156.265333333333
+  },
+  {
+   "id": "aka2026xmwxqt",
+   "time": 1795801813569,
+   "mag": 3,
+   "depth": 64.5,
+   "place": "33 km WSW of Nanwalek, Alaska",
+   "lat": 59.285,
+   "lon": -152.491
+  },
+  {
+   "id": "aka2026xmyzzg",
+   "time": 1795805583858,
+   "mag": 2.8,
+   "depth": 56.2,
+   "place": "13 km E of Susitna North, Alaska",
+   "lat": 62.139,
+   "lon": -149.591
+  },
+  {
+   "id": "pr2026331001",
+   "time": 1795810126850,
+   "mag": 3.58,
+   "depth": 74,
+   "place": "24 km SSW of Boca de Yuma, Dominican Republic",
+   "lat": 18.1745,
+   "lon": -68.7018
+  },
+  {
+   "id": "aka2026xndbvp",
+   "time": 1795812914936,
+   "mag": 3.3,
+   "depth": 5.6,
+   "place": "19 km NNE of Willow, Alaska",
+   "lat": 61.918,
+   "lon": -149.96
+  },
+  {
+   "id": "us6000ue0a",
+   "time": 1795816048211,
+   "mag": 4.5,
+   "depth": 10,
+   "place": "Izu Islands, Japan region",
+   "lat": 31.1518,
+   "lon": 140.3307
+  },
+  {
+   "id": "us6000ue09",
+   "time": 1795816479854,
+   "mag": 2.5,
+   "depth": 9.582,
+   "place": "5 km WNW of Laconia, New Hampshire",
+   "lat": 43.5472,
+   "lon": -71.5339
+  },
+  {
+   "id": "nn00927525",
+   "time": 1795818475801,
+   "mag": 3.51,
+   "depth": 4.0396,
+   "place": "21 km SSW of Silver Peak, Nevada",
+   "lat": 37.563,
+   "lon": -117.6843
+  },
+  {
+   "id": "aka2026xnhclh",
+   "time": 1795820146923,
+   "mag": 2.9,
+   "depth": 15.1,
+   "place": "23 km N of Fishhook, Alaska",
+   "lat": 61.959,
+   "lon": -149.23
+  },
+  {
+   "id": "us6000ue0m",
+   "time": 1795820493029,
+   "mag": 3.3,
+   "depth": 5,
+   "place": "19 km SSW of Pinehill, New Mexico",
+   "lat": 34.855,
+   "lon": -108.5239
+  },
+  {
+   "id": "us6000ue0r",
+   "time": 1795822913872,
+   "mag": 4,
+   "depth": 316.637,
+   "place": "51 km SW of Gorontalo, Indonesia",
+   "lat": 0.2415,
+   "lon": 122.7
+  },
+  {
+   "id": "nc75470301",
+   "time": 1795823394580,
+   "mag": 2.58,
+   "depth": 5.30000019073486,
+   "place": "6 km NW of Pinnacles, CA",
+   "lat": 36.5658340454102,
+   "lon": -121.189331054688
+  },
+  {
+   "id": "aka2026xnjflg",
+   "time": 1795823950487,
+   "mag": 2.7,
+   "depth": 167.1,
+   "place": "51 km NE of Pedro Bay, Alaska",
+   "lat": 60.085,
+   "lon": -153.395
+  }
+ ]
+}
