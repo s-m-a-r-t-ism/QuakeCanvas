@@ -1,0 +1,564 @@
+{
+ "date": "2026-11-28",
+ "fetchedAt": "2026-11-29T07:48:11.990Z",
+ "quakes": [
+  {
+   "id": "tx2026xjpkqg",
+   "time": 1795824089482,
+   "mag": 3.1,
+   "depth": 6.8255,
+   "place": "17 km S of Nixon, Texas",
+   "lat": 29.111,
+   "lon": -97.769
+  },
+  {
+   "id": "pr71540248",
+   "time": 1795824363820,
+   "mag": 3.16,
+   "depth": 23.38,
+   "place": "69 km N of Tierras Nuevas Poniente, Puerto Rico",
+   "lat": 19.091,
+   "lon": -66.4423333333333
+  },
+  {
+   "id": "us6000ue12",
+   "time": 1795825219976,
+   "mag": 4.4,
+   "depth": 295.053,
+   "place": "Volcano Islands, Japan region",
+   "lat": 22.0658,
+   "lon": 142.7746
+  },
+  {
+   "id": "us6000ue1a",
+   "time": 1795828125950,
+   "mag": 4.8,
+   "depth": 10,
+   "place": "167 km N of Hicks Bay, New Zealand",
+   "lat": -36.0927,
+   "lon": 178.3785
+  },
+  {
+   "id": "us6000ue1b",
+   "time": 1795828662722,
+   "mag": 5.1,
+   "depth": 10,
+   "place": "73 km NNW of Phôngsali, Laos",
+   "lat": 22.2546,
+   "lon": 101.7463
+  },
+  {
+   "id": "us6000ue1d",
+   "time": 1795829806461,
+   "mag": 4.7,
+   "depth": 55.237,
+   "place": "130 km NE of Bitung, Indonesia",
+   "lat": 2.2665,
+   "lon": 125.9667
+  },
+  {
+   "id": "us6000ue1h",
+   "time": 1795832705520,
+   "mag": 5.2,
+   "depth": 174.617,
+   "place": "93 km W of San Antonio de los Cobres, Argentina",
+   "lat": -24.299,
+   "lon": -67.2363
+  },
+  {
+   "id": "us6000ue1k",
+   "time": 1795834535595,
+   "mag": 4.6,
+   "depth": 78.805,
+   "place": "26 km NNW of Cuya, Chile",
+   "lat": -18.945,
+   "lon": -70.2869
+  },
+  {
+   "id": "aka2026xnpfep",
+   "time": 1795834747178,
+   "mag": 3.1,
+   "depth": 10,
+   "place": "207 km SE of Chiniak, Alaska",
+   "lat": 56.395,
+   "lon": -149.692
+  },
+  {
+   "id": "us6000ue1p",
+   "time": 1795835308526,
+   "mag": 4.2,
+   "depth": 357.811,
+   "place": "216 km NNW of Kuril’sk, Russia",
+   "lat": 47.0585,
+   "lon": 146.9156
+  },
+  {
+   "id": "nc75470411",
+   "time": 1795836808880,
+   "mag": 3.24,
+   "depth": 8.1899995803833,
+   "place": "10 km SSW of San Lucas, CA",
+   "lat": 36.0408325195312,
+   "lon": -121.045669555664
+  },
+  {
+   "id": "aka2026xnqusk",
+   "time": 1795837606520,
+   "mag": 2.8,
+   "depth": 56.3,
+   "place": "22 km NNE of Susitna North, Alaska",
+   "lat": 62.338,
+   "lon": -149.644
+  },
+  {
+   "id": "aka2026xnubpo",
+   "time": 1795843452195,
+   "mag": 2.8,
+   "depth": 73.3,
+   "place": "167 km SSW of Akhiok, Alaska",
+   "lat": 55.573,
+   "lon": -155.284
+  },
+  {
+   "id": "hv75077417",
+   "time": 1795845426990,
+   "mag": 3.25,
+   "depth": 31.39,
+   "place": "17 km WNW of Hāwī, Hawaii",
+   "lat": 20.3251666666667,
+   "lon": -155.980333333333
+  },
+  {
+   "id": "aka2026xnvqjt",
+   "time": 1795846302401,
+   "mag": 4,
+   "depth": 39.5,
+   "place": "10 km WSW of Point MacKenzie, Alaska",
+   "lat": 61.333,
+   "lon": -150.163
+  },
+  {
+   "id": "us6000ue2m",
+   "time": 1795849848993,
+   "mag": 2.7,
+   "depth": 8.254,
+   "place": "34 km SE of Malaga, New Mexico",
+   "lat": 31.9967,
+   "lon": -103.8251
+  },
+  {
+   "id": "us6000ue2z",
+   "time": 1795854638530,
+   "mag": 4.5,
+   "depth": 33.891,
+   "place": "154 km WSW of Banda Aceh, Indonesia",
+   "lat": 4.7979,
+   "lon": 94.1555
+  },
+  {
+   "id": "tx2026xkgoex",
+   "time": 1795855113572,
+   "mag": 3,
+   "depth": 7.913,
+   "place": "15 km SSE of Pearsall, Texas",
+   "lat": 28.763,
+   "lon": -99.036
+  },
+  {
+   "id": "us6000ue32",
+   "time": 1795857400051,
+   "mag": 4.6,
+   "depth": 10,
+   "place": "132 km E of Neiafu, Tonga",
+   "lat": -18.5231,
+   "lon": -172.7339
+  },
+  {
+   "id": "us6000ue3d",
+   "time": 1795863206944,
+   "mag": 2.5,
+   "depth": 5,
+   "place": "30 km WNW of Jeffrey City, Wyoming",
+   "lat": 42.5833,
+   "lon": -108.1827
+  },
+  {
+   "id": "us6000ue3f",
+   "time": 1795864041794,
+   "mag": 4.7,
+   "depth": 161.068,
+   "place": "46 km S of Tobelo, Indonesia",
+   "lat": 1.3146,
+   "lon": 127.9534
+  },
+  {
+   "id": "us6000ue3e",
+   "time": 1795864250727,
+   "mag": 3.3,
+   "depth": 10,
+   "place": "282 km ESE of Chiniak, Alaska",
+   "lat": 56.6557,
+   "lon": -147.9649
+  },
+  {
+   "id": "us6000ue3p",
+   "time": 1795871707475,
+   "mag": 6.7,
+   "depth": 191,
+   "place": "62 km NNW of Yelizovo, Russia",
+   "lat": 53.7048,
+   "lon": 157.9928
+  },
+  {
+   "id": "us6000ue4l",
+   "time": 1795879019394,
+   "mag": 4.2,
+   "depth": 10,
+   "place": "60 km S of San Pedro de Atacama, Chile",
+   "lat": -23.4562,
+   "lon": -68.2182
+  },
+  {
+   "id": "us6000ue4n",
+   "time": 1795879510511,
+   "mag": 4.2,
+   "depth": 132.35,
+   "place": "52 km WNW of Ollagüe, Chile",
+   "lat": -21.0834,
+   "lon": -68.734
+  },
+  {
+   "id": "us6000ue4w",
+   "time": 1795885804081,
+   "mag": 5.5,
+   "depth": 10,
+   "place": "189 km N of Hicks Bay, New Zealand",
+   "lat": -35.8894,
+   "lon": 178.3801
+  },
+  {
+   "id": "ci41581136",
+   "time": 1795887029730,
+   "mag": 5.01,
+   "depth": 12.82,
+   "place": "5 km SW of Manhattan Beach, CA",
+   "lat": 33.85717,
+   "lon": -118.45983
+  },
+  {
+   "id": "ci41581144",
+   "time": 1795887200960,
+   "mag": 2.63,
+   "depth": 14.4,
+   "place": "7 km WSW of Hermosa Beach, CA",
+   "lat": 33.83983,
+   "lon": -118.47583
+  },
+  {
+   "id": "us6000ue52",
+   "time": 1795887494430,
+   "mag": 5.2,
+   "depth": 10,
+   "place": "169 km N of Hicks Bay, New Zealand",
+   "lat": -36.0716,
+   "lon": 178.3801
+  },
+  {
+   "id": "us6000ue5a",
+   "time": 1795888286867,
+   "mag": 4.3,
+   "depth": 166.345,
+   "place": "5 km NE of Imabetsu, Japan",
+   "lat": 41.206,
+   "lon": 140.5379
+  },
+  {
+   "id": "ci41581272",
+   "time": 1795888896370,
+   "mag": 3.68,
+   "depth": 10.1,
+   "place": "5 km SW of Manhattan Beach, CA",
+   "lat": 33.85683,
+   "lon": -118.4595
+  },
+  {
+   "id": "nc75470926",
+   "time": 1795889265440,
+   "mag": 2.54,
+   "depth": 35.3300018310547,
+   "place": "22 km SSE of Somes Bar, CA",
+   "lat": 41.1961669921875,
+   "lon": -123.376335144043
+  },
+  {
+   "id": "us6000ue5j",
+   "time": 1795889947378,
+   "mag": 4.2,
+   "depth": 10,
+   "place": "13 km E of Zangguy, China",
+   "lat": 37.2798,
+   "lon": 78.9142
+  },
+  {
+   "id": "ci41581368",
+   "time": 1795890570290,
+   "mag": 2.72,
+   "depth": 10.56,
+   "place": "8 km WSW of Manhattan Beach, CA",
+   "lat": 33.85767,
+   "lon": -118.4905
+  },
+  {
+   "id": "ci41581376",
+   "time": 1795890645560,
+   "mag": 3.7,
+   "depth": 13.26,
+   "place": "6 km WSW of Hermosa Beach, CA",
+   "lat": 33.84867,
+   "lon": -118.46117
+  },
+  {
+   "id": "ci41581384",
+   "time": 1795890693510,
+   "mag": 2.69,
+   "depth": 15.96,
+   "place": "8 km WSW of Hermosa Beach, CA",
+   "lat": 33.83667,
+   "lon": -118.486
+  },
+  {
+   "id": "ci41581392",
+   "time": 1795890749920,
+   "mag": 2.97,
+   "depth": 12.96,
+   "place": "8 km WSW of Hermosa Beach, CA",
+   "lat": 33.84617,
+   "lon": -118.48116
+  },
+  {
+   "id": "aka2026xoukre",
+   "time": 1795890884112,
+   "mag": 2.5,
+   "depth": 14.4,
+   "place": "31 km SSE of Nelchina, Alaska",
+   "lat": 61.714,
+   "lon": -146.621
+  },
+  {
+   "id": "ci41581448",
+   "time": 1795892609820,
+   "mag": 3.77,
+   "depth": 13.74,
+   "place": "6 km SW of Manhattan Beach, CA",
+   "lat": 33.85367,
+   "lon": -118.4655
+  },
+  {
+   "id": "us6000ue6i",
+   "time": 1795892681002,
+   "mag": 4.1,
+   "depth": 10,
+   "place": "128 km S of Unalaska, Alaska",
+   "lat": 52.7192,
+   "lon": -166.6393
+  },
+  {
+   "id": "us6000ue69",
+   "time": 1795893935317,
+   "mag": 4.5,
+   "depth": 10,
+   "place": "Bonin Islands, Japan region",
+   "lat": 26.2373,
+   "lon": 143.6868
+  },
+  {
+   "id": "ci41581488",
+   "time": 1795894046550,
+   "mag": 2.54,
+   "depth": 12.42,
+   "place": "7 km WSW of Hermosa Beach, CA",
+   "lat": 33.847,
+   "lon": -118.478
+  },
+  {
+   "id": "ci41581512",
+   "time": 1795894881010,
+   "mag": 4.5,
+   "depth": 12.75,
+   "place": "7 km WSW of Manhattan Beach, CA",
+   "lat": 33.852,
+   "lon": -118.47033
+  },
+  {
+   "id": "nc75470976",
+   "time": 1795894900050,
+   "mag": 2.83,
+   "depth": 21.0599994659424,
+   "place": "26 km W of Petrolia, CA",
+   "lat": 40.2958335876465,
+   "lon": -124.587669372559
+  },
+  {
+   "id": "ci41581520",
+   "time": 1795894984750,
+   "mag": 3.42,
+   "depth": 11.68,
+   "place": "8 km WSW of Manhattan Beach, CA",
+   "lat": 33.84683,
+   "lon": -118.4895
+  },
+  {
+   "id": "ci41581616",
+   "time": 1795896401010,
+   "mag": 2.53,
+   "depth": 11.34,
+   "place": "8 km WSW of Manhattan Beach, CA",
+   "lat": 33.84967,
+   "lon": -118.4825
+  },
+  {
+   "id": "us6000ue6n",
+   "time": 1795896813040,
+   "mag": 5.1,
+   "depth": 10,
+   "place": "53 km SSW of Watson Lake, Canada",
+   "lat": 59.632,
+   "lon": -129.1415
+  },
+  {
+   "id": "us6000ue6v",
+   "time": 1795897234457,
+   "mag": 4.5,
+   "depth": 90.597,
+   "place": "10 km ENE of Ambon, Indonesia",
+   "lat": -3.6774,
+   "lon": 128.2728
+  },
+  {
+   "id": "us6000ue6y",
+   "time": 1795898426908,
+   "mag": 2.7,
+   "depth": 5,
+   "place": "176 km NNE of Yakutat, Alaska",
+   "lat": 61.0076,
+   "lon": -138.4946
+  },
+  {
+   "id": "us6000ue72",
+   "time": 1795899806866,
+   "mag": 5.2,
+   "depth": 33.526,
+   "place": "171 km NW of Tobelo, Indonesia",
+   "lat": 2.8645,
+   "lon": 126.9632
+  },
+  {
+   "id": "us6000ue76",
+   "time": 1795900366768,
+   "mag": 5,
+   "depth": 35.716,
+   "place": "174 km NW of Tobelo, Indonesia",
+   "lat": 2.8818,
+   "lon": 126.934
+  },
+  {
+   "id": "us6000ue77",
+   "time": 1795900465196,
+   "mag": 5.1,
+   "depth": 31.172,
+   "place": "191 km NW of Tobelo, Indonesia",
+   "lat": 2.7907,
+   "lon": 126.6526
+  },
+  {
+   "id": "ci41581736",
+   "time": 1795900589590,
+   "mag": 2.78,
+   "depth": 11.83,
+   "place": "6 km WSW of Hermosa Beach, CA",
+   "lat": 33.84667,
+   "lon": -118.45867
+  },
+  {
+   "id": "ci41581824",
+   "time": 1795903691540,
+   "mag": 3.97,
+   "depth": 12.59,
+   "place": "7 km WSW of Manhattan Beach, CA",
+   "lat": 33.85867,
+   "lon": -118.47467
+  },
+  {
+   "id": "ci41581864",
+   "time": 1795904876350,
+   "mag": 3.93,
+   "depth": 11.39,
+   "place": "8 km WSW of Manhattan Beach, CA",
+   "lat": 33.865,
+   "lon": -118.4935
+  },
+  {
+   "id": "us6000ue7n",
+   "time": 1795906001214,
+   "mag": 4.4,
+   "depth": 55.482,
+   "place": "19 km ENE of Kuji, Japan",
+   "lat": 40.229,
+   "lon": 141.9897
+  },
+  {
+   "id": "aka2026xpdgdc",
+   "time": 1795906762750,
+   "mag": 2.6,
+   "depth": 0.6,
+   "place": "74 km WNW of Petersville, Alaska",
+   "lat": 62.678,
+   "lon": -152.161
+  },
+  {
+   "id": "us6000ue7s",
+   "time": 1795906900538,
+   "mag": 4.2,
+   "depth": 199.577,
+   "place": "53 km E of Khorugh, Tajikistan",
+   "lat": 37.4692,
+   "lon": 72.1539
+  },
+  {
+   "id": "ci41581936",
+   "time": 1795907758190,
+   "mag": 2.6,
+   "depth": 13.02,
+   "place": "7 km WSW of Hermosa Beach, CA",
+   "lat": 33.84467,
+   "lon": -118.4735
+  },
+  {
+   "id": "ci41581944",
+   "time": 1795908582720,
+   "mag": 2.51,
+   "depth": 11.39,
+   "place": "7 km WSW of Hermosa Beach, CA",
+   "lat": 33.84417,
+   "lon": -118.47067
+  },
+  {
+   "id": "us6000ue7w",
+   "time": 1795908696279,
+   "mag": 4.8,
+   "depth": 10,
+   "place": "204 km E of Sola, Vanuatu",
+   "lat": -13.8795,
+   "lon": 169.4471
+  },
+  {
+   "id": "ci41581976",
+   "time": 1795909346410,
+   "mag": 3.5,
+   "depth": 12.1,
+   "place": "6 km WSW of Manhattan Beach, CA",
+   "lat": 33.86067,
+   "lon": -118.466
+  }
+ ]
+}

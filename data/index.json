@@ -1,6 +1,14 @@
 {
  "days": [
   {
+   "date": "2026-11-28",
+   "count": 62,
+   "largest": {
+    "mag": 6.7,
+    "place": "62 km NNW of Yelizovo, Russia"
+   }
+  },
+  {
    "date": "2026-11-27",
    "count": 28,
    "largest": {
