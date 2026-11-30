@@ -1,0 +1,402 @@
+{
+ "date": "2026-11-29",
+ "fetchedAt": "2026-11-30T08:50:07.158Z",
+ "quakes": [
+  {
+   "id": "us6000ue82",
+   "time": 1795911212331,
+   "mag": 4.4,
+   "depth": 10,
+   "place": "73 km SE of Hicks Bay, New Zealand",
+   "lat": -38.139,
+   "lon": 178.792
+  },
+  {
+   "id": "us6000ue84",
+   "time": 1795912045579,
+   "mag": 4.4,
+   "depth": 118.019,
+   "place": "104 km SSE of San Agustín de Valle Fértil, Argentina",
+   "lat": -31.5256,
+   "lon": -67.1076
+  },
+  {
+   "id": "ci41582024",
+   "time": 1795912292340,
+   "mag": 2.96,
+   "depth": 12.2,
+   "place": "5 km W of Hermosa Beach, CA",
+   "lat": 33.85467,
+   "lon": -118.45067
+  },
+  {
+   "id": "us6000ue8e",
+   "time": 1795914260606,
+   "mag": 4.5,
+   "depth": 35,
+   "place": "164 km NW of Tobelo, Indonesia",
+   "lat": 2.8097,
+   "lon": 126.9891
+  },
+  {
+   "id": "us6000ue8i",
+   "time": 1795915850463,
+   "mag": 5.4,
+   "depth": 35,
+   "place": "170 km NW of Tobelo, Indonesia",
+   "lat": 2.734,
+   "lon": 126.851
+  },
+  {
+   "id": "aka2026xpirru",
+   "time": 1795916558872,
+   "mag": 3.6,
+   "depth": 42.9,
+   "place": "Rat Islands, Aleutian Islands, Alaska",
+   "lat": 51.46,
+   "lon": 177.782
+  },
+  {
+   "id": "hv75077672",
+   "time": 1795917679520,
+   "mag": 2.66,
+   "depth": 6.47,
+   "place": "12 km SSE of Volcano, Hawaii",
+   "lat": 19.344,
+   "lon": -155.179833333333
+  },
+  {
+   "id": "aka2026xpjshj",
+   "time": 1795918404623,
+   "mag": 2.9,
+   "depth": 14.3,
+   "place": "95 km SSE of Atka, Alaska",
+   "lat": 51.409,
+   "lon": -173.655
+  },
+  {
+   "id": "aka2026xpjtiq",
+   "time": 1795918507483,
+   "mag": 2.5,
+   "depth": 35.8,
+   "place": "45 km S of Port Graham, Alaska",
+   "lat": 58.942,
+   "lon": -151.733
+  },
+  {
+   "id": "us6000ue8s",
+   "time": 1795919279301,
+   "mag": 5.1,
+   "depth": 10,
+   "place": "182 km N of Hicks Bay, New Zealand",
+   "lat": -35.9585,
+   "lon": 178.4101
+  },
+  {
+   "id": "pr71540293",
+   "time": 1795922562870,
+   "mag": 3.24,
+   "depth": 47.11,
+   "place": "65 km NNE of Punta Cana, Dominican Republic",
+   "lat": 19.1046666666667,
+   "lon": -68.108
+  },
+  {
+   "id": "ci41582168",
+   "time": 1795925339870,
+   "mag": 3.95,
+   "depth": 12.35,
+   "place": "5 km WSW of Hermosa Beach, CA",
+   "lat": 33.85017,
+   "lon": -118.45517
+  },
+  {
+   "id": "us6000ue96",
+   "time": 1795925650013,
+   "mag": 5.1,
+   "depth": 10,
+   "place": "78 km SSW of Lakatoro, Vanuatu",
+   "lat": -16.7684,
+   "lon": 167.1811
+  },
+  {
+   "id": "aka2026xpnucr",
+   "time": 1795925677140,
+   "mag": 2.6,
+   "depth": 2.1,
+   "place": "80 km S of Kaktovik, Alaska",
+   "lat": 69.414,
+   "lon": -143.501
+  },
+  {
+   "id": "us6000ue97",
+   "time": 1795925831625,
+   "mag": 5,
+   "depth": 38.294,
+   "place": "36 km WNW of Naha, Japan",
+   "lat": 26.3381,
+   "lon": 127.3433
+  },
+  {
+   "id": "us6000ue9f",
+   "time": 1795928064382,
+   "mag": 4.9,
+   "depth": 35,
+   "place": "182 km NW of Tobelo, Indonesia",
+   "lat": 2.8131,
+   "lon": 126.7744
+  },
+  {
+   "id": "us6000ue9g",
+   "time": 1795928390212,
+   "mag": 4.3,
+   "depth": 83.63,
+   "place": "57 km SSW of Wakefield, New Zealand",
+   "lat": -41.8352,
+   "lon": 172.6781
+  },
+  {
+   "id": "ci41582240",
+   "time": 1795928840790,
+   "mag": 3.33,
+   "depth": 12.5,
+   "place": "6 km WSW of Hermosa Beach, CA",
+   "lat": 33.85183,
+   "lon": -118.45934
+  },
+  {
+   "id": "us6000ue9k",
+   "time": 1795929010775,
+   "mag": 3.8,
+   "depth": 22.001,
+   "place": "5 km SW of Lakeside, Montana",
+   "lat": 47.9898,
+   "lon": -114.2819
+  },
+  {
+   "id": "pr71540328",
+   "time": 1795934877910,
+   "mag": 2.78,
+   "depth": 15.79,
+   "place": "18 km NNW of Camuy, Puerto Rico",
+   "lat": 18.6406666666667,
+   "lon": -66.9018333333333
+  },
+  {
+   "id": "us6000uea3",
+   "time": 1795934965877,
+   "mag": 4.2,
+   "depth": 35.884,
+   "place": "119 km S of Pýrgos, Greece",
+   "lat": 33.9404,
+   "lon": 25.3032
+  },
+  {
+   "id": "us6000uea9",
+   "time": 1795937699746,
+   "mag": 5.3,
+   "depth": 10,
+   "place": "central Mid-Atlantic Ridge",
+   "lat": 8.2395,
+   "lon": -39.5199
+  },
+  {
+   "id": "us6000ueaf",
+   "time": 1795941497301,
+   "mag": 4.6,
+   "depth": 74.947,
+   "place": "59 km NE of Lae, Papua New Guinea",
+   "lat": -6.3175,
+   "lon": 147.3531
+  },
+  {
+   "id": "ci41582416",
+   "time": 1795941759450,
+   "mag": 2.99,
+   "depth": 12.49,
+   "place": "5 km SW of Manhattan Beach, CA",
+   "lat": 33.85833,
+   "lon": -118.45483
+  },
+  {
+   "id": "us6000ueb2",
+   "time": 1795950836478,
+   "mag": 4.4,
+   "depth": 534.174,
+   "place": "209 km N of Metinaro, Timor Leste",
+   "lat": -6.6464,
+   "lon": 125.5423
+  },
+  {
+   "id": "aka2026xqcfnk",
+   "time": 1795951697058,
+   "mag": 3.4,
+   "depth": 10.4,
+   "place": "98 km SE of Akutan, Alaska",
+   "lat": 53.498,
+   "lon": -164.726
+  },
+  {
+   "id": "aka2026xqdsfj",
+   "time": 1795954376922,
+   "mag": 3.1,
+   "depth": 14.3,
+   "place": "6 km WNW of Houston, Alaska",
+   "lat": 61.647,
+   "lon": -149.942
+  },
+  {
+   "id": "pr71540348",
+   "time": 1795955846820,
+   "mag": 3.17,
+   "depth": 6.73,
+   "place": "76 km NNE of Suárez, Puerto Rico",
+   "lat": 19.1056666666667,
+   "lon": -65.6788333333333
+  },
+  {
+   "id": "pr71540358",
+   "time": 1795961701650,
+   "mag": 3.05,
+   "depth": 26,
+   "place": "74 km NNE of Suárez, Puerto Rico",
+   "lat": 19.0761666666667,
+   "lon": -65.6671666666667
+  },
+  {
+   "id": "aka2026xqitxb",
+   "time": 1795963491040,
+   "mag": 3,
+   "depth": 5,
+   "place": "34 km E of Denali National Park, Alaska",
+   "lat": 63.582,
+   "lon": -151.04
+  },
+  {
+   "id": "us6000uebr",
+   "time": 1795965542767,
+   "mag": 4.5,
+   "depth": 168.059,
+   "place": "70 km WSW of Modisi, Indonesia",
+   "lat": 0.1226,
+   "lon": 123.8897
+  },
+  {
+   "id": "aka2026xqkqyr",
+   "time": 1795966885168,
+   "mag": 2.5,
+   "depth": 201.4,
+   "place": "37 km ENE of Port Alsworth, Alaska",
+   "lat": 60.324,
+   "lon": -153.689
+  },
+  {
+   "id": "us6000uebx",
+   "time": 1795968013413,
+   "mag": 2.5,
+   "depth": 7.011,
+   "place": "63 km S of Whites City, New Mexico",
+   "lat": 31.61,
+   "lon": -104.4985
+  },
+  {
+   "id": "us6000uec7",
+   "time": 1795971877471,
+   "mag": 4.5,
+   "depth": 188.452,
+   "place": "61 km NNW of Yelizovo, Russia",
+   "lat": 53.6988,
+   "lon": 158.034
+  },
+  {
+   "id": "ci41582824",
+   "time": 1795972788150,
+   "mag": 2.97,
+   "depth": 11.66,
+   "place": "6 km WSW of Hermosa Beach, CA",
+   "lat": 33.848,
+   "lon": -118.46117
+  },
+  {
+   "id": "aka2026xqpbex",
+   "time": 1795974790603,
+   "mag": 3.5,
+   "depth": 18.1,
+   "place": "124 km WSW of Adak, Alaska",
+   "lat": 51.33,
+   "lon": -178.205
+  },
+  {
+   "id": "us6000ueci",
+   "time": 1795980762642,
+   "mag": 4.6,
+   "depth": 10,
+   "place": "5 km SSW of Bayano, Panama",
+   "lat": 7.5906,
+   "lon": -80.3943
+  },
+  {
+   "id": "uu80166726",
+   "time": 1795983172850,
+   "mag": 3.2,
+   "depth": 4.16,
+   "place": "14 km NNE of Milford, Utah",
+   "lat": 38.508,
+   "lon": -112.918833333333
+  },
+  {
+   "id": "us6000uecw",
+   "time": 1795984147811,
+   "mag": 5.2,
+   "depth": 10,
+   "place": "173 km NW of Sola, Vanuatu",
+   "lat": -12.8423,
+   "lon": 166.345
+  },
+  {
+   "id": "tx2026xnbtiv",
+   "time": 1795987644702,
+   "mag": 3.1,
+   "depth": 6.6125,
+   "place": "36 km NW of Toyah, Texas",
+   "lat": 31.549,
+   "lon": -104.058
+  },
+  {
+   "id": "us6000ued7",
+   "time": 1795988899702,
+   "mag": 5,
+   "depth": 10,
+   "place": "104 km ENE of Georgetown, Saint Helena",
+   "lat": -7.6218,
+   "lon": -13.5129
+  },
+  {
+   "id": "us6000ued6",
+   "time": 1795989262785,
+   "mag": 2.5,
+   "depth": 9.141,
+   "place": "31 km NW of Toyah, Texas",
+   "lat": 31.4933,
+   "lon": -104.0472
+  },
+  {
+   "id": "pr2026333000",
+   "time": 1795991773190,
+   "mag": 3.52,
+   "depth": 21,
+   "place": "35 km NE of Miches, Dominican Republic",
+   "lat": 19.1795,
+   "lon": -68.7806
+  },
+  {
+   "id": "nc75471581",
+   "time": 1795995466500,
+   "mag": 3.25,
+   "depth": 23.0799999237061,
+   "place": "81 km W of Petrolia, CA",
+   "lat": 40.3639984130859,
+   "lon": -125.240501403809
+  }
+ ]
+}
