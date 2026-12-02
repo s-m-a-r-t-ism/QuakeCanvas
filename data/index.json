@@ -1,6 +1,14 @@
 {
  "days": [
   {
+   "date": "2026-12-01",
+   "count": 53,
+   "largest": {
+    "mag": 5,
+    "place": "south of the Fiji Islands"
+   }
+  },
+  {
    "date": "2026-11-30",
    "count": 168,
    "largest": {
