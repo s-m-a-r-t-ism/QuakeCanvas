@@ -1,6 +1,22 @@
 {
  "days": [
   {
+   "date": "2026-12-03",
+   "count": 102,
+   "largest": {
+    "mag": 5.7,
+    "place": "262 km WSW of Adak, Alaska"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "count": 89,
+   "largest": {
+    "mag": 5.4,
+    "place": "192 km NW of Tobelo, Indonesia"
+   }
+  },
+  {
    "date": "2026-12-01",
    "count": 53,
    "largest": {

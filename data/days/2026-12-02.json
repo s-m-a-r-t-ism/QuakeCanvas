@@ -1,0 +1,807 @@
+{
+ "date": "2026-12-02",
+ "fetchedAt": "2026-12-04T01:19:46.734Z",
+ "quakes": [
+  {
+   "id": "nc75472571",
+   "time": 1796170818600,
+   "mag": 2.52,
+   "depth": 11.8400001525879,
+   "place": "12 km WSW of Avenal, CA",
+   "lat": 35.9821662902832,
+   "lon": -120.256500244141
+  },
+  {
+   "id": "us6000uey4",
+   "time": 1796171079898,
+   "mag": 4.7,
+   "depth": 11.538,
+   "place": "20 km WNW of Tyrma, Russia",
+   "lat": 50.1239,
+   "lon": 131.8913
+  },
+  {
+   "id": "us6000uey3",
+   "time": 1796171160484,
+   "mag": 3.8,
+   "depth": 10,
+   "place": "292 km ESE of Attu Station, Alaska",
+   "lat": 51.8737,
+   "lon": 177.1827
+  },
+  {
+   "id": "aka2026xuuuzw",
+   "time": 1796172271109,
+   "mag": 2.5,
+   "depth": 11,
+   "place": "104 km N of Yakutat, Alaska",
+   "lat": 60.481,
+   "lon": -139.674
+  },
+  {
+   "id": "us6000uey8",
+   "time": 1796173583489,
+   "mag": 4.7,
+   "depth": 108.158,
+   "place": "22 km S of Hihifo, Tonga",
+   "lat": -16.1538,
+   "lon": -173.8326
+  },
+  {
+   "id": "us6000uffv",
+   "time": 1796175286690,
+   "mag": 2.8,
+   "depth": 35,
+   "place": "55 km SE of Unalaska, Alaska",
+   "lat": 53.5255,
+   "lon": -165.9254
+  },
+  {
+   "id": "us6000ueyt",
+   "time": 1796177605169,
+   "mag": 4.3,
+   "depth": 7.507,
+   "place": "266 km ESE of Attu Station, Alaska",
+   "lat": 51.7207,
+   "lon": 176.6302
+  },
+  {
+   "id": "aka2026xuxvlz",
+   "time": 1796177702039,
+   "mag": 3.4,
+   "depth": 7.5,
+   "place": "Rat Islands, Aleutian Islands, Alaska",
+   "lat": 51.857,
+   "lon": 177.453
+  },
+  {
+   "id": "us6000ueye",
+   "time": 1796177729307,
+   "mag": 4.5,
+   "depth": 35,
+   "place": "285 km ESE of Attu Station, Alaska",
+   "lat": 51.4991,
+   "lon": 176.7419
+  },
+  {
+   "id": "us6000uez0",
+   "time": 1796177831539,
+   "mag": 3.3,
+   "depth": 35,
+   "place": "96 km SSE of Sand Point, Alaska",
+   "lat": 54.5229,
+   "lon": -159.9701
+  },
+  {
+   "id": "us6000ufg2",
+   "time": 1796178768486,
+   "mag": 3.2,
+   "depth": 10.429,
+   "place": "294 km ESE of Attu Station, Alaska",
+   "lat": 51.8762,
+   "lon": 177.2109
+  },
+  {
+   "id": "us6000uez1",
+   "time": 1796179666446,
+   "mag": 3.1,
+   "depth": 2.408,
+   "place": "Rat Islands, Aleutian Islands, Alaska",
+   "lat": 51.7882,
+   "lon": 177.3038
+  },
+  {
+   "id": "us6000uez2",
+   "time": 1796180085319,
+   "mag": 3.3,
+   "depth": 12.566,
+   "place": "299 km ESE of Attu Station, Alaska",
+   "lat": 51.8543,
+   "lon": 177.2677
+  },
+  {
+   "id": "aka2026xuzgkh",
+   "time": 1796180245806,
+   "mag": 5.2,
+   "depth": 69.7,
+   "place": "33 km WSW of Nanwalek, Alaska",
+   "lat": 59.243,
+   "lon": -152.47
+  },
+  {
+   "id": "us6000ueys",
+   "time": 1796180311877,
+   "mag": 4.6,
+   "depth": 79.83,
+   "place": "150 km E of Kuril’sk, Russia",
+   "lat": 45.357,
+   "lon": 149.7926
+  },
+  {
+   "id": "us6000ueyv",
+   "time": 1796181527226,
+   "mag": 4.6,
+   "depth": 71.25,
+   "place": "40 km WNW of Kirakira, Solomon Islands",
+   "lat": -10.2983,
+   "lon": 161.5842
+  },
+  {
+   "id": "aka2026xuzyti",
+   "time": 1796181537404,
+   "mag": 3.3,
+   "depth": 195,
+   "place": "26 km N of Atka, Alaska",
+   "lat": 52.435,
+   "lon": -174.235
+  },
+  {
+   "id": "us6000uezq",
+   "time": 1796184411844,
+   "mag": 3.2,
+   "depth": 7.287,
+   "place": "Rat Islands, Aleutian Islands, Alaska",
+   "lat": 51.7437,
+   "lon": 177.2362
+  },
+  {
+   "id": "us6000uez8",
+   "time": 1796184647885,
+   "mag": 4.8,
+   "depth": 40.353,
+   "place": "156 km S of Severo-Kuril’sk, Russia",
+   "lat": 49.2675,
+   "lon": 156.032
+  },
+  {
+   "id": "aka2026xvchem",
+   "time": 1796185709444,
+   "mag": 3.3,
+   "depth": 6.1,
+   "place": "Rat Islands, Aleutian Islands, Alaska",
+   "lat": 51.812,
+   "lon": 177.358
+  },
+  {
+   "id": "us6000uezb",
+   "time": 1796185938484,
+   "mag": 4.4,
+   "depth": 10,
+   "place": "43 km SE of Yilan, Taiwan",
+   "lat": 24.4446,
+   "lon": 122.0069
+  },
+  {
+   "id": "aka2026xvcknj",
+   "time": 1796185940718,
+   "mag": 3.4,
+   "depth": 8.3,
+   "place": "Rat Islands, Aleutian Islands, Alaska",
+   "lat": 51.918,
+   "lon": 177.378
+  },
+  {
+   "id": "aka2026xvdfhz",
+   "time": 1796187365821,
+   "mag": 3.3,
+   "depth": 6.8,
+   "place": "293 km ESE of Attu Station, Alaska",
+   "lat": 51.683,
+   "lon": 177.048
+  },
+  {
+   "id": "aka2026xvdqji",
+   "time": 1796188155116,
+   "mag": 4.8,
+   "depth": 38.1,
+   "place": "9 km NW of Point MacKenzie, Alaska",
+   "lat": 61.414,
+   "lon": -150.122
+  },
+  {
+   "id": "aka2026xvdvvh",
+   "time": 1796188522047,
+   "mag": 3.5,
+   "depth": 4,
+   "place": "298 km ESE of Attu Station, Alaska",
+   "lat": 51.806,
+   "lon": 177.219
+  },
+  {
+   "id": "aka2026xvdyvz",
+   "time": 1796188716354,
+   "mag": 2.6,
+   "depth": 0.9,
+   "place": "51 km E of Yakutat, Alaska",
+   "lat": 59.623,
+   "lon": -138.821
+  },
+  {
+   "id": "us6000uezw",
+   "time": 1796191363034,
+   "mag": 5.3,
+   "depth": 243.217,
+   "place": "71 km N of Isangel, Vanuatu",
+   "lat": -18.8952,
+   "lon": 169.3106
+  },
+  {
+   "id": "aka2026xvfltd",
+   "time": 1796191425382,
+   "mag": 3.1,
+   "depth": 5.5,
+   "place": "Rat Islands, Aleutian Islands, Alaska",
+   "lat": 51.947,
+   "lon": 177.355
+  },
+  {
+   "id": "us6000uf01",
+   "time": 1796192916720,
+   "mag": 5.1,
+   "depth": 10,
+   "place": "264 km WSW of Adak, Alaska",
+   "lat": 51.0404,
+   "lon": 179.8062
+  },
+  {
+   "id": "aka2026xvgtuf",
+   "time": 1796193777893,
+   "mag": 3.3,
+   "depth": 3.9,
+   "place": "287 km ESE of Attu Station, Alaska",
+   "lat": 51.683,
+   "lon": 176.946
+  },
+  {
+   "id": "us6000uf04",
+   "time": 1796193838132,
+   "mag": 4.5,
+   "depth": 10,
+   "place": "264 km WSW of Adak, Alaska",
+   "lat": 51.002,
+   "lon": 179.8287
+  },
+  {
+   "id": "aka2026xvhedc",
+   "time": 1796194492926,
+   "mag": 3.7,
+   "depth": 5.9,
+   "place": "283 km ESE of Attu Station, Alaska",
+   "lat": 51.652,
+   "lon": 176.857
+  },
+  {
+   "id": "us6000uf06",
+   "time": 1796194912301,
+   "mag": 4.6,
+   "depth": 157.128,
+   "place": "51 km NW of Isangel, Vanuatu",
+   "lat": -19.1801,
+   "lon": 168.9661
+  },
+  {
+   "id": "pr71540618",
+   "time": 1796195754200,
+   "mag": 2.83,
+   "depth": 11.16,
+   "place": "30 km NW of San Antonio, Puerto Rico",
+   "lat": 18.707,
+   "lon": -67.279
+  },
+  {
+   "id": "aka2026xvixzb",
+   "time": 1796197666183,
+   "mag": 3.6,
+   "depth": 8,
+   "place": "290 km ESE of Attu Station, Alaska",
+   "lat": 51.684,
+   "lon": 176.996
+  },
+  {
+   "id": "aka2026xvjchp",
+   "time": 1796197965474,
+   "mag": 2.8,
+   "depth": 1.9,
+   "place": "70 km E of Atka, Alaska",
+   "lat": 52.215,
+   "lon": -173.163
+  },
+  {
+   "id": "aka2026xvjdcl",
+   "time": 1796198014488,
+   "mag": 3.8,
+   "depth": 5.1,
+   "place": "267 km ESE of Attu Station, Alaska",
+   "lat": 51.657,
+   "lon": 176.584
+  },
+  {
+   "id": "us6000uf42",
+   "time": 1796198687910,
+   "mag": 4.2,
+   "depth": 10,
+   "place": "284 km ESE of Attu Station, Alaska",
+   "lat": 51.6531,
+   "lon": 176.871
+  },
+  {
+   "id": "aka2026xvjyzw",
+   "time": 1796199528931,
+   "mag": 3.6,
+   "depth": 9.2,
+   "place": "285 km ESE of Attu Station, Alaska",
+   "lat": 51.654,
+   "lon": 176.895
+  },
+  {
+   "id": "pr71540628",
+   "time": 1796200647680,
+   "mag": 3.01,
+   "depth": 7.09,
+   "place": "30 km NW of San Antonio, Puerto Rico",
+   "lat": 18.6953333333333,
+   "lon": -67.2988333333333
+  },
+  {
+   "id": "aka2026xvlmwk",
+   "time": 1796202295350,
+   "mag": 3.6,
+   "depth": 9.1,
+   "place": "297 km ESE of Attu Station, Alaska",
+   "lat": 51.718,
+   "lon": 177.135
+  },
+  {
+   "id": "uu80166951",
+   "time": 1796202437600,
+   "mag": 3.24,
+   "depth": -2.29,
+   "place": "3 km NW of Little America, Wyoming",
+   "lat": 41.5675,
+   "lon": -109.885166666667
+  },
+  {
+   "id": "aka2026xvlrvp",
+   "time": 1796202783401,
+   "mag": 3.4,
+   "depth": 4,
+   "place": "293 km ESE of Attu Station, Alaska",
+   "lat": 51.559,
+   "lon": 176.941
+  },
+  {
+   "id": "aka2026xvmwca",
+   "time": 1796204747133,
+   "mag": 3.2,
+   "depth": 2.6,
+   "place": "72 km ENE of Atka, Alaska",
+   "lat": 52.363,
+   "lon": -173.178
+  },
+  {
+   "id": "aka2026xvmypz",
+   "time": 1796204907698,
+   "mag": 2.8,
+   "depth": 4.6,
+   "place": "70 km ENE of Atka, Alaska",
+   "lat": 52.338,
+   "lon": -173.195
+  },
+  {
+   "id": "us6000uf0v",
+   "time": 1796205701758,
+   "mag": 5.1,
+   "depth": 35,
+   "place": "225 km E of Kuril’sk, Russia",
+   "lat": 45.3331,
+   "lon": 150.7488
+  },
+  {
+   "id": "us6000uf10",
+   "time": 1796207425853,
+   "mag": 4.4,
+   "depth": 35,
+   "place": "75 km SE of Iwaki, Japan",
+   "lat": 36.6745,
+   "lon": 141.5853
+  },
+  {
+   "id": "aka2026xvoley",
+   "time": 1796207580281,
+   "mag": 4,
+   "depth": 10,
+   "place": "276 km ESE of Attu Station, Alaska",
+   "lat": 51.659,
+   "lon": 176.741
+  },
+  {
+   "id": "us6000uf0z",
+   "time": 1796207602970,
+   "mag": 4.5,
+   "depth": 91.54,
+   "place": "82 km NW of Ternate, Indonesia",
+   "lat": 1.2493,
+   "lon": 126.7949
+  },
+  {
+   "id": "aka2026xvoooe",
+   "time": 1796207809197,
+   "mag": 2.7,
+   "depth": 7.7,
+   "place": "69 km ENE of Atka, Alaska",
+   "lat": 52.389,
+   "lon": -173.237
+  },
+  {
+   "id": "us6000uf16",
+   "time": 1796208910840,
+   "mag": 4.1,
+   "depth": 293.008,
+   "place": "17 km WNW of Teshio, Japan",
+   "lat": 44.9641,
+   "lon": 141.5482
+  },
+  {
+   "id": "us6000uf17",
+   "time": 1796209650222,
+   "mag": 5.2,
+   "depth": 72.111,
+   "place": "40 km SSE of Severo-Kuril’sk, Russia",
+   "lat": 50.3578,
+   "lon": 156.4191
+  },
+  {
+   "id": "hv75079177",
+   "time": 1796213067610,
+   "mag": 2.72,
+   "depth": 36.86,
+   "place": "14 km E of Naalehu, Hawaii",
+   "lat": 19.066,
+   "lon": -155.4405
+  },
+  {
+   "id": "aka2026xvrree",
+   "time": 1796213387762,
+   "mag": 2.9,
+   "depth": 3.9,
+   "place": "Rat Islands, Aleutian Islands, Alaska",
+   "lat": 51.821,
+   "lon": 177.325
+  },
+  {
+   "id": "aka2026xvsbgx",
+   "time": 1796214087895,
+   "mag": 3.2,
+   "depth": 107.8,
+   "place": "63 km W of Anchor Point, Alaska",
+   "lat": 59.835,
+   "lon": -152.961
+  },
+  {
+   "id": "us6000uf1n",
+   "time": 1796217468163,
+   "mag": 5,
+   "depth": 111.281,
+   "place": "21 km W of Pariaman, Indonesia",
+   "lat": -0.6007,
+   "lon": 99.9295
+  },
+  {
+   "id": "aka2026xvubtq",
+   "time": 1796217819275,
+   "mag": 3.3,
+   "depth": 5,
+   "place": "224 km SE of Chiniak, Alaska",
+   "lat": 56.043,
+   "lon": -149.968
+  },
+  {
+   "id": "aka2026xvvunu",
+   "time": 1796220808097,
+   "mag": 3.9,
+   "depth": 0.3,
+   "place": "284 km ESE of Attu Station, Alaska",
+   "lat": 51.8,
+   "lon": 177.001
+  },
+  {
+   "id": "aka2026xvwqnl",
+   "time": 1796222378718,
+   "mag": 2.5,
+   "depth": 106.2,
+   "place": "57 km SSW of Skwentna, Alaska",
+   "lat": 61.539,
+   "lon": -151.925
+  },
+  {
+   "id": "aka2026xvwupm",
+   "time": 1796222615276,
+   "mag": 3.7,
+   "depth": 0.8,
+   "place": "264 km ESE of Attu Station, Alaska",
+   "lat": 51.882,
+   "lon": 176.73
+  },
+  {
+   "id": "aka2026xvywrc",
+   "time": 1796226363432,
+   "mag": 4.6,
+   "depth": 51.7,
+   "place": "64 km N of Chickaloon, Alaska",
+   "lat": 62.367,
+   "lon": -148.29
+  },
+  {
+   "id": "aka2026xvzfjm",
+   "time": 1796226963591,
+   "mag": 3.4,
+   "depth": 6.3,
+   "place": "285 km ESE of Attu Station, Alaska",
+   "lat": 51.887,
+   "lon": 177.072
+  },
+  {
+   "id": "us6000uf3p",
+   "time": 1796227177071,
+   "mag": 5.2,
+   "depth": 35,
+   "place": "171 km NW of Tobelo, Indonesia",
+   "lat": 2.9102,
+   "lon": 127.0155
+  },
+  {
+   "id": "aka2026xvzjiv",
+   "time": 1796227240736,
+   "mag": 3.5,
+   "depth": 5,
+   "place": "273 km ESE of Attu Station, Alaska",
+   "lat": 51.905,
+   "lon": 176.898
+  },
+  {
+   "id": "aka2026xvzthi",
+   "time": 1796227940564,
+   "mag": 2.6,
+   "depth": 29.5,
+   "place": "141 km WSW of Adak, Alaska",
+   "lat": 51.285,
+   "lon": -178.449
+  },
+  {
+   "id": "aka2026xvztzo",
+   "time": 1796227974537,
+   "mag": 4,
+   "depth": 11.4,
+   "place": "261 km ESE of Attu Station, Alaska",
+   "lat": 51.671,
+   "lon": 176.5
+  },
+  {
+   "id": "tx2026xseyav",
+   "time": 1796228726040,
+   "mag": 2.5,
+   "depth": 9.6046,
+   "place": "13 km SSE of Pearsall, Texas",
+   "lat": 28.78,
+   "lon": -99.042
+  },
+  {
+   "id": "aka2026xwaoef",
+   "time": 1796229375681,
+   "mag": 3.5,
+   "depth": 6.6,
+   "place": "290 km ESE of Attu Station, Alaska",
+   "lat": 51.685,
+   "lon": 177
+  },
+  {
+   "id": "us6000uf4e",
+   "time": 1796230264571,
+   "mag": 5.1,
+   "depth": 10,
+   "place": "West Chile Rise",
+   "lat": -36.3028,
+   "lon": -97.5884
+  },
+  {
+   "id": "aka2026xwblxm",
+   "time": 1796231015699,
+   "mag": 3.4,
+   "depth": 3.4,
+   "place": "Rat Islands, Aleutian Islands, Alaska",
+   "lat": 51.904,
+   "lon": 177.353
+  },
+  {
+   "id": "aka2026xwcibj",
+   "time": 1796232549928,
+   "mag": 4.4,
+   "depth": 0.4,
+   "place": "277 km ESE of Attu Station, Alaska",
+   "lat": 51.626,
+   "lon": 176.721
+  },
+  {
+   "id": "us6000uf4v",
+   "time": 1796233512082,
+   "mag": 5,
+   "depth": 10,
+   "place": "30 km S of Mulatupo, Panama",
+   "lat": 8.6766,
+   "lon": -77.7057
+  },
+  {
+   "id": "aka2026xwdpmd",
+   "time": 1796234857020,
+   "mag": 3.6,
+   "depth": 0.8,
+   "place": "283 km ESE of Attu Station, Alaska",
+   "lat": 51.755,
+   "lon": 176.942
+  },
+  {
+   "id": "us6000uf4y",
+   "time": 1796235621809,
+   "mag": 5.1,
+   "depth": 10,
+   "place": "southern Mid-Atlantic Ridge",
+   "lat": -32.2998,
+   "lon": -13.9397
+  },
+  {
+   "id": "aka2026xwegig",
+   "time": 1796236024883,
+   "mag": 3.5,
+   "depth": 1.2,
+   "place": "285 km ESE of Attu Station, Alaska",
+   "lat": 51.793,
+   "lon": 177.009
+  },
+  {
+   "id": "aka2026xwfbtl",
+   "time": 1796237510108,
+   "mag": 2.7,
+   "depth": 79.7,
+   "place": "43 km N of Karluk, Alaska",
+   "lat": 57.962,
+   "lon": -154.415
+  },
+  {
+   "id": "aka2026xwffwk",
+   "time": 1796237795332,
+   "mag": 2.5,
+   "depth": 5,
+   "place": "93 km ENE of Ouzinkie, Alaska",
+   "lat": 58.35,
+   "lon": -151.126
+  },
+  {
+   "id": "us6000uf5f",
+   "time": 1796238344330,
+   "mag": 5.1,
+   "depth": 35,
+   "place": "166 km SSW of ‘Ohonua, Tonga",
+   "lat": -22.7181,
+   "lon": -175.6087
+  },
+  {
+   "id": "aka2026xwfnxq",
+   "time": 1796238451145,
+   "mag": 2.6,
+   "depth": 0.2,
+   "place": "33 km SSE of Denali National Park, Alaska",
+   "lat": 63.274,
+   "lon": -151.43
+  },
+  {
+   "id": "aka2026xwhgtd",
+   "time": 1796241452771,
+   "mag": 3.5,
+   "depth": 2.5,
+   "place": "294 km ESE of Attu Station, Alaska",
+   "lat": 51.862,
+   "lon": 177.206
+  },
+  {
+   "id": "aka2026xwhkpn",
+   "time": 1796241686692,
+   "mag": 3.8,
+   "depth": 12.6,
+   "place": "286 km ESE of Attu Station, Alaska",
+   "lat": 51.728,
+   "lon": 176.966
+  },
+  {
+   "id": "aka2026xwhlct",
+   "time": 1796241755636,
+   "mag": 3.6,
+   "depth": 5,
+   "place": "276 km ESE of Attu Station, Alaska",
+   "lat": 51.888,
+   "lon": 176.925
+  },
+  {
+   "id": "us6000uf62",
+   "time": 1796242030219,
+   "mag": 5.4,
+   "depth": 10,
+   "place": "192 km NW of Tobelo, Indonesia",
+   "lat": 2.9808,
+   "lon": 126.8108
+  },
+  {
+   "id": "us6000uf79",
+   "time": 1796245379457,
+   "mag": 3.2,
+   "depth": 10,
+   "place": "282 km ESE of Attu Station, Alaska",
+   "lat": 51.7715,
+   "lon": 176.9451
+  },
+  {
+   "id": "us6000uf6s",
+   "time": 1796248061917,
+   "mag": 4.9,
+   "depth": 9.366,
+   "place": "237 km WSW of Adak, Alaska",
+   "lat": 51.4456,
+   "lon": -179.9988
+  },
+  {
+   "id": "us6000uf7g",
+   "time": 1796249094918,
+   "mag": 3.2,
+   "depth": 10,
+   "place": "236 km WSW of Adak, Alaska",
+   "lat": 51.4833,
+   "lon": -179.9939
+  },
+  {
+   "id": "us6000uf7j",
+   "time": 1796249226846,
+   "mag": 3,
+   "depth": 10,
+   "place": "236 km WSW of Adak, Alaska",
+   "lat": 51.4325,
+   "lon": -179.9829
+  },
+  {
+   "id": "us6000uf7l",
+   "time": 1796249588958,
+   "mag": 4.1,
+   "depth": 11.136,
+   "place": "235 km W of Adak, Alaska",
+   "lat": 51.5199,
+   "lon": -179.9962
+  },
+  {
+   "id": "us6000uf7v",
+   "time": 1796255251948,
+   "mag": 4.5,
+   "depth": 105.948,
+   "place": "south of the Kermadec Islands",
+   "lat": -32.9918,
+   "lon": -179.7805
+  }
+ ]
+}
