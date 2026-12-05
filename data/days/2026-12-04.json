@@ -1,0 +1,789 @@
+{
+ "date": "2026-12-04",
+ "fetchedAt": "2026-12-05T08:12:29.218Z",
+ "quakes": [
+  {
+   "id": "us6000ufiq",
+   "time": 1796342631363,
+   "mag": 4.3,
+   "depth": 10,
+   "place": "252 km ESE of Attu Station, Alaska",
+   "lat": 51.768,
+   "lon": 176.45
+  },
+  {
+   "id": "us6000ufit",
+   "time": 1796344574071,
+   "mag": 3.4,
+   "depth": 10,
+   "place": "Rat Islands, Aleutian Islands, Alaska",
+   "lat": 51.9017,
+   "lon": 177.5306
+  },
+  {
+   "id": "tx2026xuranv",
+   "time": 1796344763653,
+   "mag": 2.8,
+   "depth": 7.5354,
+   "place": "22 km SW of Jal, New Mexico",
+   "lat": 31.962,
+   "lon": -103.351
+  },
+  {
+   "id": "us6000ufi6",
+   "time": 1796345832188,
+   "mag": 4.1,
+   "depth": 137.205,
+   "place": "20 km NNW of Kumköy, Turkey",
+   "lat": 37.0577,
+   "lon": 30.8866
+  },
+  {
+   "id": "us6000ufiu",
+   "time": 1796346689605,
+   "mag": 4.2,
+   "depth": 5,
+   "place": "267 km WSW of Adak, Alaska",
+   "lat": 51.0019,
+   "lon": 179.7762
+  },
+  {
+   "id": "aka2026xyofzn",
+   "time": 1796347551340,
+   "mag": 2.7,
+   "depth": 74.1,
+   "place": "19 km WSW of Salamatof, Alaska",
+   "lat": 60.544,
+   "lon": -151.647
+  },
+  {
+   "id": "us6000ufin",
+   "time": 1796348154672,
+   "mag": 4.4,
+   "depth": 114.984,
+   "place": "4 km ENE of Villa Comaltitlán, Mexico",
+   "lat": 15.2264,
+   "lon": -92.5331
+  },
+  {
+   "id": "us6000ufix",
+   "time": 1796348844485,
+   "mag": 2.8,
+   "depth": 100.034,
+   "place": "32 km NNE of Akutan, Alaska",
+   "lat": 54.389,
+   "lon": -165.5183
+  },
+  {
+   "id": "us6000ufj9",
+   "time": 1796352261653,
+   "mag": 4.8,
+   "depth": 10,
+   "place": "120 km ENE of Hihifo, Tonga",
+   "lat": -15.4047,
+   "lon": -172.8242
+  },
+  {
+   "id": "aka2026xyrmev",
+   "time": 1796353383773,
+   "mag": 2.8,
+   "depth": 5.2,
+   "place": "140 km S of Unalaska, Alaska",
+   "lat": 52.615,
+   "lon": -166.582
+  },
+  {
+   "id": "aka2026xyryhb",
+   "time": 1796354216072,
+   "mag": 2.6,
+   "depth": 1,
+   "place": "8 km NNW of Akhiok, Alaska",
+   "lat": 57.017,
+   "lon": -154.226
+  },
+  {
+   "id": "us6000ufjc",
+   "time": 1796354601690,
+   "mag": 5.4,
+   "depth": 17.493,
+   "place": "121 km S of Unalaska, Alaska",
+   "lat": 52.7821,
+   "lon": -166.6302
+  },
+  {
+   "id": "aka2026xysiul",
+   "time": 1796354950767,
+   "mag": 3,
+   "depth": 1.9,
+   "place": "143 km S of Unalaska, Alaska",
+   "lat": 52.589,
+   "lon": -166.546
+  },
+  {
+   "id": "aka2026xysjqk",
+   "time": 1796354997307,
+   "mag": 3.1,
+   "depth": 20,
+   "place": "131 km S of Unalaska, Alaska",
+   "lat": 52.692,
+   "lon": -166.654
+  },
+  {
+   "id": "aka2026xyslgc",
+   "time": 1796355169617,
+   "mag": 2.8,
+   "depth": 7.8,
+   "place": "137 km S of Unalaska, Alaska",
+   "lat": 52.636,
+   "lon": -166.586
+  },
+  {
+   "id": "aka2026xysmnw",
+   "time": 1796355202872,
+   "mag": 2.7,
+   "depth": 7.2,
+   "place": "138 km S of Unalaska, Alaska",
+   "lat": 52.627,
+   "lon": -166.564
+  },
+  {
+   "id": "aka2026xysndq",
+   "time": 1796355244810,
+   "mag": 2.7,
+   "depth": 4.6,
+   "place": "139 km S of Unalaska, Alaska",
+   "lat": 52.618,
+   "lon": -166.524
+  },
+  {
+   "id": "aka2026xystan",
+   "time": 1796355652792,
+   "mag": 4,
+   "depth": 5.6,
+   "place": "130 km S of Unalaska, Alaska",
+   "lat": 52.702,
+   "lon": -166.59
+  },
+  {
+   "id": "aka2026xytheo",
+   "time": 1796356630715,
+   "mag": 2.5,
+   "depth": 1.2,
+   "place": "32 km NNE of Four Mile Road, Alaska",
+   "lat": 64.888,
+   "lon": -148.961
+  },
+  {
+   "id": "aka2026xytith",
+   "time": 1796356739699,
+   "mag": 2.7,
+   "depth": 20,
+   "place": "141 km S of Unalaska, Alaska",
+   "lat": 52.599,
+   "lon": -166.561
+  },
+  {
+   "id": "aka2026xytiyg",
+   "time": 1796356798338,
+   "mag": 2.7,
+   "depth": 15.7,
+   "place": "133 km S of Unalaska, Alaska",
+   "lat": 52.676,
+   "lon": -166.457
+  },
+  {
+   "id": "aka2026xytmon",
+   "time": 1796357004720,
+   "mag": 3.5,
+   "depth": 10.2,
+   "place": "295 km ESE of Attu Station, Alaska",
+   "lat": 51.853,
+   "lon": 177.209
+  },
+  {
+   "id": "aka2026xytnif",
+   "time": 1796357053063,
+   "mag": 3.8,
+   "depth": 10.9,
+   "place": "123 km S of Unalaska, Alaska",
+   "lat": 52.77,
+   "lon": -166.656
+  },
+  {
+   "id": "aka2026xytxck",
+   "time": 1796357737160,
+   "mag": 2.6,
+   "depth": 14.3,
+   "place": "99 km E of Chignik, Alaska",
+   "lat": 56.21,
+   "lon": -156.804
+  },
+  {
+   "id": "aka2026xyujov",
+   "time": 1796358596702,
+   "mag": 3.6,
+   "depth": 7,
+   "place": "131 km S of Unalaska, Alaska",
+   "lat": 52.698,
+   "lon": -166.635
+  },
+  {
+   "id": "aka2026xyujtu",
+   "time": 1796358609867,
+   "mag": 3.5,
+   "depth": 0.8,
+   "place": "234 km WSW of Adak, Alaska",
+   "lat": 51.492,
+   "lon": -179.97
+  },
+  {
+   "id": "aka2026xyupxe",
+   "time": 1796359033323,
+   "mag": 3.5,
+   "depth": 1,
+   "place": "237 km WSW of Adak, Alaska",
+   "lat": 51.446,
+   "lon": -179.997
+  },
+  {
+   "id": "aka2026xyuwwc",
+   "time": 1796359496140,
+   "mag": 2.6,
+   "depth": 1.9,
+   "place": "129 km S of Unalaska, Alaska",
+   "lat": 52.709,
+   "lon": -166.521
+  },
+  {
+   "id": "aka2026xyuxdu",
+   "time": 1796359531369,
+   "mag": 4.3,
+   "depth": 2,
+   "place": "294 km ESE of Attu Station, Alaska",
+   "lat": 51.589,
+   "lon": 176.979
+  },
+  {
+   "id": "aka2026xyvcdn",
+   "time": 1796359882642,
+   "mag": 2.9,
+   "depth": 5.9,
+   "place": "141 km S of Unalaska, Alaska",
+   "lat": 52.607,
+   "lon": -166.599
+  },
+  {
+   "id": "aka2026xyvhwl",
+   "time": 1796360273700,
+   "mag": 3,
+   "depth": 7.6,
+   "place": "133 km S of Unalaska, Alaska",
+   "lat": 52.675,
+   "lon": -166.614
+  },
+  {
+   "id": "aka2026xyvikk",
+   "time": 1796360314689,
+   "mag": 2.5,
+   "depth": 2,
+   "place": "36 km W of Adak, Alaska",
+   "lat": 51.893,
+   "lon": -177.162
+  },
+  {
+   "id": "aka2026xyvksq",
+   "time": 1796360476660,
+   "mag": 2.7,
+   "depth": 2.6,
+   "place": "143 km S of Unalaska, Alaska",
+   "lat": 52.589,
+   "lon": -166.503
+  },
+  {
+   "id": "aka2026xyvohm",
+   "time": 1796360781251,
+   "mag": 2.6,
+   "depth": 24.1,
+   "place": "139 km S of Unalaska, Alaska",
+   "lat": 52.623,
+   "lon": -166.552
+  },
+  {
+   "id": "aka2026xywnlf",
+   "time": 1796362464702,
+   "mag": 2.6,
+   "depth": 3,
+   "place": "141 km S of Unalaska, Alaska",
+   "lat": 52.607,
+   "lon": -166.48
+  },
+  {
+   "id": "aka2026xywqok",
+   "time": 1796362678100,
+   "mag": 2.6,
+   "depth": 38.3,
+   "place": "15 km E of Halibut Cove, Alaska",
+   "lat": 59.581,
+   "lon": -150.95
+  },
+  {
+   "id": "aka2026xywrxl",
+   "time": 1796362774324,
+   "mag": 2.6,
+   "depth": 2.8,
+   "place": "144 km S of Unalaska, Alaska",
+   "lat": 52.573,
+   "lon": -166.518
+  },
+  {
+   "id": "ci41585184",
+   "time": 1796363344330,
+   "mag": 2.71,
+   "depth": 11.46,
+   "place": "26 km NW of Ocotillo, CA",
+   "lat": 32.8735,
+   "lon": -116.22033
+  },
+  {
+   "id": "aka2026xyxfdr",
+   "time": 1796363675361,
+   "mag": 2.9,
+   "depth": 22.6,
+   "place": "144 km S of Unalaska, Alaska",
+   "lat": 52.574,
+   "lon": -166.576
+  },
+  {
+   "id": "aka2026xyxfis",
+   "time": 1796363699096,
+   "mag": 3.4,
+   "depth": 0,
+   "place": "128 km S of Unalaska, Alaska",
+   "lat": 52.724,
+   "lon": -166.535
+  },
+  {
+   "id": "aka2026xyxgko",
+   "time": 1796363777846,
+   "mag": 2.8,
+   "depth": 4.3,
+   "place": "140 km S of Unalaska, Alaska",
+   "lat": 52.613,
+   "lon": -166.444
+  },
+  {
+   "id": "aka2026xyxmgf",
+   "time": 1796364178657,
+   "mag": 2.5,
+   "depth": 1.2,
+   "place": "36 km W of Adak, Alaska",
+   "lat": 51.881,
+   "lon": -177.159
+  },
+  {
+   "id": "pr71540778",
+   "time": 1796365721790,
+   "mag": 3.15,
+   "depth": 23.51,
+   "place": "59 km N of Tierras Nuevas Poniente, Puerto Rico",
+   "lat": 19.0021666666667,
+   "lon": -66.4548333333333
+  },
+  {
+   "id": "us6000ufka",
+   "time": 1796366095847,
+   "mag": 4.4,
+   "depth": 209.674,
+   "place": "7 km ESE of Mazo Cruz, Peru",
+   "lat": -16.7595,
+   "lon": -69.6496
+  },
+  {
+   "id": "aka2026xyzwht",
+   "time": 1796368476578,
+   "mag": 3,
+   "depth": 14.9,
+   "place": "140 km S of Unalaska, Alaska",
+   "lat": 52.615,
+   "lon": -166.585
+  },
+  {
+   "id": "aka2026xzaguu",
+   "time": 1796369199606,
+   "mag": 3.4,
+   "depth": 9.3,
+   "place": "Rat Islands, Aleutian Islands, Alaska",
+   "lat": 51.654,
+   "lon": 177.196
+  },
+  {
+   "id": "aka2026xzbpfu",
+   "time": 1796371583127,
+   "mag": 2.5,
+   "depth": 35.9,
+   "place": "80 km S of Port Graham, Alaska",
+   "lat": 58.63,
+   "lon": -151.931
+  },
+  {
+   "id": "pr2026338000",
+   "time": 1796371812510,
+   "mag": 3.67,
+   "depth": 39,
+   "place": "21 km NNE of Miches, Dominican Republic",
+   "lat": 19.1483,
+   "lon": -68.9436
+  },
+  {
+   "id": "aka2026xzcejn",
+   "time": 1796372612935,
+   "mag": 3.1,
+   "depth": 6.7,
+   "place": "122 km SSE of Old Harbor, Alaska",
+   "lat": 56.26,
+   "lon": -152.259
+  },
+  {
+   "id": "us6000ufl5",
+   "time": 1796375888230,
+   "mag": 4.9,
+   "depth": 10,
+   "place": "South Sandwich Islands region",
+   "lat": -59.6402,
+   "lon": -23.9314
+  },
+  {
+   "id": "aka2026xzemll",
+   "time": 1796376789680,
+   "mag": 2.7,
+   "depth": 7.5,
+   "place": "140 km S of Unalaska, Alaska",
+   "lat": 52.616,
+   "lon": -166.569
+  },
+  {
+   "id": "aka2026xzeudc",
+   "time": 1796377321016,
+   "mag": 3.1,
+   "depth": 9.8,
+   "place": "121 km SSW of Adak, Alaska",
+   "lat": 50.821,
+   "lon": -177.085
+  },
+  {
+   "id": "aka2026xzfmwu",
+   "time": 1796378605816,
+   "mag": 2.8,
+   "depth": 6,
+   "place": "129 km SE of Nikolski, Alaska",
+   "lat": 52.056,
+   "lon": -167.617
+  },
+  {
+   "id": "aka2026xzfrqs",
+   "time": 1796378946213,
+   "mag": 2.6,
+   "depth": 1.9,
+   "place": "143 km S of Unalaska, Alaska",
+   "lat": 52.585,
+   "lon": -166.503
+  },
+  {
+   "id": "aka2026xzfxfy",
+   "time": 1796379328585,
+   "mag": 2.7,
+   "depth": 23.7,
+   "place": "61 km SSW of Nikolski, Alaska",
+   "lat": 52.462,
+   "lon": -169.317
+  },
+  {
+   "id": "aka2026xzgbyh",
+   "time": 1796379657658,
+   "mag": 3.6,
+   "depth": 8.3,
+   "place": "279 km ESE of Attu Station, Alaska",
+   "lat": 51.939,
+   "lon": 177.017
+  },
+  {
+   "id": "aka2026xzgfec",
+   "time": 1796379895898,
+   "mag": 2.5,
+   "depth": 11.3,
+   "place": "134 km S of Unalaska, Alaska",
+   "lat": 52.667,
+   "lon": -166.45
+  },
+  {
+   "id": "aka2026xzgqwx",
+   "time": 1796380685986,
+   "mag": 3.7,
+   "depth": 11.2,
+   "place": "278 km ESE of Attu Station, Alaska",
+   "lat": 51.755,
+   "lon": 176.856
+  },
+  {
+   "id": "aka2026xzgwvz",
+   "time": 1796381117651,
+   "mag": 2.5,
+   "depth": 25.3,
+   "place": "76 km SE of Akutan, Alaska",
+   "lat": 53.641,
+   "lon": -164.966
+  },
+  {
+   "id": "us6000ufli",
+   "time": 1796382427348,
+   "mag": 5.1,
+   "depth": 10,
+   "place": "west of Macquarie Island",
+   "lat": -54.2123,
+   "lon": 144.0112
+  },
+  {
+   "id": "aka2026xzhwsa",
+   "time": 1796382893135,
+   "mag": 3.9,
+   "depth": 6.2,
+   "place": "289 km ESE of Attu Station, Alaska",
+   "lat": 51.937,
+   "lon": 177.165
+  },
+  {
+   "id": "aka2026xzidpd",
+   "time": 1796383367797,
+   "mag": 3.1,
+   "depth": 12,
+   "place": "97 km SE of Akutan, Alaska",
+   "lat": 53.574,
+   "lon": -164.639
+  },
+  {
+   "id": "aka2026xzidpe",
+   "time": 1796383370586,
+   "mag": 3.8,
+   "depth": 4.9,
+   "place": "298 km ESE of Attu Station, Alaska",
+   "lat": 51.653,
+   "lon": 177.108
+  },
+  {
+   "id": "aka2026xzjdhd",
+   "time": 1796385188108,
+   "mag": 2.6,
+   "depth": 3,
+   "place": "141 km S of Unalaska, Alaska",
+   "lat": 52.605,
+   "lon": -166.516
+  },
+  {
+   "id": "aka2026xzkgap",
+   "time": 1796387136430,
+   "mag": 4.2,
+   "depth": 5.6,
+   "place": "116 km SSW of Adak, Alaska",
+   "lat": 50.884,
+   "lon": -177.198
+  },
+  {
+   "id": "us6000uflx",
+   "time": 1796388444141,
+   "mag": 5.3,
+   "depth": 10,
+   "place": "113 km WNW of Lata, Solomon Islands",
+   "lat": -10.5212,
+   "lon": 164.7775
+  },
+  {
+   "id": "aka2026xzluyc",
+   "time": 1796390006699,
+   "mag": 3.9,
+   "depth": 5,
+   "place": "266 km ESE of Attu Station, Alaska",
+   "lat": 51.627,
+   "lon": 176.537
+  },
+  {
+   "id": "aka2026xzmxud",
+   "time": 1796391964163,
+   "mag": 3.4,
+   "depth": 3.1,
+   "place": "38 km W of Adak, Alaska",
+   "lat": 51.877,
+   "lon": -177.197
+  },
+  {
+   "id": "pr71540803",
+   "time": 1796392873280,
+   "mag": 2.68,
+   "depth": 11.14,
+   "place": "15 km S of Ponce, Puerto Rico",
+   "lat": 17.8753333333333,
+   "lon": -66.6446666666667
+  },
+  {
+   "id": "av94532343",
+   "time": 1796393210450,
+   "mag": 2.53,
+   "depth": 3.01,
+   "place": "37 km W of Adak, Alaska",
+   "lat": 51.8935,
+   "lon": -177.171833333333
+  },
+  {
+   "id": "aka2026xzobbw",
+   "time": 1796394008664,
+   "mag": 3.5,
+   "depth": 5,
+   "place": "229 km SE of Chiniak, Alaska",
+   "lat": 56.335,
+   "lon": -149.308
+  },
+  {
+   "id": "av94532418",
+   "time": 1796395760800,
+   "mag": 2.98,
+   "depth": 2.27,
+   "place": "36 km W of Adak, Alaska",
+   "lat": 51.8825,
+   "lon": -177.162
+  },
+  {
+   "id": "nc75473631",
+   "time": 1796398649330,
+   "mag": 3.53,
+   "depth": 24.89,
+   "place": "15 km N of Hamilton City, CA",
+   "lat": 39.8746666666667,
+   "lon": -122.010166666667
+  },
+  {
+   "id": "av94532603",
+   "time": 1796401286980,
+   "mag": 2.63,
+   "depth": 1.65,
+   "place": "37 km W of Adak, Alaska",
+   "lat": 51.8955,
+   "lon": -177.171666666667
+  },
+  {
+   "id": "aka2026xzspho",
+   "time": 1796402250164,
+   "mag": 2.5,
+   "depth": 5.7,
+   "place": "139 km S of Unalaska, Alaska",
+   "lat": 52.624,
+   "lon": -166.581
+  },
+  {
+   "id": "aka2026xztfgl",
+   "time": 1796403327308,
+   "mag": 2.9,
+   "depth": 20,
+   "place": "163 km SSE of Nikolski, Alaska",
+   "lat": 51.704,
+   "lon": -167.568
+  },
+  {
+   "id": "us6000ufpv",
+   "time": 1796407650305,
+   "mag": 4.4,
+   "depth": 35,
+   "place": "132 km SE of Kuril’sk, Russia",
+   "lat": 44.5017,
+   "lon": 149.2076
+  },
+  {
+   "id": "us6000ufpy",
+   "time": 1796409030971,
+   "mag": 5,
+   "depth": 10,
+   "place": "Prince Edward Islands region",
+   "lat": -43.8307,
+   "lon": 41.571
+  },
+  {
+   "id": "us6000ufq1",
+   "time": 1796410453277,
+   "mag": 4.2,
+   "depth": 273.878,
+   "place": "6 km S of Lampitak, Philippines",
+   "lat": 6.3753,
+   "lon": 125.0554
+  },
+  {
+   "id": "nc75473696",
+   "time": 1796412569830,
+   "mag": 2.73,
+   "depth": 6.3899998664856,
+   "place": "3 km SE of Aromas, CA",
+   "lat": 36.8686676025391,
+   "lon": -121.619834899902
+  },
+  {
+   "id": "aka2026yadaui",
+   "time": 1796420962648,
+   "mag": 2.6,
+   "depth": 56.5,
+   "place": "26 km ESE of Kasilof, Alaska",
+   "lat": 60.207,
+   "lon": -150.871
+  },
+  {
+   "id": "us6000ufsm",
+   "time": 1796422557515,
+   "mag": 6.4,
+   "depth": 571,
+   "place": "Fiji region",
+   "lat": -21.8333,
+   "lon": -179.6413
+  },
+  {
+   "id": "pr71540818",
+   "time": 1796424124390,
+   "mag": 2.99,
+   "depth": 79.36,
+   "place": "22 km NNE of Vieques, Puerto Rico",
+   "lat": 18.6205,
+   "lon": -65.7601666666667
+  },
+  {
+   "id": "aka2026yaftsd",
+   "time": 1796425855914,
+   "mag": 3.2,
+   "depth": 5,
+   "place": "40 km SSW of Covenant Life, Alaska",
+   "lat": 59.085,
+   "lon": -136.299
+  },
+  {
+   "id": "hv75080372",
+   "time": 1796427897660,
+   "mag": 2.59,
+   "depth": 31.0200004577637,
+   "place": "4 km SSE of Pāhala, Hawaii",
+   "lat": 19.1668338775635,
+   "lon": -155.465835571289
+  },
+  {
+   "id": "aka2026yahchd",
+   "time": 1796428249708,
+   "mag": 3.8,
+   "depth": 5,
+   "place": "36 km SSW of Covenant Life, Alaska",
+   "lat": 59.095,
+   "lon": -136.173
+  },
+  {
+   "id": "aka2026yahiql",
+   "time": 1796428698852,
+   "mag": 2.6,
+   "depth": 0.6,
+   "place": "31 km N of Paxson, Alaska",
+   "lat": 63.367,
+   "lon": -145.533
+  }
+ ]
+}

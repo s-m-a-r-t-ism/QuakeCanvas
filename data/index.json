@@ -1,6 +1,14 @@
 {
  "days": [
   {
+   "date": "2026-12-04",
+   "count": 87,
+   "largest": {
+    "mag": 6.4,
+    "place": "Fiji region"
+   }
+  },
+  {
    "date": "2026-12-03",
    "count": 102,
    "largest": {
