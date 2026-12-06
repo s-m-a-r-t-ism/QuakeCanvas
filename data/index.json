@@ -1,6 +1,14 @@
 {
  "days": [
   {
+   "date": "2026-12-05",
+   "count": 56,
+   "largest": {
+    "mag": 6.1,
+    "place": "southern East Pacific Rise"
+   }
+  },
+  {
    "date": "2026-12-04",
    "count": 87,
    "largest": {

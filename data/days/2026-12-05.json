@@ -1,0 +1,510 @@
+{
+ "date": "2026-12-05",
+ "fetchedAt": "2026-12-06T07:57:41.502Z",
+ "quakes": [
+  {
+   "id": "us6000ufvc",
+   "time": 1796429546929,
+   "mag": 3.3,
+   "depth": 3.474,
+   "place": "235 km WSW of Adak, Alaska",
+   "lat": 51.4922,
+   "lon": -179.9826
+  },
+  {
+   "id": "ok2026xtoy",
+   "time": 1796430436449,
+   "mag": 2.58,
+   "depth": 6.41,
+   "place": "6 km E of Calumet, Oklahoma",
+   "lat": 35.61283333,
+   "lon": -98.04683333
+  },
+  {
+   "id": "aka2026yajldb",
+   "time": 1796432465770,
+   "mag": 3.2,
+   "depth": 73.6,
+   "place": "9 km W of Anchor Point, Alaska",
+   "lat": 59.77,
+   "lon": -152.008
+  },
+  {
+   "id": "aka2026yajqdj",
+   "time": 1796432927420,
+   "mag": 2.9,
+   "depth": 59.1,
+   "place": "16 km SW of Susitna, Alaska",
+   "lat": 61.433,
+   "lon": -150.712
+  },
+  {
+   "id": "aka2026yakrpn",
+   "time": 1796434704345,
+   "mag": 4.2,
+   "depth": 7.2,
+   "place": "281 km ESE of Attu Station, Alaska",
+   "lat": 51.725,
+   "lon": 176.882
+  },
+  {
+   "id": "aka2026yalcqa",
+   "time": 1796435486974,
+   "mag": 3.9,
+   "depth": 22.1,
+   "place": "126 km S of Unalaska, Alaska",
+   "lat": 52.743,
+   "lon": -166.653
+  },
+  {
+   "id": "us6000ufua",
+   "time": 1796435725543,
+   "mag": 4.3,
+   "depth": 121.594,
+   "place": "92 km NNW of Hirara, Japan",
+   "lat": 25.5043,
+   "lon": 124.8054
+  },
+  {
+   "id": "us6000ufui",
+   "time": 1796438190262,
+   "mag": 4.5,
+   "depth": 80.49,
+   "place": "77 km SSW of Severo-Kuril’sk, Russia",
+   "lat": 49.9926,
+   "lon": 155.9043
+  },
+  {
+   "id": "hv75080437",
+   "time": 1796439771850,
+   "mag": 2.99,
+   "depth": 0.810000002384186,
+   "place": "12 km NNW of Wai‘ōhinu, Hawaii",
+   "lat": 19.1693325042725,
+   "lon": -155.661499023438
+  },
+  {
+   "id": "aka2026yanntv",
+   "time": 1796439849349,
+   "mag": 3.8,
+   "depth": 2.9,
+   "place": "38 km W of Adak, Alaska",
+   "lat": 51.888,
+   "lon": -177.189
+  },
+  {
+   "id": "us6000ufuw",
+   "time": 1796441798309,
+   "mag": 4.7,
+   "depth": 10,
+   "place": "232 km E of Lospalos, Timor Leste",
+   "lat": -8.2088,
+   "lon": 129.0866
+  },
+  {
+   "id": "aka2026yapoxo",
+   "time": 1796443672027,
+   "mag": 3.2,
+   "depth": 5,
+   "place": "249 km SE of Chiniak, Alaska",
+   "lat": 56.081,
+   "lon": -149.293
+  },
+  {
+   "id": "us6000ufuz",
+   "time": 1796444142745,
+   "mag": 4.9,
+   "depth": 10,
+   "place": "77 km ESE of Pangai, Tonga",
+   "lat": -20.1677,
+   "lon": -173.7192
+  },
+  {
+   "id": "pr71540838",
+   "time": 1796449087210,
+   "mag": 3.18,
+   "depth": 49.33,
+   "place": "36 km N of Cruz Bay, U.S. Virgin Islands",
+   "lat": 18.6576666666667,
+   "lon": -64.736
+  },
+  {
+   "id": "us6000ufvn",
+   "time": 1796449775412,
+   "mag": 6.1,
+   "depth": 10,
+   "place": "southern East Pacific Rise",
+   "lat": -56.0877,
+   "lon": -124.3657
+  },
+  {
+   "id": "us6000ufxx",
+   "time": 1796452761790,
+   "mag": 3.5,
+   "depth": 9.538,
+   "place": "234 km WSW of Adak, Alaska",
+   "lat": 51.5069,
+   "lon": -179.9683
+  },
+  {
+   "id": "us6000ufxy",
+   "time": 1796453991253,
+   "mag": 2.8,
+   "depth": 10.169,
+   "place": "235 km WSW of Adak, Alaska",
+   "lat": 51.5048,
+   "lon": -179.9842
+  },
+  {
+   "id": "us6000ufw1",
+   "time": 1796454756496,
+   "mag": 4.5,
+   "depth": 35,
+   "place": "131 km S of Severo-Kuril’sk, Russia",
+   "lat": 49.4939,
+   "lon": 156.1021
+  },
+  {
+   "id": "us6000ufy0",
+   "time": 1796457430700,
+   "mag": 4.1,
+   "depth": 10.693,
+   "place": "240 km WSW of Adak, Alaska",
+   "lat": 51.4785,
+   "lon": 179.9484
+  },
+  {
+   "id": "us6000ufy1",
+   "time": 1796457974448,
+   "mag": 4.2,
+   "depth": 10,
+   "place": "274 km ESE of Attu Station, Alaska",
+   "lat": 51.6602,
+   "lon": 176.7048
+  },
+  {
+   "id": "us6000ufy4",
+   "time": 1796458147960,
+   "mag": 3.4,
+   "depth": 8.494,
+   "place": "234 km WSW of Adak, Alaska",
+   "lat": 51.4923,
+   "lon": -179.9715
+  },
+  {
+   "id": "us6000ufy5",
+   "time": 1796460275841,
+   "mag": 2.8,
+   "depth": 9.767,
+   "place": "235 km WSW of Adak, Alaska",
+   "lat": 51.4935,
+   "lon": -179.9894
+  },
+  {
+   "id": "us6000ufwi",
+   "time": 1796461924372,
+   "mag": 4.5,
+   "depth": 151.378,
+   "place": "23 km W of Palora, Ecuador",
+   "lat": -1.7153,
+   "lon": -78.172
+  },
+  {
+   "id": "us6000ufwp",
+   "time": 1796462260229,
+   "mag": 4.7,
+   "depth": 116.002,
+   "place": "South Sandwich Islands region",
+   "lat": -58.0161,
+   "lon": -26.1258
+  },
+  {
+   "id": "us6000ufwu",
+   "time": 1796467251235,
+   "mag": 4.7,
+   "depth": 50.215,
+   "place": "40 km SSE of San Mateo del Mar, Mexico",
+   "lat": 15.863,
+   "lon": -94.8575
+  },
+  {
+   "id": "pr71540873",
+   "time": 1796471679410,
+   "mag": 3.33,
+   "depth": 64.52,
+   "place": "62 km NNE of Punta Cana, Dominican Republic",
+   "lat": 19.0743333333333,
+   "lon": -68.1101666666667
+  },
+  {
+   "id": "aka2026ybgoxv",
+   "time": 1796474112526,
+   "mag": 3.7,
+   "depth": 1.1,
+   "place": "236 km WSW of Adak, Alaska",
+   "lat": 51.472,
+   "lon": -179.986
+  },
+  {
+   "id": "us6000ufx5",
+   "time": 1796474815631,
+   "mag": 4.6,
+   "depth": 69.558,
+   "place": "55 km NNE of Tocopilla, Chile",
+   "lat": -21.605,
+   "lon": -70.0729
+  },
+  {
+   "id": "aka2026ybhkqe",
+   "time": 1796475593452,
+   "mag": 3.8,
+   "depth": 1.7,
+   "place": "267 km ESE of Attu Station, Alaska",
+   "lat": 51.741,
+   "lon": 176.661
+  },
+  {
+   "id": "us6000ufx6",
+   "time": 1796475982298,
+   "mag": 4.8,
+   "depth": 10,
+   "place": "237 km SSE of Sarangani, Philippines",
+   "lat": 3.4155,
+   "lon": 126.2691
+  },
+  {
+   "id": "aka2026ybirwg",
+   "time": 1796477921406,
+   "mag": 3.3,
+   "depth": 62.4,
+   "place": "28 km WSW of Nanwalek, Alaska",
+   "lat": 59.222,
+   "lon": -152.337
+  },
+  {
+   "id": "us6000ufxa",
+   "time": 1796478959572,
+   "mag": 4.9,
+   "depth": 56.238,
+   "place": "96 km SE of Ozernovskiy, Russia",
+   "lat": 50.957,
+   "lon": 157.5846
+  },
+  {
+   "id": "us6000ufy9",
+   "time": 1796479006230,
+   "mag": 3,
+   "depth": 64.021,
+   "place": "272 km WSW of Adak, Alaska",
+   "lat": 51.4487,
+   "lon": 179.4851
+  },
+  {
+   "id": "hv75080572",
+   "time": 1796480459380,
+   "mag": 2.58,
+   "depth": 35.7400016784668,
+   "place": "8 km E of Pāhala, Hawaii",
+   "lat": 19.1979999542236,
+   "lon": -155.39599609375
+  },
+  {
+   "id": "us6000ufya",
+   "time": 1796481475188,
+   "mag": 4.1,
+   "depth": 10,
+   "place": "281 km ESE of Attu Station, Alaska",
+   "lat": 51.6954,
+   "lon": 176.8655
+  },
+  {
+   "id": "ci41585784",
+   "time": 1796483779880,
+   "mag": 3.27,
+   "depth": 10.34,
+   "place": "9 km WSW of Manhattan Beach, CA",
+   "lat": 33.84367,
+   "lon": -118.4995
+  },
+  {
+   "id": "us6000ufxr",
+   "time": 1796485513519,
+   "mag": 4.5,
+   "depth": 132.254,
+   "place": "83 km SSE of Mil’kovo, Russia",
+   "lat": 54.0502,
+   "lon": 159.2687
+  },
+  {
+   "id": "us6000ufy6",
+   "time": 1796489343935,
+   "mag": 4.1,
+   "depth": 572.232,
+   "place": "184 km ESE of Labasa, Fiji",
+   "lat": -17.0312,
+   "lon": -179.0199
+  },
+  {
+   "id": "ci41585872",
+   "time": 1796489458050,
+   "mag": 2.83,
+   "depth": 10.69,
+   "place": "10 km WSW of Manhattan Beach, CA",
+   "lat": 33.83817,
+   "lon": -118.50717
+  },
+  {
+   "id": "aka2026ybsfaj",
+   "time": 1796495019336,
+   "mag": 3.8,
+   "depth": 59.1,
+   "place": "Rat Islands, Aleutian Islands, Alaska",
+   "lat": 51.4,
+   "lon": 178.628
+  },
+  {
+   "id": "aka2026ybsmwj",
+   "time": 1796495600780,
+   "mag": 3,
+   "depth": 20,
+   "place": "142 km SSE of Nikolski, Alaska",
+   "lat": 51.785,
+   "lon": -167.956
+  },
+  {
+   "id": "us6000ufys",
+   "time": 1796495984382,
+   "mag": 4.3,
+   "depth": 161.632,
+   "place": "19 km W of Ashkāsham, Afghanistan",
+   "lat": 36.6771,
+   "lon": 71.317
+  },
+  {
+   "id": "us6000ufz5",
+   "time": 1796498557150,
+   "mag": 4.8,
+   "depth": 10,
+   "place": "south of the Kermadec Islands",
+   "lat": -32.3153,
+   "lon": -178.2411
+  },
+  {
+   "id": "aka2026ybuvvr",
+   "time": 1796499780780,
+   "mag": 2.7,
+   "depth": 127.4,
+   "place": "52 km ENE of Pedro Bay, Alaska",
+   "lat": 59.887,
+   "lon": -153.196
+  },
+  {
+   "id": "aka2026ybvxuq",
+   "time": 1796501714806,
+   "mag": 2.6,
+   "depth": 0,
+   "place": "13 km NNE of Susitna North, Alaska",
+   "lat": 62.276,
+   "lon": -149.797
+  },
+  {
+   "id": "us6000ufzl",
+   "time": 1796502518763,
+   "mag": 4.6,
+   "depth": 74.381,
+   "place": "103 km NNE of Tatsugō, Japan",
+   "lat": 29.3134,
+   "lon": 129.9919
+  },
+  {
+   "id": "aka2026ybycwd",
+   "time": 1796505651666,
+   "mag": 3,
+   "depth": 105.6,
+   "place": "64 km ESE of Pope-Vannoy Landing, Alaska",
+   "lat": 59.258,
+   "lon": -153.528
+  },
+  {
+   "id": "aka2026ybyfrc",
+   "time": 1796505857658,
+   "mag": 2.7,
+   "depth": 96.4,
+   "place": "54 km WNW of Anchor Point, Alaska",
+   "lat": 59.922,
+   "lon": -152.765
+  },
+  {
+   "id": "us6000ufzp",
+   "time": 1796505874709,
+   "mag": 3.1,
+   "depth": 4.65,
+   "place": "37 km WSW of Monument, New Mexico",
+   "lat": 32.4485,
+   "lon": -103.6045
+  },
+  {
+   "id": "us6000ufzs",
+   "time": 1796505897836,
+   "mag": 4.2,
+   "depth": 130.245,
+   "place": "52 km NNE of Calama, Chile",
+   "lat": -22.0107,
+   "lon": -68.7375
+  },
+  {
+   "id": "us6000ug04",
+   "time": 1796507739475,
+   "mag": 4.7,
+   "depth": 10,
+   "place": "88 km NW of Campo Verde, Peru",
+   "lat": -8.0127,
+   "lon": -75.459
+  },
+  {
+   "id": "us6000ug01",
+   "time": 1796507757731,
+   "mag": 4.4,
+   "depth": 10,
+   "place": "13 km WSW of Yablochnyy, Russia",
+   "lat": 47.1105,
+   "lon": 141.8845
+  },
+  {
+   "id": "us6000ug08",
+   "time": 1796509426613,
+   "mag": 4.5,
+   "depth": 123.138,
+   "place": "92 km SW of Modisi, Indonesia",
+   "lat": -0.0184,
+   "lon": 123.7545
+  },
+  {
+   "id": "pr71540888",
+   "time": 1796510733110,
+   "mag": 3.07,
+   "depth": 9.63,
+   "place": "29 km WSW of Stella, Puerto Rico",
+   "lat": 18.1763333333333,
+   "lon": -67.4803333333333
+  },
+  {
+   "id": "us6000ug0b",
+   "time": 1796511310097,
+   "mag": 4.1,
+   "depth": 95.917,
+   "place": "92 km WSW of Sarupathar, India",
+   "lat": 25.9402,
+   "lon": 95.929
+  },
+  {
+   "id": "aka2026yccfvz",
+   "time": 1796513067998,
+   "mag": 3.8,
+   "depth": 4.6,
+   "place": "236 km WSW of Adak, Alaska",
+   "lat": 51.494,
+   "lon": -179.995
+  }
+ ]
+}
