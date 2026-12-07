@@ -1,0 +1,429 @@
+{
+ "date": "2026-12-06",
+ "fetchedAt": "2026-12-07T08:44:46.856Z",
+ "quakes": [
+  {
+   "id": "tx2026xyhlmf",
+   "time": 1796515737887,
+   "mag": 3.1,
+   "depth": 8.7646,
+   "place": "13 km W of Stanton, Texas",
+   "lat": 32.105,
+   "lon": -101.933
+  },
+  {
+   "id": "aka2026ycdvpl",
+   "time": 1796515967979,
+   "mag": 2.7,
+   "depth": 26.7,
+   "place": "11 km N of Eureka Roadhouse, Alaska",
+   "lat": 62.038,
+   "lon": -147.168
+  },
+  {
+   "id": "aka2026ycgegf",
+   "time": 1796520153847,
+   "mag": 2.6,
+   "depth": 108.2,
+   "place": "43 km W of Cantwell, Alaska",
+   "lat": 63.451,
+   "lon": -149.804
+  },
+  {
+   "id": "aka2026ychaxe",
+   "time": 1796521712282,
+   "mag": 4.2,
+   "depth": 5,
+   "place": "29 km S of Circle, Alaska",
+   "lat": 65.563,
+   "lon": -143.957
+  },
+  {
+   "id": "aka2026ychxkd",
+   "time": 1796523276577,
+   "mag": 2.9,
+   "depth": 8,
+   "place": "34 km NE of Girdwood, Alaska",
+   "lat": 61.119,
+   "lon": -148.652
+  },
+  {
+   "id": "aka2026ycijgx",
+   "time": 1796524087366,
+   "mag": 2.6,
+   "depth": 0.2,
+   "place": "34 km S of Circle, Alaska",
+   "lat": 65.518,
+   "lon": -143.944
+  },
+  {
+   "id": "aka2026ycjqia",
+   "time": 1796526385932,
+   "mag": 2.8,
+   "depth": 65.2,
+   "place": "79 km SE of Cantwell, Alaska",
+   "lat": 62.925,
+   "lon": -147.75
+  },
+  {
+   "id": "aka2026yckjsb",
+   "time": 1796527729357,
+   "mag": 3.2,
+   "depth": 48.4,
+   "place": "31 km SSE of Perryville, Alaska",
+   "lat": 55.648,
+   "lon": -158.951
+  },
+  {
+   "id": "us6000ug1r",
+   "time": 1796533728528,
+   "mag": 3.5,
+   "depth": 13.714,
+   "place": "125 km S of Unalaska, Alaska",
+   "lat": 52.7484,
+   "lon": -166.5565
+  },
+  {
+   "id": "aka2026ycnstm",
+   "time": 1796533752213,
+   "mag": 2.5,
+   "depth": 127.3,
+   "place": "51 km E of Ugashik, Alaska",
+   "lat": 57.543,
+   "lon": -156.542
+  },
+  {
+   "id": "us6000ug1u",
+   "time": 1796535195142,
+   "mag": 4.1,
+   "depth": 10,
+   "place": "285 km ESE of Attu Station, Alaska",
+   "lat": 51.6635,
+   "lon": 176.9008
+  },
+  {
+   "id": "us6000ug1q",
+   "time": 1796536999431,
+   "mag": 5.6,
+   "depth": 588.668,
+   "place": "108 km NNE of Bangkalan, Indonesia",
+   "lat": -6.1264,
+   "lon": 113.084
+  },
+  {
+   "id": "aka2026ycqzae",
+   "time": 1796539582280,
+   "mag": 2.9,
+   "depth": 0,
+   "place": "32 km S of Circle, Alaska",
+   "lat": 65.532,
+   "lon": -143.97
+  },
+  {
+   "id": "pr71540913",
+   "time": 1796540253410,
+   "mag": 3.34,
+   "depth": 34.85,
+   "place": "73 km N of Cruz Bay, U.S. Virgin Islands",
+   "lat": 18.997,
+   "lon": -64.7858333333333
+  },
+  {
+   "id": "us6000ug2p",
+   "time": 1796541349423,
+   "mag": 4.5,
+   "depth": 13.904,
+   "place": "101 km N of Baukau, Timor Leste",
+   "lat": -7.5563,
+   "lon": 126.4171
+  },
+  {
+   "id": "us6000ug32",
+   "time": 1796546548447,
+   "mag": 4.2,
+   "depth": 10,
+   "place": "21 km ENE of La Playa, Mexico",
+   "lat": 23.1023,
+   "lon": -109.4659
+  },
+  {
+   "id": "us6000ug36",
+   "time": 1796548344603,
+   "mag": 4.6,
+   "depth": 10,
+   "place": "293 km SW of Gizo, Solomon Islands",
+   "lat": -9.8613,
+   "lon": 154.8414
+  },
+  {
+   "id": "us6000ug5s",
+   "time": 1796549690318,
+   "mag": 3.4,
+   "depth": 10,
+   "place": "280 km SW of Adak, Alaska",
+   "lat": 50.029,
+   "lon": -179.3529
+  },
+  {
+   "id": "us6000ug3a",
+   "time": 1796551206288,
+   "mag": 4.8,
+   "depth": 587.511,
+   "place": "Fiji region",
+   "lat": -21.7993,
+   "lon": -179.8082
+  },
+  {
+   "id": "aka2026yczgmi",
+   "time": 1796554501861,
+   "mag": 2.7,
+   "depth": 134.1,
+   "place": "54 km SSE of Denali National Park, Alaska",
+   "lat": 63.116,
+   "lon": -151.204
+  },
+  {
+   "id": "us6000ug3f",
+   "time": 1796557227895,
+   "mag": 4.8,
+   "depth": 10,
+   "place": "D'Entrecasteaux Islands region",
+   "lat": -9.7111,
+   "lon": 154.4747
+  },
+  {
+   "id": "us6000ug3i",
+   "time": 1796559468594,
+   "mag": 4.9,
+   "depth": 10,
+   "place": "D'Entrecasteaux Islands region",
+   "lat": -10.0884,
+   "lon": 154.1613
+  },
+  {
+   "id": "us6000ug3j",
+   "time": 1796559693670,
+   "mag": 5.6,
+   "depth": 10,
+   "place": "D'Entrecasteaux Islands region",
+   "lat": -9.8918,
+   "lon": 154.1799
+  },
+  {
+   "id": "us6000ug3n",
+   "time": 1796561258883,
+   "mag": 5.2,
+   "depth": 10,
+   "place": "249 km ESE of Tadine, New Caledonia",
+   "lat": -22.0207,
+   "lon": 170.2432
+  },
+  {
+   "id": "us6000ug3u",
+   "time": 1796563490716,
+   "mag": 4.7,
+   "depth": 10,
+   "place": "266 km ESE of Attu Station, Alaska",
+   "lat": 51.6462,
+   "lon": 176.5695
+  },
+  {
+   "id": "tx2026xziqck",
+   "time": 1796564965227,
+   "mag": 2.7,
+   "depth": 7.9071,
+   "place": "37 km W of Mentone, Texas",
+   "lat": 31.714,
+   "lon": -103.994
+  },
+  {
+   "id": "us6000ug40",
+   "time": 1796565044061,
+   "mag": 4.6,
+   "depth": 126.504,
+   "place": "52 km NNW of Pante Makasar, Timor Leste",
+   "lat": -8.7882,
+   "lon": 124.1377
+  },
+  {
+   "id": "aka2026ydjnjt",
+   "time": 1796572945691,
+   "mag": 4.1,
+   "depth": 1.3,
+   "place": "272 km ESE of Attu Station, Alaska",
+   "lat": 51.606,
+   "lon": 176.624
+  },
+  {
+   "id": "us6000ug4m",
+   "time": 1796573868233,
+   "mag": 4.7,
+   "depth": 10,
+   "place": "Antarctic Peninsula",
+   "lat": -64.822,
+   "lon": -62.0425
+  },
+  {
+   "id": "pr71540928",
+   "time": 1796575483970,
+   "mag": 3.4,
+   "depth": 18.62,
+   "place": "59 km SSE of Boca de Yuma, Dominican Republic",
+   "lat": 17.8901666666667,
+   "lon": -68.3835
+  },
+  {
+   "id": "us6000ug5y",
+   "time": 1796578425878,
+   "mag": 3.5,
+   "depth": 5.384,
+   "place": "126 km S of Unalaska, Alaska",
+   "lat": 52.7434,
+   "lon": -166.6786
+  },
+  {
+   "id": "us6000ug4r",
+   "time": 1796578437347,
+   "mag": 5.2,
+   "depth": 55.58,
+   "place": "57 km NW of Baa, Indonesia",
+   "lat": -10.3308,
+   "lon": 122.7149
+  },
+  {
+   "id": "aka2026ydodce",
+   "time": 1796581247217,
+   "mag": 2.5,
+   "depth": 104.1,
+   "place": "64 km NNE of Petersville, Alaska",
+   "lat": 63.052,
+   "lon": -150.44
+  },
+  {
+   "id": "us6000ug4w",
+   "time": 1796581884661,
+   "mag": 5,
+   "depth": 10,
+   "place": "west of the Galapagos Islands",
+   "lat": 2.1259,
+   "lon": -99.14
+  },
+  {
+   "id": "tx2026xzsnjm",
+   "time": 1796582817105,
+   "mag": 2.5,
+   "depth": 5.7922,
+   "place": "57 km S of Whites City, New Mexico",
+   "lat": 31.66,
+   "lon": -104.413
+  },
+  {
+   "id": "pr71540938",
+   "time": 1796583183110,
+   "mag": 3.24,
+   "depth": 25.91,
+   "place": "83 km NW of San Antonio, Puerto Rico",
+   "lat": 18.9853333333333,
+   "lon": -67.6958333333333
+  },
+  {
+   "id": "us6000ug5z",
+   "time": 1796584488090,
+   "mag": 3.4,
+   "depth": 10,
+   "place": "291 km ESE of Attu Station, Alaska",
+   "lat": 51.5509,
+   "lon": 176.8936
+  },
+  {
+   "id": "us6000ug59",
+   "time": 1796585191344,
+   "mag": 4.9,
+   "depth": 10,
+   "place": "123 km ENE of Turpan, China",
+   "lat": 43.2151,
+   "lon": 90.6566
+  },
+  {
+   "id": "tx2026xztxre",
+   "time": 1796585336454,
+   "mag": 3,
+   "depth": 6.2921,
+   "place": "54 km NW of Toyah, Texas",
+   "lat": 31.672,
+   "lon": -104.193
+  },
+  {
+   "id": "pr71540953",
+   "time": 1796585439040,
+   "mag": 3.02,
+   "depth": 17.17,
+   "place": "1 km NNE of Palomas, Puerto Rico",
+   "lat": 18.0276666666667,
+   "lon": -66.8695
+  },
+  {
+   "id": "tx2026xzuivf",
+   "time": 1796586169177,
+   "mag": 3.4,
+   "depth": 7.074,
+   "place": "54 km NW of Toyah, Texas",
+   "lat": 31.67,
+   "lon": -104.187
+  },
+  {
+   "id": "us6000ug5g",
+   "time": 1796586608038,
+   "mag": 4.8,
+   "depth": 75.898,
+   "place": "75 km SSE of Vilyuchinsk, Russia",
+   "lat": 52.2657,
+   "lon": 158.6338
+  },
+  {
+   "id": "us6000ug6b",
+   "time": 1796595750645,
+   "mag": 4.6,
+   "depth": 10,
+   "place": "120 km NNE of Cabodiongan, Philippines",
+   "lat": 13.6002,
+   "lon": 125.613
+  },
+  {
+   "id": "pr71540978",
+   "time": 1796598695810,
+   "mag": 3.06,
+   "depth": 23.69,
+   "place": "75 km N of Charlotte Amalie, U.S. Virgin Islands",
+   "lat": 19.0268333333333,
+   "lon": -64.9638333333333
+  },
+  {
+   "id": "tx2026yabuvf",
+   "time": 1796599652634,
+   "mag": 3.5,
+   "depth": 6.0999,
+   "place": "54 km NW of Toyah, Texas",
+   "lat": 31.668,
+   "lon": -104.195
+  },
+  {
+   "id": "nn00927872",
+   "time": 1796599849250,
+   "mag": 4.11,
+   "depth": 10,
+   "place": "76 km NE of Tonopah, Nevada",
+   "lat": 38.4525,
+   "lon": -116.5107
+  },
+  {
+   "id": "tx2026yaclpu",
+   "time": 1796600806597,
+   "mag": 3.1,
+   "depth": 6.0999,
+   "place": "54 km NW of Toyah, Texas",
+   "lat": 31.669,
+   "lon": -104.198
+  }
+ ]
+}

@@ -1,6 +1,14 @@
 {
  "days": [
   {
+   "date": "2026-12-06",
+   "count": 47,
+   "largest": {
+    "mag": 5.6,
+    "place": "108 km NNE of Bangkalan, Indonesia"
+   }
+  },
+  {
    "date": "2026-12-05",
    "count": 56,
    "largest": {
