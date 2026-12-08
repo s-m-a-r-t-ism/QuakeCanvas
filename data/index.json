@@ -1,6 +1,14 @@
 {
  "days": [
   {
+   "date": "2026-12-07",
+   "count": 52,
+   "largest": {
+    "mag": 5,
+    "place": "6 km WNW of Santa Ana Huista, Guatemala"
+   }
+  },
+  {
    "date": "2026-12-06",
    "count": 47,
    "largest": {

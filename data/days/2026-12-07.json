@@ -1,0 +1,474 @@
+{
+ "date": "2026-12-07",
+ "fetchedAt": "2026-12-08T11:06:43.494Z",
+ "quakes": [
+  {
+   "id": "ci41586560",
+   "time": 1796601714480,
+   "mag": 2.83,
+   "depth": 7.65,
+   "place": "28 km ENE of Pine Valley, CA",
+   "lat": 32.91117,
+   "lon": -116.25017
+  },
+  {
+   "id": "nn00927886",
+   "time": 1796602112065,
+   "mag": 2.51,
+   "depth": 7.8985,
+   "place": "76 km NE of Tonopah, Nevada",
+   "lat": 38.4557,
+   "lon": -116.5063
+  },
+  {
+   "id": "tx2026yaeudb",
+   "time": 1796605022341,
+   "mag": 2.6,
+   "depth": 5.7922,
+   "place": "57 km S of Whites City, New Mexico",
+   "lat": 31.661,
+   "lon": -104.414
+  },
+  {
+   "id": "us6000ug75",
+   "time": 1796605725021,
+   "mag": 5,
+   "depth": 222.646,
+   "place": "6 km WNW of Santa Ana Huista, Guatemala",
+   "lat": 15.697,
+   "lon": -91.8821
+  },
+  {
+   "id": "us6000ug7a",
+   "time": 1796606952914,
+   "mag": 4.1,
+   "depth": 259.141,
+   "place": "110 km NW of San Antonio de los Cobres, Argentina",
+   "lat": -23.4468,
+   "lon": -67.0056
+  },
+  {
+   "id": "tx2026yagxhs",
+   "time": 1796608846373,
+   "mag": 2.6,
+   "depth": 5.3308,
+   "place": "56 km S of Whites City, New Mexico",
+   "lat": 31.671,
+   "lon": -104.412
+  },
+  {
+   "id": "aka2026yefaxk",
+   "time": 1796611681382,
+   "mag": 2.6,
+   "depth": 5,
+   "place": "98 km E of McCarthy, Alaska",
+   "lat": 61.357,
+   "lon": -141.088
+  },
+  {
+   "id": "us6000ug7h",
+   "time": 1796612427556,
+   "mag": 4.9,
+   "depth": 571.167,
+   "place": "249 km E of Levuka, Fiji",
+   "lat": -18.0182,
+   "lon": -178.3234
+  },
+  {
+   "id": "ci41586640",
+   "time": 1796613650800,
+   "mag": 3.13,
+   "depth": 11.39,
+   "place": "9 km WSW of Manhattan Beach, CA",
+   "lat": 33.85367,
+   "lon": -118.49667
+  },
+  {
+   "id": "us6000ug7p",
+   "time": 1796616574363,
+   "mag": 4.8,
+   "depth": 35,
+   "place": "108 km SSE of Lata, Solomon Islands",
+   "lat": -11.6247,
+   "lon": 166.1964
+  },
+  {
+   "id": "aka2026yeitpe",
+   "time": 1796618371229,
+   "mag": 3.3,
+   "depth": 0.5,
+   "place": "69 km ESE of Yakutat, Alaska",
+   "lat": 59.412,
+   "lon": -138.527
+  },
+  {
+   "id": "pr71540998",
+   "time": 1796621193880,
+   "mag": 3.32,
+   "depth": 26.82,
+   "place": "12 km SW of La Playa, Puerto Rico",
+   "lat": 18.2,
+   "lon": -67.2613333333333
+  },
+  {
+   "id": "us6000ug86",
+   "time": 1796623030027,
+   "mag": 4.5,
+   "depth": 112.962,
+   "place": "15 km SSE of Nakashibetsu, Japan",
+   "lat": 43.4193,
+   "lon": 145.057
+  },
+  {
+   "id": "us6000ugq0",
+   "time": 1796624519160,
+   "mag": 4.2,
+   "depth": 10,
+   "place": "278 km ESE of Attu Station, Alaska",
+   "lat": 51.7677,
+   "lon": 176.8667
+  },
+  {
+   "id": "pr71541013",
+   "time": 1796625846670,
+   "mag": 2.85,
+   "depth": 8.41,
+   "place": "7 km SE of Maria Antonia, Puerto Rico",
+   "lat": 17.9248333333333,
+   "lon": -66.8448333333333
+  },
+  {
+   "id": "us6000ug8f",
+   "time": 1796627425624,
+   "mag": 4.6,
+   "depth": 127.828,
+   "place": "71 km S of Gorontalo, Indonesia",
+   "lat": -0.1038,
+   "lon": 123.1042
+  },
+  {
+   "id": "us6000ugq1",
+   "time": 1796627489846,
+   "mag": 4.3,
+   "depth": 10,
+   "place": "264 km ESE of Attu Station, Alaska",
+   "lat": 51.6804,
+   "lon": 176.5658
+  },
+  {
+   "id": "aka2026yeojon",
+   "time": 1796628458129,
+   "mag": 2.6,
+   "depth": 106.4,
+   "place": "59 km ESE of Pope-Vannoy Landing, Alaska",
+   "lat": 59.293,
+   "lon": -153.572
+  },
+  {
+   "id": "us6000ugq2",
+   "time": 1796630241802,
+   "mag": 4.1,
+   "depth": 10,
+   "place": "271 km ESE of Attu Station, Alaska",
+   "lat": 51.6114,
+   "lon": 176.6126
+  },
+  {
+   "id": "aka2026yepuqv",
+   "time": 1796631041379,
+   "mag": 2.5,
+   "depth": 141.7,
+   "place": "32 km WSW of Ferry, Alaska",
+   "lat": 63.944,
+   "lon": -149.749
+  },
+  {
+   "id": "aka2026yeqeyh",
+   "time": 1796631752113,
+   "mag": 2.7,
+   "depth": 10.1,
+   "place": "18 km S of Glacier View, Alaska",
+   "lat": 61.645,
+   "lon": -147.71
+  },
+  {
+   "id": "aka2026yeritc",
+   "time": 1796633813171,
+   "mag": 2.6,
+   "depth": 1.7,
+   "place": "20 km ENE of Akhiok, Alaska",
+   "lat": 57.04,
+   "lon": -153.892
+  },
+  {
+   "id": "us6000ug8w",
+   "time": 1796636465833,
+   "mag": 4.3,
+   "depth": 527.328,
+   "place": "south of the Fiji Islands",
+   "lat": -23.8185,
+   "lon": -179.8776
+  },
+  {
+   "id": "us6000ug8x",
+   "time": 1796636936307,
+   "mag": 4.2,
+   "depth": 201.048,
+   "place": "23 km SSE of Atlasovo, Russia",
+   "lat": 55.4282,
+   "lon": 159.8323
+  },
+  {
+   "id": "us6000ug99",
+   "time": 1796641264675,
+   "mag": 4.5,
+   "depth": 114.87,
+   "place": "52 km NE of Calama, Chile",
+   "lat": -22.1442,
+   "lon": -68.5418
+  },
+  {
+   "id": "us6000ug9d",
+   "time": 1796641733405,
+   "mag": 4.9,
+   "depth": 10,
+   "place": "180 km NW of Port-Olry, Vanuatu",
+   "lat": -13.9821,
+   "lon": 165.8025
+  },
+  {
+   "id": "us6000ugq5",
+   "time": 1796642032775,
+   "mag": 3.3,
+   "depth": 10,
+   "place": "Rat Islands, Aleutian Islands, Alaska",
+   "lat": 50.6324,
+   "lon": 177.4284
+  },
+  {
+   "id": "us6000ugq8",
+   "time": 1796643713027,
+   "mag": 3.3,
+   "depth": 10,
+   "place": "290 km ESE of Attu Station, Alaska",
+   "lat": 51.6898,
+   "lon": 176.9941
+  },
+  {
+   "id": "us6000ug9g",
+   "time": 1796645649363,
+   "mag": 4.8,
+   "depth": 104.28,
+   "place": "100 km ESE of Madang, Papua New Guinea",
+   "lat": -5.6296,
+   "lon": 146.5922
+  },
+  {
+   "id": "us6000ug9i",
+   "time": 1796646151600,
+   "mag": 4.6,
+   "depth": 146.96,
+   "place": "2 km ESE of Tarragona, Philippines",
+   "lat": 7.0431,
+   "lon": 126.4695
+  },
+  {
+   "id": "us6000ug9m",
+   "time": 1796649134683,
+   "mag": 5,
+   "depth": 106.647,
+   "place": "133 km ENE of Diego de Almagro, Chile",
+   "lat": -25.8565,
+   "lon": -68.8516
+  },
+  {
+   "id": "us6000ugd1",
+   "time": 1796653016916,
+   "mag": 4.5,
+   "depth": 10,
+   "place": "130 km NNE of Caluula, Somalia",
+   "lat": 13.0959,
+   "lon": 51.0993
+  },
+  {
+   "id": "us6000ugds",
+   "time": 1796653476679,
+   "mag": 4.4,
+   "depth": 10,
+   "place": "21 km WNW of Khowy, Iran",
+   "lat": 38.5892,
+   "lon": 44.7077
+  },
+  {
+   "id": "us6000ugi5",
+   "time": 1796654074071,
+   "mag": 4.5,
+   "depth": 10,
+   "place": "114 km N of Bereeda, Somalia",
+   "lat": 12.8917,
+   "lon": 51.2537
+  },
+  {
+   "id": "us6000ugpr",
+   "time": 1796655960499,
+   "mag": 4.3,
+   "depth": 35,
+   "place": "70 km S of Ust’-Kamchatsk Staryy, Russia",
+   "lat": 55.6048,
+   "lon": 162.6616
+  },
+  {
+   "id": "aka2026yfdxet",
+   "time": 1796656403826,
+   "mag": 2.5,
+   "depth": 4.9,
+   "place": "126 km NW of Yakutat, Alaska",
+   "lat": 60.406,
+   "lon": -141.212
+  },
+  {
+   "id": "us6000ugpu",
+   "time": 1796657000251,
+   "mag": 4.7,
+   "depth": 10,
+   "place": "122 km NNE of Caluula, Somalia",
+   "lat": 13.0304,
+   "lon": 51.0584
+  },
+  {
+   "id": "us6000ugpw",
+   "time": 1796658000085,
+   "mag": 2.5,
+   "depth": 10,
+   "place": "11 km SW of Grace, Idaho",
+   "lat": 42.513,
+   "lon": -111.8381
+  },
+  {
+   "id": "us6000ugqw",
+   "time": 1796661931257,
+   "mag": 2.8,
+   "depth": 10,
+   "place": "11 km SW of Grace, Idaho",
+   "lat": 42.5155,
+   "lon": -111.8379
+  },
+  {
+   "id": "aka2026yfkknp",
+   "time": 1796668115895,
+   "mag": 2.5,
+   "depth": 6.6,
+   "place": "114 km E of Chignik, Alaska",
+   "lat": 56.247,
+   "lon": -156.558
+  },
+  {
+   "id": "aka2026yfktnc",
+   "time": 1796668735962,
+   "mag": 4,
+   "depth": 0.6,
+   "place": "290 km ESE of Attu Station, Alaska",
+   "lat": 51.655,
+   "lon": 176.978
+  },
+  {
+   "id": "nc75475031",
+   "time": 1796670617650,
+   "mag": 2.68,
+   "depth": 0.230000004172325,
+   "place": "2 km S of Pinnacles, CA",
+   "lat": 36.5154991149902,
+   "lon": -121.144668579102
+  },
+  {
+   "id": "pr71541063",
+   "time": 1796670673890,
+   "mag": 3.23,
+   "depth": 34.51,
+   "place": "90 km N of Cruz Bay, U.S. Virgin Islands",
+   "lat": 19.1466666666667,
+   "lon": -64.7538333333333
+  },
+  {
+   "id": "nn00927916",
+   "time": 1796670918851,
+   "mag": 2.82,
+   "depth": 12.6392,
+   "place": "22 km NNW of Mina, Nevada",
+   "lat": 38.5798,
+   "lon": -118.2024
+  },
+  {
+   "id": "ci41586872",
+   "time": 1796672207470,
+   "mag": 2.97,
+   "depth": 8.4,
+   "place": "11 km SSW of Lucerne Valley, CA",
+   "lat": 34.356,
+   "lon": -117.01733
+  },
+  {
+   "id": "pr71541078",
+   "time": 1796672234730,
+   "mag": 3.37,
+   "depth": 34.12,
+   "place": "62 km ESE of Boca de Yuma, Dominican Republic",
+   "lat": 18.0758333333333,
+   "lon": -68.1155
+  },
+  {
+   "id": "aka2026yfneid",
+   "time": 1796673093307,
+   "mag": 2.5,
+   "depth": 108.3,
+   "place": "54 km WNW of Anchor Point, Alaska",
+   "lat": 59.932,
+   "lon": -152.755
+  },
+  {
+   "id": "aka2026yfqugk",
+   "time": 1796679588197,
+   "mag": 2.5,
+   "depth": 10.6,
+   "place": "70 km N of Chickaloon, Alaska",
+   "lat": 62.43,
+   "lon": -148.414
+  },
+  {
+   "id": "hv75081957",
+   "time": 1796680334000,
+   "mag": 2.86,
+   "depth": 32.05,
+   "place": "15 km SW of Pa‘auilo, Hawaii",
+   "lat": 19.9365,
+   "lon": -155.468333333333
+  },
+  {
+   "id": "ci41586944",
+   "time": 1796684329960,
+   "mag": 3.65,
+   "depth": 11.16,
+   "place": "9 km WSW of Hermosa Beach, CA",
+   "lat": 33.84033,
+   "lon": -118.49833
+  },
+  {
+   "id": "us6000ugx2",
+   "time": 1796686285972,
+   "mag": 4.3,
+   "depth": 10,
+   "place": "293 km ESE of Attu Station, Alaska",
+   "lat": 51.824,
+   "lon": 177.15
+  },
+  {
+   "id": "us6000ugw8",
+   "time": 1796686320441,
+   "mag": 4.2,
+   "depth": 230.467,
+   "place": "59 km SSW of Challapata, Bolivia",
+   "lat": -19.3709,
+   "lon": -67.051
+  }
+ ]
+}
