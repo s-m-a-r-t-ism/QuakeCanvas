@@ -1,6 +1,14 @@
 {
  "days": [
   {
+   "date": "2026-12-08",
+   "count": 59,
+   "largest": {
+    "mag": 5.4,
+    "place": "270 km SE of Attu Station, Alaska"
+   }
+  },
+  {
    "date": "2026-12-07",
    "count": 52,
    "largest": {
