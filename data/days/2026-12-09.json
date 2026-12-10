@@ -1,0 +1,393 @@
+{
+ "date": "2026-12-09",
+ "fetchedAt": "2026-12-10T14:42:54.213Z",
+ "quakes": [
+  {
+   "id": "nc75475571",
+   "time": 1796778492510,
+   "mag": 2.8,
+   "depth": 1.05999994277954,
+   "place": "2 km NNE of The Geysers, CA",
+   "lat": 38.7963333129883,
+   "lon": -122.749000549316
+  },
+  {
+   "id": "pr2026343000",
+   "time": 1796780817790,
+   "mag": 3.81,
+   "depth": 103,
+   "place": "26 km S of Boca de Yuma, Dominican Republic",
+   "lat": 18.1416,
+   "lon": -68.64
+  },
+  {
+   "id": "pr71541173",
+   "time": 1796785722310,
+   "mag": 3.28,
+   "depth": 39.83,
+   "place": "93 km NNE of Cruz Bay, U.S. Virgin Islands",
+   "lat": 19.1506666666667,
+   "lon": -64.5901666666667
+  },
+  {
+   "id": "aka2026yhyvkg",
+   "time": 1796787624531,
+   "mag": 2.6,
+   "depth": 17.4,
+   "place": "49 km S of Glacier View, Alaska",
+   "lat": 61.37,
+   "lon": -147.794
+  },
+  {
+   "id": "us6000uh5u",
+   "time": 1796789040801,
+   "mag": 4.6,
+   "depth": 108.496,
+   "place": "42 km NNW of Güiria, Venezuela",
+   "lat": 10.954,
+   "lon": -62.3746
+  },
+  {
+   "id": "nc75475666",
+   "time": 1796789650080,
+   "mag": 2.56,
+   "depth": 1.51999998092651,
+   "place": "2 km ESE of The Geysers, CA",
+   "lat": 38.7678337097168,
+   "lon": -122.733001708984
+  },
+  {
+   "id": "us6000uh9a",
+   "time": 1796790925817,
+   "mag": 3.3,
+   "depth": 33.784,
+   "place": "Rat Islands, Aleutian Islands, Alaska",
+   "lat": 51.2421,
+   "lon": 178.8968
+  },
+  {
+   "id": "us6000uh9b",
+   "time": 1796791295627,
+   "mag": 4,
+   "depth": 10,
+   "place": "295 km ESE of Attu Station, Alaska",
+   "lat": 51.5609,
+   "lon": 176.975
+  },
+  {
+   "id": "aka2026yidbjm",
+   "time": 1796795230790,
+   "mag": 3.7,
+   "depth": 5,
+   "place": "277 km ESE of Attu Station, Alaska",
+   "lat": 51.875,
+   "lon": 176.946
+  },
+  {
+   "id": "us6000uh6a",
+   "time": 1796797819800,
+   "mag": 4.4,
+   "depth": 37.357,
+   "place": "73 km SW of Acajutla, El Salvador",
+   "lat": 13.0869,
+   "lon": -90.2681
+  },
+  {
+   "id": "us6000uh6e",
+   "time": 1796800108612,
+   "mag": 4.5,
+   "depth": 10,
+   "place": "11 km E of Mugur-Aksy, Russia",
+   "lat": 50.3629,
+   "lon": 90.6033
+  },
+  {
+   "id": "us6000uh9d",
+   "time": 1796800468328,
+   "mag": 3.8,
+   "depth": 10,
+   "place": "289 km ESE of Attu Station, Alaska",
+   "lat": 51.6844,
+   "lon": 176.9888
+  },
+  {
+   "id": "tx2026yejdig",
+   "time": 1796801166963,
+   "mag": 2.9,
+   "depth": 6.1511,
+   "place": "61 km WNW of Toyah, Texas",
+   "lat": 31.621,
+   "lon": -104.332
+  },
+  {
+   "id": "us6000uh6v",
+   "time": 1796807334566,
+   "mag": 5.1,
+   "depth": 24.326,
+   "place": "25 km SSW of Lae, Papua New Guinea",
+   "lat": -6.9292,
+   "lon": 146.9016
+  },
+  {
+   "id": "aka2026yijwjs",
+   "time": 1796807476757,
+   "mag": 2.5,
+   "depth": 84.3,
+   "place": "77 km WNW of Aleneva, Alaska",
+   "lat": 58.412,
+   "lon": -154.047
+  },
+  {
+   "id": "us6000uh6x",
+   "time": 1796808224161,
+   "mag": 4.4,
+   "depth": 10,
+   "place": "35 km N of Kyzyl-Khaya, Russia",
+   "lat": 50.3729,
+   "lon": 89.8579
+  },
+  {
+   "id": "us6000uh70",
+   "time": 1796810095331,
+   "mag": 4.6,
+   "depth": 35,
+   "place": "154 km WSW of Tual, Indonesia",
+   "lat": -6.0713,
+   "lon": 131.4254
+  },
+  {
+   "id": "us6000uh9j",
+   "time": 1796811982332,
+   "mag": 3,
+   "depth": 10,
+   "place": "287 km ESE of Attu Station, Alaska",
+   "lat": 51.7868,
+   "lon": 177.0381
+  },
+  {
+   "id": "us6000uh77",
+   "time": 1796814438213,
+   "mag": 5.3,
+   "depth": 544.101,
+   "place": "268 km SSE of Tabiauan, Philippines",
+   "lat": 3.8238,
+   "lon": 122.9091
+  },
+  {
+   "id": "us6000uh76",
+   "time": 1796814512871,
+   "mag": 4.2,
+   "depth": 45.295,
+   "place": "30 km SW of Carahue, Chile",
+   "lat": -38.9263,
+   "lon": -73.3709
+  },
+  {
+   "id": "us6000uh78",
+   "time": 1796814611067,
+   "mag": 4.5,
+   "depth": 144.987,
+   "place": "121 km ENE of Murghob, Tajikistan",
+   "lat": 38.4422,
+   "lon": 75.3141
+  },
+  {
+   "id": "pr71541193",
+   "time": 1796816484950,
+   "mag": 2.54,
+   "depth": 10.73,
+   "place": "9 km S of Santa Isabel, Puerto Rico",
+   "lat": 17.8775,
+   "lon": -66.41
+  },
+  {
+   "id": "aka2026yipfed",
+   "time": 1796817081501,
+   "mag": 3.4,
+   "depth": 0,
+   "place": "22 km WNW of Four Mile Road, Alaska",
+   "lat": 64.695,
+   "lon": -149.543
+  },
+  {
+   "id": "us6000uh7f",
+   "time": 1796817792739,
+   "mag": 4.5,
+   "depth": 38.138,
+   "place": "133 km SW of Bandar Lampung, Indonesia",
+   "lat": -6.3793,
+   "lon": 104.5226
+  },
+  {
+   "id": "us6000uh9k",
+   "time": 1796826368713,
+   "mag": 4.5,
+   "depth": 510.008,
+   "place": "south of the Fiji Islands",
+   "lat": -25.3327,
+   "lon": 179.93
+  },
+  {
+   "id": "us6000uh7x",
+   "time": 1796827745132,
+   "mag": 5.9,
+   "depth": 10,
+   "place": "western Indian-Antarctic Ridge",
+   "lat": -48.8764,
+   "lon": 123.7123
+  },
+  {
+   "id": "pr71541213",
+   "time": 1796830776510,
+   "mag": 3.29,
+   "depth": 20.45,
+   "place": "62 km N of Charlotte Amalie, U.S. Virgin Islands",
+   "lat": 18.9025,
+   "lon": -64.9816666666667
+  },
+  {
+   "id": "nc75475941",
+   "time": 1796832407990,
+   "mag": 3.37,
+   "depth": 9.95,
+   "place": "4 km WSW of Colma, CA",
+   "lat": 37.661,
+   "lon": -122.5
+  },
+  {
+   "id": "us6000uh99",
+   "time": 1796832424524,
+   "mag": 4.5,
+   "depth": 117.509,
+   "place": "22 km ENE of Calingasta, Argentina",
+   "lat": -31.2547,
+   "lon": -69.199
+  },
+  {
+   "id": "aka2026yiyoof",
+   "time": 1796833924084,
+   "mag": 2.8,
+   "depth": 4.4,
+   "place": "Rat Islands, Aleutian Islands, Alaska",
+   "lat": 51.826,
+   "lon": 177.345
+  },
+  {
+   "id": "us6000uhaa",
+   "time": 1796834846248,
+   "mag": 4.5,
+   "depth": 86.874,
+   "place": "southeast of the Loyalty Islands",
+   "lat": -22.3683,
+   "lon": 171.0758
+  },
+  {
+   "id": "us6000uhau",
+   "time": 1796837520651,
+   "mag": 4.6,
+   "depth": 106.585,
+   "place": "79 km SE of Phek, India",
+   "lat": 25.2015,
+   "lon": 95.0957
+  },
+  {
+   "id": "us6000uhb2",
+   "time": 1796839016409,
+   "mag": 4.6,
+   "depth": 16.998,
+   "place": "Rat Islands, Aleutian Islands, Alaska",
+   "lat": 51.4695,
+   "lon": 177.0245
+  },
+  {
+   "id": "us6000uhb3",
+   "time": 1796839283179,
+   "mag": 5,
+   "depth": 64.449,
+   "place": "61 km SSW of Trenggalek, Indonesia",
+   "lat": -8.5909,
+   "lon": 111.4983
+  },
+  {
+   "id": "aka2026yjcygf",
+   "time": 1796841790354,
+   "mag": 3,
+   "depth": 79.2,
+   "place": "47 km N of Karluk, Alaska",
+   "lat": 57.991,
+   "lon": -154.483
+  },
+  {
+   "id": "tx2026yfgzgl",
+   "time": 1796844323776,
+   "mag": 3,
+   "depth": 6.0999,
+   "place": "61 km S of Whites City, New Mexico",
+   "lat": 31.623,
+   "lon": -104.341
+  },
+  {
+   "id": "us6000uhc0",
+   "time": 1796847672165,
+   "mag": 4.6,
+   "depth": 10,
+   "place": "80 km SSW of Lakatoro, Vanuatu",
+   "lat": -16.7422,
+   "lon": 167.0577
+  },
+  {
+   "id": "aka2026yjgvvw",
+   "time": 1796848824490,
+   "mag": 3.4,
+   "depth": 10.1,
+   "place": "Rat Islands, Aleutian Islands, Alaska",
+   "lat": 51.482,
+   "lon": 177.078
+  },
+  {
+   "id": "us6000uhct",
+   "time": 1796852504919,
+   "mag": 5.1,
+   "depth": 99.076,
+   "place": "30 km S of Kimbe, Papua New Guinea",
+   "lat": -5.825,
+   "lon": 150.0895
+  },
+  {
+   "id": "us6000uhd0",
+   "time": 1796855315760,
+   "mag": 4.5,
+   "depth": 10,
+   "place": "60 km W of Pizarro, Colombia",
+   "lat": 4.995,
+   "lon": -77.9126
+  },
+  {
+   "id": "us6000uhd1",
+   "time": 1796855700777,
+   "mag": 4.4,
+   "depth": 48.992,
+   "place": "19 km S of Palaióchora, Greece",
+   "lat": 35.0532,
+   "lon": 23.6538
+  },
+  {
+   "id": "aka2026yjmria",
+   "time": 1796859304042,
+   "mag": 2.7,
+   "depth": 34.3,
+   "place": "30 km ESE of Akhiok, Alaska",
+   "lat": 56.874,
+   "lon": -153.683
+  },
+  {
+   "id": "us6000uhdh",
+   "time": 1796859949493,
+   "mag": 5,
+   "depth": 10,
+   "place": "Kermadec Islands, New Zealand",
+   "lat": -30.1991,
+   "lon": -177.4924
+  }
+ ]
+}
