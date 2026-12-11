@@ -10,12 +10,14 @@
   --text: #6b6252;
   --strong: #2b2720;
   --faint: rgba(60, 45, 25, 0.28);
+  --ghost: #e2d9c6;
 }
 .v-helicorder {
   --bg: #131418;
   --text: #8f897d;
   --strong: #e4ddd0;
   --faint: rgba(236, 229, 214, 0.22);
+  --ghost: #22242a;
 }
 .v-suminagashi .only-helicorder,
 .v-helicorder .only-suminagashi {
@@ -97,13 +99,25 @@ a:hover { color: var(--strong); text-decoration-color: currentColor; }
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 0.4rem 1.5rem;
-  padding: 2.2rem 16px 1.2rem;
+  padding: 2.2rem 16px 1.6rem;
   font-size: 0.75rem;
+  position: relative;
 }
 .foot nav { display: flex; gap: 1.2rem; }
 .foot p { margin: 0; }
+/* Visit counter: only visible if you know where to look. */
+.foot .visits {
+  position: absolute;
+  right: 16px;
+  bottom: 0.3rem;
+  font-size: 0.6rem;
+  line-height: 1;
+  color: var(--ghost);
+  font-variant-numeric: tabular-nums;
+}
 @media (min-width: 700px) {
   .foot { padding-left: 4vw; padding-right: 4vw; }
+  .foot .visits { right: 4vw; }
 }
 
 /* Version toggle: deliberately small and easy to miss. */

@@ -1,13 +1,24 @@
-// Cloudflare Workers, static assets only (no Worker script).
-// Deployed by Workers Builds on every push to main. The Worker name in the
-// Cloudflare dashboard must match "name" below.
+// Cloudflare Worker: static assets from ./public, plus a tiny script for
+// /api/* (the visit counter). Deployed by Workers Builds on every push to
+// main. The Worker name in the Cloudflare dashboard must match "name" below.
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "quakecanvas",
+  "main": "src/worker.js",
   "compatibility_date": "2026-11-01",
   "assets": {
     "directory": "./public",
+    "binding": "ASSETS",
     "not_found_handling": "404-page",
-    "html_handling": "auto-trailing-slash"
+    "html_handling": "auto-trailing-slash",
+    // Only /api/* reaches the script; every page and image is served as a
+    // static asset (free and unlimited on Workers Free).
+    "run_worker_first": ["/api/*"]
+  },
+  "durable_objects": {
+    "bindings": [{ "name": "VISITS", "class_name": "VisitCounter" }]
+  },
+  "exports": {
+    "VisitCounter": { "type": "durable-object", "storage": "sqlite" }
   }
 }

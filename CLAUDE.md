@@ -105,6 +105,8 @@ If the repo would grow too large over the years, move images and day JSON to **R
 
 **As built (Nov 2026):** `scripts/update.mjs` is the whole pipeline (fetch missing days from `ARCHIVE_START` to yesterday, render, WebP copies, `data/index.json`, then `scripts/build-site.mjs` writes the pages into `public/`). `.github/workflows/daily.yml` runs it and commits to `main`. Hosting is a Cloudflare **Worker with static assets only** (`wrangler.jsonc`, worker name `quakecanvas`), deployed by Workers Builds on every push to `main`; `public/_headers` makes `/img/*` immutable. Checked in Cloudflare's docs (Nov 2026), Workers Free: static asset requests are free and unlimited; max **20,000 files** per Worker version and 25 MiB per file; Workers Builds 3,000 build minutes/month. At ~9 files per day the file limit is reached after roughly 6 years: move images to R2 before that.
 
+**Visit counter (asked for by Mart, Dec 2026):** a tiny all-time visit count, bottom right of every page, in a colour barely different from the ground (`--ghost`): visible only if you know where to look (zooming in is fine). `src/worker.js` handles only `/api/*` (`run_worker_first`); everything else is still served as static assets. The count lives in one SQLite-backed Durable Object (`VisitCounter`, declared under `exports` in `wrangler.jsonc`). `public/site.js` POSTs once per browser session, then GETs. No cookies or IP addresses are stored. Workers Free allows 100,000 Durable Object requests and 100,000 rows written per day. The POST is unauthenticated, so anyone could inflate the number; acceptable for this.
+
 Static site, no framework needed. Plain HTML/CSS/JS (ES modules) is preferred; a tiny build step (e.g. Vite) is fine if it earns its place.
 
 ---
@@ -147,4 +149,4 @@ Static site, no framework needed. Plain HTML/CSS/JS (ES modules) is preferred; a
 
 ## 8. Out of scope for v1
 
-Accounts, comments, prints shop, own domain, analytics beyond Cloudflare's built-in, sound, "today so far".
+Accounts, comments, prints shop, own domain, analytics beyond Cloudflare's built-in (except the quiet visit counter Mart asked for), sound, "today so far".
