@@ -1,0 +1,456 @@
+{
+ "date": "2026-12-11",
+ "fetchedAt": "2026-12-12T14:58:36.808Z",
+ "quakes": [
+  {
+   "id": "us7000u5hr",
+   "time": 1796949223161,
+   "mag": 4.3,
+   "depth": 15.977,
+   "place": "67 km WNW of Arauco, Chile",
+   "lat": -37.0366,
+   "lon": -74.0294
+  },
+  {
+   "id": "us7000u5hs",
+   "time": 1796949342369,
+   "mag": 3.2,
+   "depth": 10,
+   "place": "51 km NNE of Miches, Dominican Republic",
+   "lat": 19.4054,
+   "lon": -68.8398
+  },
+  {
+   "id": "pr2026345002",
+   "time": 1796949346700,
+   "mag": 3.85,
+   "depth": 92,
+   "place": "0 km S of La Romana, Dominican Republic",
+   "lat": 18.4195,
+   "lon": -68.9716
+  },
+  {
+   "id": "us7000u5ht",
+   "time": 1796950146294,
+   "mag": 4.2,
+   "depth": 10,
+   "place": "26 km S of Marand, Iran",
+   "lat": 38.1933,
+   "lon": 45.7538
+  },
+  {
+   "id": "hv75083302",
+   "time": 1796953416590,
+   "mag": 2.56,
+   "depth": 37.3400001525879,
+   "place": "20 km ESE of Naalehu, Hawaii",
+   "lat": 18.992000579834,
+   "lon": -155.407165527344
+  },
+  {
+   "id": "us7000u5i7",
+   "time": 1796953472297,
+   "mag": 4.5,
+   "depth": 10,
+   "place": "Kuril Islands",
+   "lat": 46.2334,
+   "lon": 153.2088
+  },
+  {
+   "id": "us7000u5ia",
+   "time": 1796954598148,
+   "mag": 4.3,
+   "depth": 69.742,
+   "place": "69 km SSE of Shikotan, Russia",
+   "lat": 43.2758,
+   "lon": 147.1939
+  },
+  {
+   "id": "us7000u5ic",
+   "time": 1796955427302,
+   "mag": 5,
+   "depth": 35,
+   "place": "81 km S of Panguna, Papua New Guinea",
+   "lat": -7.0379,
+   "lon": 155.3498
+  },
+  {
+   "id": "pr2026345000",
+   "time": 1796956874250,
+   "mag": 3.54,
+   "depth": 22,
+   "place": "12 km SE of Isabel Segunda, Puerto Rico",
+   "lat": 18.0763,
+   "lon": -65.3566
+  },
+  {
+   "id": "nc75476661",
+   "time": 1796958544620,
+   "mag": 2.71,
+   "depth": 4.15999984741211,
+   "place": "17 km NW of Parkfield, CA",
+   "lat": 36.0045013427734,
+   "lon": -120.56600189209
+  },
+  {
+   "id": "us7000u5im",
+   "time": 1796958680345,
+   "mag": 4.6,
+   "depth": 601.711,
+   "place": "south of the Fiji Islands",
+   "lat": -23.8559,
+   "lon": 179.3795
+  },
+  {
+   "id": "aka2026ylqbik",
+   "time": 1796958950545,
+   "mag": 4.2,
+   "depth": 5,
+   "place": "Rat Islands, Aleutian Islands, Alaska",
+   "lat": 51.886,
+   "lon": 177.422
+  },
+  {
+   "id": "pr2026345001",
+   "time": 1796960539570,
+   "mag": 3.55,
+   "depth": 129,
+   "place": "9 km S of Punta Cana, Dominican Republic",
+   "lat": 18.4986,
+   "lon": -68.411
+  },
+  {
+   "id": "hv75083397",
+   "time": 1796961687980,
+   "mag": 2.66,
+   "depth": 15.8599996566772,
+   "place": "13 km SSE of Honaunau-Napoopoo, Hawaii",
+   "lat": 19.3374996185303,
+   "lon": -155.838500976562
+  },
+  {
+   "id": "hv75083422",
+   "time": 1796964422480,
+   "mag": 3.12,
+   "depth": 9.68,
+   "place": "1 km S of Puako, Hawaii",
+   "lat": 19.9605,
+   "lon": -155.835333333333
+  },
+  {
+   "id": "aka2026yltogv",
+   "time": 1796965244616,
+   "mag": 5.2,
+   "depth": 5,
+   "place": "8 km NNW of Minto, Alaska",
+   "lat": 65.228,
+   "lon": -149.4
+  },
+  {
+   "id": "aka2026yluewz",
+   "time": 1796966394752,
+   "mag": 3.2,
+   "depth": 0.5,
+   "place": "7 km NNW of Minto, Alaska",
+   "lat": 65.217,
+   "lon": -149.407
+  },
+  {
+   "id": "aka2026ylusym",
+   "time": 1796967370076,
+   "mag": 3,
+   "depth": 5,
+   "place": "3 km NE of Minto, Alaska",
+   "lat": 65.178,
+   "lon": -149.296
+  },
+  {
+   "id": "us7000u5jy",
+   "time": 1796967726747,
+   "mag": 4.2,
+   "depth": 10,
+   "place": "292 km ESE of Attu Station, Alaska",
+   "lat": 51.7386,
+   "lon": 177.0821
+  },
+  {
+   "id": "us7000u5je",
+   "time": 1796968014753,
+   "mag": 4.8,
+   "depth": 10,
+   "place": "16 km ESE of Shi Yomi, India",
+   "lat": 28.4659,
+   "lon": 94.5294
+  },
+  {
+   "id": "aka2026ylwwnd",
+   "time": 1796971212792,
+   "mag": 2.6,
+   "depth": 9.9,
+   "place": "9 km NNW of Minto, Alaska",
+   "lat": 65.235,
+   "lon": -149.416
+  },
+  {
+   "id": "pr71541353",
+   "time": 1796971770710,
+   "mag": 2.72,
+   "depth": 7.69,
+   "place": "1 km WNW of Cabo Rojo, Puerto Rico",
+   "lat": 18.091,
+   "lon": -67.164
+  },
+  {
+   "id": "us7000u5jx",
+   "time": 1796972535396,
+   "mag": 4.2,
+   "depth": 178.197,
+   "place": "82 km W of San Antonio de los Cobres, Argentina",
+   "lat": -24.2152,
+   "lon": -67.1302
+  },
+  {
+   "id": "aka2026ylxpyt",
+   "time": 1796972558798,
+   "mag": 2.5,
+   "depth": 5,
+   "place": "76 km ENE of Lime Village, Alaska",
+   "lat": 61.727,
+   "lon": -154.214
+  },
+  {
+   "id": "us7000u5k1",
+   "time": 1796973190971,
+   "mag": 4.4,
+   "depth": 155.96,
+   "place": "6 km NE of Poblado 10, Mexico",
+   "lat": 17.3145,
+   "lon": -94.4045
+  },
+  {
+   "id": "us7000u5k4",
+   "time": 1796974824492,
+   "mag": 4.8,
+   "depth": 55.523,
+   "place": "53 km E of Onagawa Chō, Japan",
+   "lat": 38.4865,
+   "lon": 142.0541
+  },
+  {
+   "id": "aka2026ylzcgf",
+   "time": 1796975207366,
+   "mag": 2.5,
+   "depth": 93.4,
+   "place": "50 km W of Happy Valley, Alaska",
+   "lat": 60.006,
+   "lon": -152.623
+  },
+  {
+   "id": "us7000u5kn",
+   "time": 1796979864249,
+   "mag": 4.4,
+   "depth": 539.612,
+   "place": "288 km WNW of Houma, Tonga",
+   "lat": -20.3282,
+   "lon": -177.9251
+  },
+  {
+   "id": "aka2026ymduyo",
+   "time": 1796983698789,
+   "mag": 2.7,
+   "depth": 7.7,
+   "place": "7 km NNW of Minto, Alaska",
+   "lat": 65.21,
+   "lon": -149.413
+  },
+  {
+   "id": "aka2026ymhisw",
+   "time": 1796990049865,
+   "mag": 2.7,
+   "depth": 10.6,
+   "place": "8 km NNW of Minto, Alaska",
+   "lat": 65.22,
+   "lon": -149.399
+  },
+  {
+   "id": "us7000u5l9",
+   "time": 1796991751722,
+   "mag": 4.3,
+   "depth": 91.569,
+   "place": "56 km SW of Ashkāsham, Afghanistan",
+   "lat": 36.2849,
+   "lon": 71.1404
+  },
+  {
+   "id": "nc75476861",
+   "time": 1796993246200,
+   "mag": 2.51,
+   "depth": 7.3899998664856,
+   "place": "8 km NW of Pinnacles, CA",
+   "lat": 36.5828323364258,
+   "lon": -121.212997436523
+  },
+  {
+   "id": "us7000u5ld",
+   "time": 1796993902665,
+   "mag": 5,
+   "depth": 88.951,
+   "place": "77 km ENE of Mutsu, Japan",
+   "lat": 41.6642,
+   "lon": 141.998
+  },
+  {
+   "id": "us7000u5lg",
+   "time": 1796995200264,
+   "mag": 5.1,
+   "depth": 10,
+   "place": "238 km W of Adak, Alaska",
+   "lat": 51.6345,
+   "lon": 179.9356
+  },
+  {
+   "id": "aka2026ymmyyo",
+   "time": 1797000173110,
+   "mag": 2.9,
+   "depth": 10.9,
+   "place": "100 km W of Akhiok, Alaska",
+   "lat": 56.858,
+   "lon": -155.817
+  },
+  {
+   "id": "aka2026ymnvgr",
+   "time": 1797001724912,
+   "mag": 2.6,
+   "depth": 5,
+   "place": "88 km SSE of Port Graham, Alaska",
+   "lat": 58.616,
+   "lon": -151.267
+  },
+  {
+   "id": "aka2026ymonom",
+   "time": 1797002987918,
+   "mag": 3,
+   "depth": 133.6,
+   "place": "83 km ESE of Egegik, Alaska",
+   "lat": 57.951,
+   "lon": -156.059
+  },
+  {
+   "id": "us7000u5ly",
+   "time": 1797004409259,
+   "mag": 5,
+   "depth": 29.626,
+   "place": "104 km E of Tomioka, Japan",
+   "lat": 37.2411,
+   "lon": 142.1856
+  },
+  {
+   "id": "aka2026ympqjz",
+   "time": 1797004962973,
+   "mag": 4,
+   "depth": 13.3,
+   "place": "Rat Islands, Aleutian Islands, Alaska",
+   "lat": 51.588,
+   "lon": 177.198
+  },
+  {
+   "id": "uu80167541",
+   "time": 1797006080970,
+   "mag": 2.93,
+   "depth": -1.95,
+   "place": "2 km NNW of Little America, Wyoming",
+   "lat": 41.5643333333333,
+   "lon": -109.873
+  },
+  {
+   "id": "us7000u5m4",
+   "time": 1797006295582,
+   "mag": 4.9,
+   "depth": 88.826,
+   "place": "120 km SSE of Sarangani, Philippines",
+   "lat": 4.3731,
+   "lon": 125.8271
+  },
+  {
+   "id": "us7000u5p8",
+   "time": 1797015734164,
+   "mag": 4.7,
+   "depth": 35,
+   "place": "145 km S of Isangel, Vanuatu",
+   "lat": -20.8535,
+   "lon": 169.231
+  },
+  {
+   "id": "us7000u5pa",
+   "time": 1797016497393,
+   "mag": 4.4,
+   "depth": 229.032,
+   "place": "74 km NNE of Maketu, New Zealand",
+   "lat": -37.1473,
+   "lon": 176.7889
+  },
+  {
+   "id": "us7000u5pp",
+   "time": 1797018277487,
+   "mag": 4.1,
+   "depth": 52.376,
+   "place": "289 km ESE of Attu Station, Alaska",
+   "lat": 51.642,
+   "lon": 176.9357
+  },
+  {
+   "id": "aka2026ymxbrc",
+   "time": 1797018346027,
+   "mag": 2.7,
+   "depth": 135.6,
+   "place": "73 km E of Port Alsworth, Alaska",
+   "lat": 60.206,
+   "lon": -152.983
+  },
+  {
+   "id": "aka2026ymxval",
+   "time": 1797019687711,
+   "mag": 3.4,
+   "depth": 5,
+   "place": "4 km W of Minto, Alaska",
+   "lat": 65.157,
+   "lon": -149.439
+  },
+  {
+   "id": "aka2026ymxwgi",
+   "time": 1797019773497,
+   "mag": 2.9,
+   "depth": 48.4,
+   "place": "15 km S of Susitna North, Alaska",
+   "lat": 62.024,
+   "lon": -149.838
+  },
+  {
+   "id": "pr71541403",
+   "time": 1797026000990,
+   "mag": 2.65,
+   "depth": 61.78,
+   "place": "13 km NW of Puerto Real, Puerto Rico",
+   "lat": 18.1501666666667,
+   "lon": -67.2841666666667
+  },
+  {
+   "id": "aka2026yncxwu",
+   "time": 1797028882369,
+   "mag": 2.6,
+   "depth": 24.2,
+   "place": "60 km S of Glacier View, Alaska",
+   "lat": 61.27,
+   "lon": -147.54
+  },
+  {
+   "id": "us7000u5rf",
+   "time": 1797031616881,
+   "mag": 3.8,
+   "depth": 30.051,
+   "place": "29 km NNW of Valparaíso, Chile",
+   "lat": -32.786,
+   "lon": -71.7427
+  }
+ ]
+}

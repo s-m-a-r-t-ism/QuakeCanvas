@@ -1,6 +1,14 @@
 {
  "days": [
   {
+   "date": "2026-12-11",
+   "count": 50,
+   "largest": {
+    "mag": 5.2,
+    "place": "8 km NNW of Minto, Alaska"
+   }
+  },
+  {
    "date": "2026-12-10",
    "count": 41,
    "largest": {
