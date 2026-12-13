@@ -1,0 +1,492 @@
+{
+ "date": "2026-12-12",
+ "fetchedAt": "2026-12-13T13:43:37.040Z",
+ "quakes": [
+  {
+   "id": "us7000u5rr",
+   "time": 1797034457736,
+   "mag": 4.1,
+   "depth": 5,
+   "place": "36 km W of Adak, Alaska",
+   "lat": 51.871,
+   "lon": -177.1658
+  },
+  {
+   "id": "us7000u5ru",
+   "time": 1797036644191,
+   "mag": 2.6,
+   "depth": 9.922,
+   "place": "36 km SE of Malaga, New Mexico",
+   "lat": 32.0001,
+   "lon": -103.7933
+  },
+  {
+   "id": "aka2026ynibyb",
+   "time": 1797038158402,
+   "mag": 3,
+   "depth": 5,
+   "place": "85 km WSW of Karluk, Alaska",
+   "lat": 57.372,
+   "lon": -155.838
+  },
+  {
+   "id": "us7000u5s0",
+   "time": 1797038431651,
+   "mag": 5,
+   "depth": 35,
+   "place": "178 km NW of Tobelo, Indonesia",
+   "lat": 2.7403,
+   "lon": 126.7571
+  },
+  {
+   "id": "us7000u5s4",
+   "time": 1797040997396,
+   "mag": 4.3,
+   "depth": 184.734,
+   "place": "96 km WSW of San Antonio de los Cobres, Argentina",
+   "lat": -24.477,
+   "lon": -67.2237
+  },
+  {
+   "id": "pr71541418",
+   "time": 1797041259610,
+   "mag": 3.38,
+   "depth": 124.94,
+   "place": "39 km ESE of Boca de Yuma, Dominican Republic",
+   "lat": 18.207,
+   "lon": -68.2836666666667
+  },
+  {
+   "id": "aka2026ynkfsm",
+   "time": 1797042020924,
+   "mag": 3.5,
+   "depth": 53.2,
+   "place": "23 km SSW of Larsen Bay, Alaska",
+   "lat": 57.341,
+   "lon": -154.094
+  },
+  {
+   "id": "us7000u5sj",
+   "time": 1797045935187,
+   "mag": 4.6,
+   "depth": 10,
+   "place": "247 km SSW of Cilacap, Indonesia",
+   "lat": -9.706,
+   "lon": 107.9608
+  },
+  {
+   "id": "aka2026ynmsiz",
+   "time": 1797046479055,
+   "mag": 3.5,
+   "depth": 17.9,
+   "place": "128 km SSW of Adak, Alaska",
+   "lat": 50.84,
+   "lon": -177.441
+  },
+  {
+   "id": "us7000u5ta",
+   "time": 1797058884758,
+   "mag": 4.7,
+   "depth": 38.476,
+   "place": "16 km NE of Severo-Vostotchnyi Bank, Azerbaijan",
+   "lat": 39.5336,
+   "lon": 49.3624
+  },
+  {
+   "id": "aka2026yntssx",
+   "time": 1797059095331,
+   "mag": 2.5,
+   "depth": 2.5,
+   "place": "143 km ESE of Chignik, Alaska",
+   "lat": 55.975,
+   "lon": -156.16
+  },
+  {
+   "id": "us7000u5th",
+   "time": 1797062360916,
+   "mag": 4.8,
+   "depth": 81.949,
+   "place": "29 km SW of San Luqueño, Mexico",
+   "lat": 15.835,
+   "lon": -94.057
+  },
+  {
+   "id": "us7000u5ti",
+   "time": 1797063217231,
+   "mag": 2.9,
+   "depth": 18.51,
+   "place": "68 km SSW of Kaktovik, Alaska",
+   "lat": 69.531,
+   "lon": -143.9981
+  },
+  {
+   "id": "us7000u5tm",
+   "time": 1797063456287,
+   "mag": 4.6,
+   "depth": 46.577,
+   "place": "179 km NW of Tobelo, Indonesia",
+   "lat": 2.7082,
+   "lon": 126.7187
+  },
+  {
+   "id": "aka2026ynwsse",
+   "time": 1797064506259,
+   "mag": 2.7,
+   "depth": 85.4,
+   "place": "28 km NW of Petersville, Alaska",
+   "lat": 62.645,
+   "lon": -151.223
+  },
+  {
+   "id": "us7000u5ts",
+   "time": 1797065027853,
+   "mag": 2.8,
+   "depth": 10,
+   "place": "212 km WNW of Bandon, Oregon",
+   "lat": 43.5382,
+   "lon": -126.9699
+  },
+  {
+   "id": "aka2026ynxcvr",
+   "time": 1797065248620,
+   "mag": 2.6,
+   "depth": 134.1,
+   "place": "38 km SSE of Pedro Bay, Alaska",
+   "lat": 59.489,
+   "lon": -153.755
+  },
+  {
+   "id": "us7000u5u2",
+   "time": 1797067667617,
+   "mag": 4.9,
+   "depth": 207.319,
+   "place": "12 km ESE of Bukid, Philippines",
+   "lat": 5.5154,
+   "lon": 125.4989
+  },
+  {
+   "id": "us7000u5u3",
+   "time": 1797068226262,
+   "mag": 4.4,
+   "depth": 172.133,
+   "place": "90 km W of San Antonio de los Cobres, Argentina",
+   "lat": -24.3403,
+   "lon": -67.1992
+  },
+  {
+   "id": "us7000u5u9",
+   "time": 1797074240823,
+   "mag": 5.2,
+   "depth": 10,
+   "place": "129 km ENE of Mocímboa, Mozambique",
+   "lat": -10.8544,
+   "lon": 41.4425
+  },
+  {
+   "id": "us7000u5ua",
+   "time": 1797074440920,
+   "mag": 5.4,
+   "depth": 51.345,
+   "place": "199 km NW of Tobelo, Indonesia",
+   "lat": 2.803,
+   "lon": 126.5693
+  },
+  {
+   "id": "aka2026yoclbw",
+   "time": 1797074778151,
+   "mag": 2.5,
+   "depth": 36.3,
+   "place": "79 km N of Chickaloon, Alaska",
+   "lat": 62.502,
+   "lon": -148.295
+  },
+  {
+   "id": "aka2026yoevzz",
+   "time": 1797079128559,
+   "mag": 2.5,
+   "depth": 134.3,
+   "place": "53 km E of Pedro Bay, Alaska",
+   "lat": 59.847,
+   "lon": -153.167
+  },
+  {
+   "id": "nc75477301",
+   "time": 1797080819290,
+   "mag": 2.68,
+   "depth": 18.9899997711182,
+   "place": "47 km W of Petrolia, CA",
+   "lat": 40.3385009765625,
+   "lon": -124.835334777832
+  },
+  {
+   "id": "us7000u5ur",
+   "time": 1797080949689,
+   "mag": 5.1,
+   "depth": 10,
+   "place": "Reykjanes Ridge",
+   "lat": 58.9597,
+   "lon": -30.9467
+  },
+  {
+   "id": "us7000u5uz",
+   "time": 1797083060909,
+   "mag": 4.8,
+   "depth": 10,
+   "place": "Reykjanes Ridge",
+   "lat": 58.8612,
+   "lon": -30.8914
+  },
+  {
+   "id": "pr71541453",
+   "time": 1797083472730,
+   "mag": 3.05,
+   "depth": 45.7,
+   "place": "40 km N of Brenas, Puerto Rico",
+   "lat": 18.8373333333333,
+   "lon": -66.337
+  },
+  {
+   "id": "us7000u5v3",
+   "time": 1797084155758,
+   "mag": 4.8,
+   "depth": 10,
+   "place": "Reykjanes Ridge",
+   "lat": 58.9085,
+   "lon": -31.2237
+  },
+  {
+   "id": "us7000u5v6",
+   "time": 1797085010908,
+   "mag": 2.7,
+   "depth": 9.538,
+   "place": "62 km S of Whites City, New Mexico",
+   "lat": 31.6153,
+   "lon": -104.4443
+  },
+  {
+   "id": "aka2026yoiihb",
+   "time": 1797085378431,
+   "mag": 3.7,
+   "depth": 5,
+   "place": "51 km NE of Chase, Alaska",
+   "lat": 62.813,
+   "lon": -149.478
+  },
+  {
+   "id": "us7000u5v8",
+   "time": 1797085785822,
+   "mag": 4.2,
+   "depth": 5,
+   "place": "132 km ESE of McCarthy, Alaska",
+   "lat": 61.1471,
+   "lon": -140.5278
+  },
+  {
+   "id": "aka2026yoirej",
+   "time": 1797085990917,
+   "mag": 2.5,
+   "depth": 7.3,
+   "place": "9 km NW of Minto, Alaska",
+   "lat": 65.224,
+   "lon": -149.471
+  },
+  {
+   "id": "us7000u5vg",
+   "time": 1797088412913,
+   "mag": 3.4,
+   "depth": 1.679,
+   "place": "129 km ESE of McCarthy, Alaska",
+   "lat": 61.1924,
+   "lon": -140.5607
+  },
+  {
+   "id": "aka2026yokdkv",
+   "time": 1797088638161,
+   "mag": 2.5,
+   "depth": 5,
+   "place": "132 km ESE of McCarthy, Alaska",
+   "lat": 61.146,
+   "lon": -140.531
+  },
+  {
+   "id": "us7000u5vh",
+   "time": 1797089375461,
+   "mag": 4,
+   "depth": 36.842,
+   "place": "77 km NNW of Bela, Pakistan",
+   "lat": 26.89,
+   "lon": 66.055
+  },
+  {
+   "id": "us7000u5vj",
+   "time": 1797089722180,
+   "mag": 4.9,
+   "depth": 272.081,
+   "place": "196 km NNW of Houma, Tonga",
+   "lat": -19.6296,
+   "lon": -176.2355
+  },
+  {
+   "id": "us7000u5vq",
+   "time": 1797092183748,
+   "mag": 4.5,
+   "depth": 388.992,
+   "place": "173 km N of Lospalos, Timor Leste",
+   "lat": -6.9536,
+   "lon": 126.96
+  },
+  {
+   "id": "us7000u5vs",
+   "time": 1797093317264,
+   "mag": 4,
+   "depth": 37.563,
+   "place": "46 km WSW of Santa Cruz, Chile",
+   "lat": -34.7793,
+   "lon": -71.8452
+  },
+  {
+   "id": "us7000u5wg",
+   "time": 1797094068492,
+   "mag": 4.5,
+   "depth": 10,
+   "place": "west of Macquarie Island",
+   "lat": -59.016,
+   "lon": 148.7497
+  },
+  {
+   "id": "us7000u5vw",
+   "time": 1797094662053,
+   "mag": 4.6,
+   "depth": 51.439,
+   "place": "54 km S of Shikotan, Russia",
+   "lat": 43.318,
+   "lon": 146.8204
+  },
+  {
+   "id": "aka2026yonyeh",
+   "time": 1797095468224,
+   "mag": 2.5,
+   "depth": 125.3,
+   "place": "52 km ESE of Pedro Bay, Alaska",
+   "lat": 59.667,
+   "lon": -153.199
+  },
+  {
+   "id": "pr71541468",
+   "time": 1797097689890,
+   "mag": 3.44,
+   "depth": 60.13,
+   "place": "26 km SE of La Romana, Dominican Republic",
+   "lat": 18.236,
+   "lon": -68.8225
+  },
+  {
+   "id": "aka2026yopmtm",
+   "time": 1797098278997,
+   "mag": 3.7,
+   "depth": 22.1,
+   "place": "197 km SSE of Unalaska, Alaska",
+   "lat": 52.243,
+   "lon": -165.389
+  },
+  {
+   "id": "pr71541478",
+   "time": 1797099788110,
+   "mag": 3.38,
+   "depth": 29.42,
+   "place": "143 km NNE of Cruz Bay, U.S. Virgin Islands",
+   "lat": 19.5331666666667,
+   "lon": -64.2766666666667
+  },
+  {
+   "id": "aka2026yoqqeh",
+   "time": 1797100315649,
+   "mag": 2.5,
+   "depth": 55.1,
+   "place": "20 km NW of Susitna, Alaska",
+   "lat": 61.678,
+   "lon": -150.769
+  },
+  {
+   "id": "us7000u5wb",
+   "time": 1797102985923,
+   "mag": 4.3,
+   "depth": 527.065,
+   "place": "287 km WNW of Houma, Tonga",
+   "lat": -20.2988,
+   "lon": -177.9017
+  },
+  {
+   "id": "us7000u5wd",
+   "time": 1797104327454,
+   "mag": 4.5,
+   "depth": 10,
+   "place": "268 km NW of Abepura, Indonesia",
+   "lat": -1.1657,
+   "lon": 138.6842
+  },
+  {
+   "id": "us7000u5wj",
+   "time": 1797107874448,
+   "mag": 4.9,
+   "depth": 124.717,
+   "place": "41 km WSW of Panguna, Papua New Guinea",
+   "lat": -6.4178,
+   "lon": 155.1248
+  },
+  {
+   "id": "us7000u5wn",
+   "time": 1797110549748,
+   "mag": 4.8,
+   "depth": 48.68,
+   "place": "131 km WSW of Nikolski, Alaska",
+   "lat": 52.339,
+   "lon": -170.5318
+  },
+  {
+   "id": "nc75477451",
+   "time": 1797112142500,
+   "mag": 2.9,
+   "depth": 10.8199996948242,
+   "place": "14 km NNW of Lee Vining, CA",
+   "lat": 38.0625,
+   "lon": -119.204330444336
+  },
+  {
+   "id": "us7000u5ws",
+   "time": 1797112323000,
+   "mag": 5.3,
+   "depth": 513.848,
+   "place": "south of the Fiji Islands",
+   "lat": -25.3125,
+   "lon": 179.7949
+  },
+  {
+   "id": "us7000u5ww",
+   "time": 1797113382379,
+   "mag": 4.2,
+   "depth": 10,
+   "place": "23 km NNE of Semboku, Japan",
+   "lat": 39.9016,
+   "lon": 140.8495
+  },
+  {
+   "id": "us7000u5xd",
+   "time": 1797116382669,
+   "mag": 3.7,
+   "depth": 10,
+   "place": "234 km WSW of Adak, Alaska",
+   "lat": 51.5047,
+   "lon": -179.9761
+  },
+  {
+   "id": "aka2026ypatet",
+   "time": 1797118518049,
+   "mag": 2.6,
+   "depth": 108.8,
+   "place": "78 km E of Ugashik, Alaska",
+   "lat": 57.612,
+   "lon": -156.104
+  }
+ ]
+}

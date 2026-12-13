@@ -1,6 +1,14 @@
 {
  "days": [
   {
+   "date": "2026-12-12",
+   "count": 54,
+   "largest": {
+    "mag": 5.4,
+    "place": "199 km NW of Tobelo, Indonesia"
+   }
+  },
+  {
    "date": "2026-12-11",
    "count": 50,
    "largest": {
