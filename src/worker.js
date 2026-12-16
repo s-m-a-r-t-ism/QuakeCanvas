@@ -28,7 +28,40 @@ const json = (body, status = 200) =>
     headers: { 'content-type': 'application/json', 'cache-control': 'no-store' },
   });
 
+// Daily start of the GitHub Action (cron in wrangler.jsonc, 00:30 UTC).
+// GitHub's own schedule runs hours late on quiet repositories, so the Worker
+// asks GitHub to start the workflow on time. The workflow's own schedule stays
+// as a fallback: if this call fails, that later run still adds the day.
+// Needs the secret GITHUB_TOKEN (fine-grained token, this repository only,
+// permission Actions: read and write), set in the Cloudflare dashboard.
+async function startDailyWorkflow(env) {
+  if (!env.GITHUB_TOKEN) {
+    console.error('daily workflow not started: secret GITHUB_TOKEN is missing');
+    return;
+  }
+  const res = await fetch(
+    `https://api.github.com/repos/${env.GITHUB_REPO}/actions/workflows/daily.yml/dispatches`,
+    {
+      method: 'POST',
+      headers: {
+        authorization: `Bearer ${env.GITHUB_TOKEN}`,
+        accept: 'application/vnd.github+json',
+        'x-github-api-version': '2022-11-28',
+        'user-agent': 'quakecanvas-worker',
+        'content-type': 'application/json',
+      },
+      body: JSON.stringify({ ref: 'main' }),
+    },
+  );
+  if (res.status === 204) console.log('daily workflow started');
+  else console.error(`daily workflow not started: GitHub answered ${res.status} ${await res.text()}`);
+}
+
 export default {
+  async scheduled(controller, env, ctx) {
+    ctx.waitUntil(startDailyWorkflow(env));
+  },
+
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname === '/api/visits') {

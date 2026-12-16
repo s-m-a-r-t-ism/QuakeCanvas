@@ -15,6 +15,9 @@
     // static asset (free and unlimited on Workers Free).
     "run_worker_first": ["/api/*"]
   },
+  // 00:30 UTC: start the daily GitHub Action (see startDailyWorkflow in src/worker.js).
+  "triggers": { "crons": ["30 0 * * *"] },
+  "vars": { "GITHUB_REPO": "s-m-a-r-t-ism/QuakeCanvas" },
   "durable_objects": {
     "bindings": [{ "name": "VISITS", "class_name": "VisitCounter" }]
   },
