@@ -15,10 +15,14 @@ import { ARCHIVE_START, usgsDayUrl } from '../src/config.js';
 import { createCanvas, loadImage } from '@napi-rs/canvas';
 import { renderPng, VERSIONS } from './render.mjs';
 import { buildSite } from './build-site.mjs';
+import { prepareDay } from '../src/render/day.js';
+import { hitGrid } from '../src/render/hitmap.js';
 
 const DAYS_DIR = 'data/days';
 const IMG_DIR = 'public/img';
 const INDEX_FILE = 'data/index.json';
+const HIT_DIR = 'public/hit';
+const DETAIL_DIR = 'public/data';
 
 const DAY_MS = 86400000;
 const addDays = (d, n) => new Date(Date.parse(d + 'T00:00:00Z') + n * DAY_MS).toISOString().slice(0, 10);
@@ -108,6 +112,47 @@ async function ensureImages(dayFile) {
   }
 }
 
+// Hover / tap details. For each version a hit map (which quake is visible at
+// each pixel) as a lossless PNG, plus a small public list of the day's quakes
+// in the same order as the hit map ids. Both are derived from the frozen day
+// file with the same geometry as the images, so they always line up.
+// The id of a quake is stored as red * 256 + green; alpha 0 means no quake.
+const HIT_W = 1200;
+const HIT_H = 750;
+
+async function ensureDetails(dayFile) {
+  let day = null;
+  for (const name of Object.keys(VERSIONS)) {
+    const path = `${HIT_DIR}/${dayFile.date}-${name}.png`;
+    if (await exists(path)) continue;
+    day ??= prepareDay(dayFile);
+    const grid = hitGrid(name, day, HIT_W, HIT_H);
+    const canvas = createCanvas(HIT_W, HIT_H);
+    const ctx = canvas.getContext('2d');
+    const im = ctx.createImageData(HIT_W, HIT_H);
+    for (let i = 0; i < grid.length; i++) {
+      const id = grid[i];
+      if (!id) continue;
+      im.data[i * 4] = id >> 8;
+      im.data[i * 4 + 1] = id & 255;
+      im.data[i * 4 + 3] = 255;
+    }
+    ctx.putImageData(im, 0, 0);
+    await writeFile(path, canvas.toBuffer('image/png'), { flag: 'wx' });
+  }
+  const dataPath = `${DETAIL_DIR}/${dayFile.date}.json`;
+  if (!(await exists(dataPath))) {
+    day ??= prepareDay(dayFile);
+    const byId = new Map(dayFile.quakes.map((q) => [q.id, q]));
+    const quakes = day.quakes.map((q) => {
+      const raw = byId.get(q.id);
+      const t = new Date(raw.time).toISOString().slice(11, 16); // HH:MM UTC
+      return [t, Math.round(raw.mag * 10) / 10, Math.round(Math.max(0, raw.depth)), raw.place ?? ''];
+    });
+    await writeFile(dataPath, JSON.stringify({ date: dayFile.date, fields: ['timeUtc', 'mag', 'depthKm', 'place'], quakes }) + '\n', { flag: 'wx' });
+  }
+}
+
 async function rebuildIndex() {
   const files = (await readdir(DAYS_DIR)).filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort();
   const days = [];
@@ -141,6 +186,12 @@ if (arg) {
 
 await mkdir(DAYS_DIR, { recursive: true });
 await mkdir(IMG_DIR, { recursive: true });
-for (const date of dates) await ensureImages(await ensureDayFile(date));
+await mkdir(HIT_DIR, { recursive: true });
+await mkdir(DETAIL_DIR, { recursive: true });
+for (const date of dates) {
+  const dayFile = await ensureDayFile(date);
+  await ensureImages(dayFile);
+  await ensureDetails(dayFile);
+}
 await rebuildIndex();
 await buildSite();

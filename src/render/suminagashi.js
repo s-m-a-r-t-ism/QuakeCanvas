@@ -21,20 +21,13 @@ function colourFor(q, big) {
   return OCHRE;
 }
 
-// ctx: CanvasRenderingContext2D (browser or Node), width/height in device pixels.
-export function renderSuminagashi(ctx, width, height, day) {
+// The day's polygons in logical units (LOGICAL_W wide, H high), in drawing
+// order. Each polygon carries `quake`, the index of its quake in day.quakes,
+// so the hit map (hitmap.js) can use exactly the shapes that are painted.
+export function suminagashiPolys(day, H) {
   const W = LOGICAL_W;
-  const H = (W * height) / width;
-  const scale = width / W;
-  const rng = mulberry32(hashString(day.date + ':suminagashi'));
-
-  ctx.save();
-  ctx.setTransform(scale, 0, 0, scale, 0, 0);
-  ctx.fillStyle = BG;
-  ctx.fillRect(0, 0, W, H);
-
   const polys = [];
-  function drop(cx, cy, rad, col) {
+  function drop(cx, cy, rad, col, quake) {
     const r2 = rad * rad;
     for (const p of polys) {
       const a = p.pts;
@@ -63,18 +56,34 @@ export function renderSuminagashi(ctx, width, height, day) {
       const t = (i / n) * Math.PI * 2;
       pts.push(cx + Math.cos(t) * rad, cy + Math.sin(t) * rad);
     }
-    polys.push({ pts, col });
+    polys.push({ pts, col, quake });
   }
 
-  for (const q of day.quakes) {
+  day.quakes.forEach((q, i) => {
     const th = (q.t / 24) * Math.PI * 2 - Math.PI / 2;
     const R = 25 + Math.sqrt(Math.min(q.d, 680) / 680) * H * 0.5 + q.j * 25;
     const cx = W / 2 + Math.cos(th) * R * 1.35;
     const cy = H / 2 + Math.sin(th) * R * 0.8;
     const rad = Math.min(MAX_DROP_R, 3.5 * Math.pow(1.6, q.M - 2.5));
-    drop(cx, cy, rad, colourFor(q, day.big)); // ink
-    drop(cx, cy, rad * 0.6, BG); // clear water, turns the drop into a ring
-  }
+    drop(cx, cy, rad, colourFor(q, day.big), i); // ink
+    drop(cx, cy, rad * 0.6, BG, i); // clear water, turns the drop into a ring
+  });
+  return polys;
+}
+
+// ctx: CanvasRenderingContext2D (browser or Node), width/height in device pixels.
+export function renderSuminagashi(ctx, width, height, day) {
+  const W = LOGICAL_W;
+  const H = (W * height) / width;
+  const scale = width / W;
+  const rng = mulberry32(hashString(day.date + ':suminagashi'));
+
+  ctx.save();
+  ctx.setTransform(scale, 0, 0, scale, 0, 0);
+  ctx.fillStyle = BG;
+  ctx.fillRect(0, 0, W, H);
+
+  const polys = suminagashiPolys(day, H);
 
   for (const p of polys) {
     const a = p.pts;

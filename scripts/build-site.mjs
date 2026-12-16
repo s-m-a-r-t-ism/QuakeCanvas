@@ -90,12 +90,14 @@ function dayBody(day, prev, next) {
       : `<span class="step" aria-hidden="true"></span>`;
   return `<main class="day">
   <figure class="art">
+    <div class="frame" data-date="${day.date}">
     ${artImg(day.date, 'suminagashi', `Suminagashi for ${when}: ${n} earthquakes as ink drops on water`)}
     ${artImg(day.date, 'helicorder', `Helicorder for ${when}: ${n} earthquakes as wave packets in 24 hourly rows`)}
+    </div>
   </figure>
   <div class="caption">
     ${nav(prev, 'prev', 'Previous day', '←')}
-    <p><time datetime="${day.date}">${when}</time>&nbsp;<span class="facts">${esc(summary(day))}</span></p>
+    <p aria-live="polite"><time datetime="${day.date}">${when}</time>&nbsp;<span class="facts">${esc(summary(day))}</span></p>
     ${nav(next, 'next', 'Next day', '→')}
   </div>
 </main>`;

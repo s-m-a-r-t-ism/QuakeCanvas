@@ -9,6 +9,25 @@ const LINE = 'rgba(236,229,214,0.88)';
 const HOT = '#e0603f';
 const SAMPLES = 320; // samples per hour row
 
+// Layout in logical units (LOGICAL_W wide, H high). Shared with hitmap.js.
+export function helicorderLayout(H) {
+  const rows = 24, top = 62, bot = 22;
+  return { rows, top, gap: (H - top - bot) / rows, x0: 70, w: LOGICAL_W - 140, K: SAMPLES };
+}
+
+// One quake's wave packet on the day-long trace (in samples). Shared with hitmap.js.
+export function packet(q, gap, K) {
+  const dec = 5 + 4 * (q.M - 2.5);
+  const lag = 6 + q.d / 35;
+  return {
+    xs: q.t * K, // start, in samples from 00:00
+    amp: Math.min(gap * 5, 0.55 * Math.pow(Math.max(0, q.M - 1.8), 2.2)),
+    dec,
+    lag,
+    len: lag + dec * 1.4 * 12, // beyond this the packet is below 1e-5 of its amplitude
+  };
+}
+
 export function renderHelicorder(ctx, width, height, day) {
   const W = LOGICAL_W;
   const H = (W * height) / width;
@@ -20,9 +39,7 @@ export function renderHelicorder(ctx, width, height, day) {
   ctx.fillStyle = BG;
   ctx.fillRect(0, 0, W, H);
 
-  const rows = 24, top = 62, bot = 22;
-  const gap = (H - top - bot) / rows;
-  const x0 = 70, w = W - 140, K = SAMPLES;
+  const { rows, top, gap, x0, w, K } = helicorderLayout(H);
 
   // One continuous trace for the whole day, cut into 24 hour rows afterwards,
   // like the paper on a drum recorder: a wave packet that starts late in an
@@ -41,11 +58,7 @@ export function renderHelicorder(ctx, width, height, day) {
   }
 
   for (const q of day.quakes) {
-    const xs = q.t * K; // position on the day-long trace, in samples
-    const amp = Math.min(gap * 5, 0.55 * Math.pow(Math.max(0, q.M - 1.8), 2.2));
-    const dec = 5 + 4 * (q.M - 2.5);
-    const lag = 6 + q.d / 35;
-    const len = lag + dec * 1.4 * 12; // beyond this the packet is below 1e-5 of its amplitude
+    const { xs, amp, dec, lag, len } = packet(q, gap, K);
     const end = Math.min(total, Math.ceil(xs + len));
     for (let k = Math.ceil(xs); k < end; k++) {
       const dx = k - xs;
