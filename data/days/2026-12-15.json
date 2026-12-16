@@ -1,0 +1,375 @@
+{
+ "date": "2026-12-15",
+ "fetchedAt": "2026-12-16T11:51:20.729Z",
+ "quakes": [
+  {
+   "id": "aka2026ysuleb",
+   "time": 1797294324990,
+   "mag": 2.5,
+   "depth": 37.7,
+   "place": "17 km NNW of Hope, Alaska",
+   "lat": 61.068,
+   "lon": -149.759
+  },
+  {
+   "id": "aka2026ysxgzx",
+   "time": 1797299385294,
+   "mag": 3.3,
+   "depth": 82.6,
+   "place": "90 km NNW of Aleneva, Alaska",
+   "lat": 58.795,
+   "lon": -153.57
+  },
+  {
+   "id": "us7000u693",
+   "time": 1797301199892,
+   "mag": 4.7,
+   "depth": 10,
+   "place": "161 km ESE of Taira, Japan",
+   "lat": 26.1751,
+   "lon": 129.6835
+  },
+  {
+   "id": "us7000u694",
+   "time": 1797301540376,
+   "mag": 4.7,
+   "depth": 77.804,
+   "place": "14 km W of Sarangani, Philippines",
+   "lat": 5.4061,
+   "lon": 125.3333
+  },
+  {
+   "id": "us7000u699",
+   "time": 1797303253684,
+   "mag": 4.8,
+   "depth": 10,
+   "place": "68 km E of Ossora, Russia",
+   "lat": 59.3096,
+   "lon": 164.2648
+  },
+  {
+   "id": "us7000u69m",
+   "time": 1797310538345,
+   "mag": 4.3,
+   "depth": 142.531,
+   "place": "27 km N of Murghob, Tajikistan",
+   "lat": 38.4143,
+   "lon": 73.9144
+  },
+  {
+   "id": "us7000u69t",
+   "time": 1797311706871,
+   "mag": 4.7,
+   "depth": 39.524,
+   "place": "125 km WNW of Ternate, Indonesia",
+   "lat": 1.2987,
+   "lon": 126.378
+  },
+  {
+   "id": "us7000u6a3",
+   "time": 1797315717042,
+   "mag": 5.3,
+   "depth": 10,
+   "place": "52 km ENE of Ossora, Russia",
+   "lat": 59.3804,
+   "lon": 163.9549
+  },
+  {
+   "id": "us7000u6a6",
+   "time": 1797317028868,
+   "mag": 4.6,
+   "depth": 235.282,
+   "place": "97 km WSW of Abra Pampa, Argentina",
+   "lat": -22.9821,
+   "lon": -66.6082
+  },
+  {
+   "id": "us7000u6ac",
+   "time": 1797322091754,
+   "mag": 4.8,
+   "depth": 27.735,
+   "place": "48 km E of Ossora, Russia",
+   "lat": 59.2538,
+   "lon": 163.9162
+  },
+  {
+   "id": "aka2026ytljwi",
+   "time": 1797324775248,
+   "mag": 2.5,
+   "depth": 150.5,
+   "place": "45 km ENE of Pedro Bay, Alaska",
+   "lat": 59.892,
+   "lon": -153.317
+  },
+  {
+   "id": "us7000u6ai",
+   "time": 1797325130715,
+   "mag": 3.1,
+   "depth": 5,
+   "place": "11 km NNW of Guffey, Colorado",
+   "lat": 38.8506,
+   "lon": -105.5613
+  },
+  {
+   "id": "aka2026ytmikp",
+   "time": 1797326472908,
+   "mag": 2.5,
+   "depth": 71.6,
+   "place": "27 km SW of Anchor Point, Alaska",
+   "lat": 59.612,
+   "lon": -152.185
+  },
+  {
+   "id": "us7000u6ay",
+   "time": 1797328291542,
+   "mag": 4.3,
+   "depth": 52.078,
+   "place": "42 km SSE of Adak, Alaska",
+   "lat": 51.5043,
+   "lon": -176.4916
+  },
+  {
+   "id": "us7000u6b8",
+   "time": 1797333681991,
+   "mag": 4,
+   "depth": 10,
+   "place": "226 km W of Port McNeill, Canada",
+   "lat": 50.6721,
+   "lon": -130.2837
+  },
+  {
+   "id": "aka2026ytqitw",
+   "time": 1797333684793,
+   "mag": 3.2,
+   "depth": 5,
+   "place": "10 km SE of Deering, Alaska",
+   "lat": 66.014,
+   "lon": -162.548
+  },
+  {
+   "id": "aka2026ytsfso",
+   "time": 1797337085529,
+   "mag": 3.9,
+   "depth": 5.9,
+   "place": "144 km S of False Pass, Alaska",
+   "lat": 53.555,
+   "lon": -163.289
+  },
+  {
+   "id": "us7000u6bi",
+   "time": 1797337122029,
+   "mag": 3,
+   "depth": 10,
+   "place": "23 km ENE of Golfo de Santa Clara, Mexico",
+   "lat": 31.7744,
+   "lon": -114.2734
+  },
+  {
+   "id": "us7000u6bq",
+   "time": 1797339681038,
+   "mag": 4.7,
+   "depth": 10.769,
+   "place": "6 km NW of Sarangani, Philippines",
+   "lat": 5.446,
+   "lon": 125.4266
+  },
+  {
+   "id": "us7000u6br",
+   "time": 1797340311274,
+   "mag": 4.9,
+   "depth": 53.597,
+   "place": "3 km WNW of Nuing, Philippines",
+   "lat": 5.6486,
+   "lon": 125.4073
+  },
+  {
+   "id": "hv75085072",
+   "time": 1797342026870,
+   "mag": 2.96,
+   "depth": 11.15,
+   "place": "12 km WNW of Kalaoa, Hawaii",
+   "lat": 19.7793333333333,
+   "lon": -156.090833333333
+  },
+  {
+   "id": "us7000u6bu",
+   "time": 1797343526654,
+   "mag": 4.9,
+   "depth": 10,
+   "place": "271 km SSW of Pagar Alam, Indonesia",
+   "lat": -6.2893,
+   "lon": 102.2964
+  },
+  {
+   "id": "us7000u6bw",
+   "time": 1797343917501,
+   "mag": 5.2,
+   "depth": 113.689,
+   "place": "South Sandwich Islands region",
+   "lat": -60.2123,
+   "lon": -27.3185
+  },
+  {
+   "id": "us7000u6ca",
+   "time": 1797348405436,
+   "mag": 4.5,
+   "depth": 48.9,
+   "place": "40 km W of Palaióchora, Greece",
+   "lat": 35.2901,
+   "lon": 23.2459
+  },
+  {
+   "id": "us7000u6e7",
+   "time": 1797356160300,
+   "mag": 2.5,
+   "depth": 5,
+   "place": "12 km NNW of Guffey, Colorado",
+   "lat": 38.8544,
+   "lon": -105.5774
+  },
+  {
+   "id": "us7000u6dj",
+   "time": 1797357056766,
+   "mag": 4.5,
+   "depth": 556.13,
+   "place": "48 km SE of Boyuibe, Bolivia",
+   "lat": -20.7411,
+   "lon": -62.9573
+  },
+  {
+   "id": "us7000u6dl",
+   "time": 1797357126042,
+   "mag": 4.8,
+   "depth": 10,
+   "place": "Bonin Islands, Japan region",
+   "lat": 28.5992,
+   "lon": 142.6265
+  },
+  {
+   "id": "pr71541618",
+   "time": 1797357979490,
+   "mag": 3.18,
+   "depth": 22.87,
+   "place": "51 km N of Loíza, Puerto Rico",
+   "lat": 18.8993333333333,
+   "lon": -65.909
+  },
+  {
+   "id": "us7000u6dw",
+   "time": 1797360851818,
+   "mag": 4.7,
+   "depth": 10,
+   "place": "92 km SE of Gul’cha, Kyrgyzstan",
+   "lat": 39.6885,
+   "lon": 74.1655
+  },
+  {
+   "id": "us7000u6e1",
+   "time": 1797361947705,
+   "mag": 5.3,
+   "depth": 34.061,
+   "place": "24 km NW of Norsup, Vanuatu",
+   "lat": -15.9244,
+   "lon": 167.218
+  },
+  {
+   "id": "us7000u6e5",
+   "time": 1797362588421,
+   "mag": 4.6,
+   "depth": 78.919,
+   "place": "140 km NW of Tobelo, Indonesia",
+   "lat": 2.6408,
+   "lon": 127.1355
+  },
+  {
+   "id": "aka2026yuhove",
+   "time": 1797364702147,
+   "mag": 3.5,
+   "depth": 40.9,
+   "place": "17 km E of Funny River, Alaska",
+   "lat": 60.516,
+   "lon": -150.445
+  },
+  {
+   "id": "us7000u6eh",
+   "time": 1797367855151,
+   "mag": 4.6,
+   "depth": 10,
+   "place": "181 km SW of Nikolski, Alaska",
+   "lat": 51.8352,
+   "lon": -170.8146
+  },
+  {
+   "id": "aka2026yulqux",
+   "time": 1797372035629,
+   "mag": 3.9,
+   "depth": 15.1,
+   "place": "131 km SE of Chignik, Alaska",
+   "lat": 55.46,
+   "lon": -156.922
+  },
+  {
+   "id": "aka2026yultcr",
+   "time": 1797372197263,
+   "mag": 2.9,
+   "depth": 6.2,
+   "place": "116 km SE of Chignik, Alaska",
+   "lat": 55.607,
+   "lon": -157.007
+  },
+  {
+   "id": "us7000u6fb",
+   "time": 1797373404798,
+   "mag": 4.5,
+   "depth": 96.399,
+   "place": "25 km E of Lata, Solomon Islands",
+   "lat": -10.7089,
+   "lon": 166.0309
+  },
+  {
+   "id": "hv75085267",
+   "time": 1797373493860,
+   "mag": 3.91,
+   "depth": 22.01,
+   "place": "6 km WSW of Kahaluu-Keauhou, Hawaii",
+   "lat": 19.551,
+   "lon": -156.016
+  },
+  {
+   "id": "us7000u6fr",
+   "time": 1797373638280,
+   "mag": 2.8,
+   "depth": 10,
+   "place": "229 km SE of Chiniak, Alaska",
+   "lat": 56.4459,
+   "lon": -149.1737
+  },
+  {
+   "id": "aka2026yumszw",
+   "time": 1797373987280,
+   "mag": 2.5,
+   "depth": 62.2,
+   "place": "79 km WSW of Karluk, Alaska",
+   "lat": 57.394,
+   "lon": -155.732
+  },
+  {
+   "id": "aka2026yunyit",
+   "time": 1797376153772,
+   "mag": 2.7,
+   "depth": 5,
+   "place": "100 km SE of Ugashik, Alaska",
+   "lat": 56.989,
+   "lon": -156.044
+  },
+  {
+   "id": "aka2026yuowjv",
+   "time": 1797377835375,
+   "mag": 2.5,
+   "depth": 9.9,
+   "place": "10 km ESE of Willow, Alaska",
+   "lat": 61.723,
+   "lon": -149.853
+  }
+ ]
+}
