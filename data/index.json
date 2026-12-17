@@ -1,6 +1,14 @@
 {
  "days": [
   {
+   "date": "2026-12-16",
+   "count": 43,
+   "largest": {
+    "mag": 5.7,
+    "place": "Bonin Islands, Japan region"
+   }
+  },
+  {
    "date": "2026-12-15",
    "count": 41,
    "largest": {
