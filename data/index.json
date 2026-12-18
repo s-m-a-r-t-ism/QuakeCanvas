@@ -1,6 +1,14 @@
 {
  "days": [
   {
+   "date": "2026-12-17",
+   "count": 31,
+   "largest": {
+    "mag": 5.1,
+    "place": "80 km N of Ruteng, Indonesia"
+   }
+  },
+  {
    "date": "2026-12-16",
    "count": 43,
    "largest": {
