@@ -1,6 +1,14 @@
 {
  "days": [
   {
+   "date": "2026-12-18",
+   "count": 54,
+   "largest": {
+    "mag": 7.1,
+    "place": "East of Hokkaido, Japan"
+   }
+  },
+  {
    "date": "2026-12-17",
    "count": 31,
    "largest": {
