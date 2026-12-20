@@ -1,6 +1,14 @@
 {
  "days": [
   {
+   "date": "2026-12-19",
+   "count": 44,
+   "largest": {
+    "mag": 5.8,
+    "place": "34 km ESE of Erciş, Turkey"
+   }
+  },
+  {
    "date": "2026-12-18",
    "count": 54,
    "largest": {
