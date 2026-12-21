@@ -1,0 +1,402 @@
+{
+ "date": "2026-12-20",
+ "fetchedAt": "2026-12-21T00:30:46.287Z",
+ "quakes": [
+  {
+   "id": "us7000u7cb",
+   "time": 1797725090187,
+   "mag": 3.3,
+   "depth": 10,
+   "place": "147 km WNW of Port Orford, Oregon",
+   "lat": 43.0419,
+   "lon": -126.2546
+  },
+  {
+   "id": "us7000u7cg",
+   "time": 1797726764682,
+   "mag": 4.8,
+   "depth": 10,
+   "place": "43 km S of Guisa, Cuba",
+   "lat": 19.8674,
+   "lon": -76.6138
+  },
+  {
+   "id": "us7000u7ci",
+   "time": 1797728418662,
+   "mag": 5.8,
+   "depth": 10,
+   "place": "South Sandwich Islands region",
+   "lat": -60.9289,
+   "lon": -23.2279
+  },
+  {
+   "id": "us7000u7d6",
+   "time": 1797736768705,
+   "mag": 4.4,
+   "depth": 207.296,
+   "place": "108 km W of San Antonio de los Cobres, Argentina",
+   "lat": -24.3063,
+   "lon": -67.3824
+  },
+  {
+   "id": "us7000u7dc",
+   "time": 1797738188623,
+   "mag": 3.7,
+   "depth": 40.422,
+   "place": "Rat Islands, Aleutian Islands, Alaska",
+   "lat": 51.379,
+   "lon": 178.7393
+  },
+  {
+   "id": "us7000u7d7",
+   "time": 1797738891634,
+   "mag": 4.5,
+   "depth": 10,
+   "place": "15 km SSE of Shūsh, Iran",
+   "lat": 32.0558,
+   "lon": 48.2911
+  },
+  {
+   "id": "us7000u7dd",
+   "time": 1797739258352,
+   "mag": 3.4,
+   "depth": 3.462,
+   "place": "115 km S of Atka, Alaska",
+   "lat": 51.1615,
+   "lon": -174.1736
+  },
+  {
+   "id": "us7000u7da",
+   "time": 1797739263646,
+   "mag": 4.9,
+   "depth": 10,
+   "place": "Southwest Indian Ridge",
+   "lat": -31.247,
+   "lon": 58.4951
+  },
+  {
+   "id": "aka2026zchutl",
+   "time": 1797739339316,
+   "mag": 2.6,
+   "depth": 5,
+   "place": "106 km SSE of Perryville, Alaska",
+   "lat": 54.983,
+   "lon": -158.711
+  },
+  {
+   "id": "us7000u7db",
+   "time": 1797739396056,
+   "mag": 4.7,
+   "depth": 10,
+   "place": "Southwest Indian Ridge",
+   "lat": -31.17,
+   "lon": 58.5184
+  },
+  {
+   "id": "us7000u7df",
+   "time": 1797742149350,
+   "mag": 4.6,
+   "depth": 73.315,
+   "place": "264 km W of Tual, Indonesia",
+   "lat": -5.3676,
+   "lon": 130.3766
+  },
+  {
+   "id": "us7000u7dn",
+   "time": 1797745694452,
+   "mag": 4.9,
+   "depth": 123.393,
+   "place": "6 km E of Corinto, Nicaragua",
+   "lat": 12.4815,
+   "lon": -87.1141
+  },
+  {
+   "id": "us7000u7ds",
+   "time": 1797749876930,
+   "mag": 4.3,
+   "depth": 10,
+   "place": "186 km W of Bandon, Oregon",
+   "lat": 43.3418,
+   "lon": -126.683
+  },
+  {
+   "id": "aka2026zcofig",
+   "time": 1797750871013,
+   "mag": 4,
+   "depth": 5,
+   "place": "293 km ESE of Attu Station, Alaska",
+   "lat": 51.575,
+   "lon": 176.949
+  },
+  {
+   "id": "us7000u7e2",
+   "time": 1797753670839,
+   "mag": 4.9,
+   "depth": 10,
+   "place": "southeast of Easter Island",
+   "lat": -36.1957,
+   "lon": -100.3591
+  },
+  {
+   "id": "us7000u7e5",
+   "time": 1797754615179,
+   "mag": 4.9,
+   "depth": 35,
+   "place": "146 km WSW of Ternate, Indonesia",
+   "lat": 0.5122,
+   "lon": 126.098
+  },
+  {
+   "id": "us7000u7ea",
+   "time": 1797757005246,
+   "mag": 5.4,
+   "depth": 10,
+   "place": "northern Mid-Atlantic Ridge",
+   "lat": 45.951,
+   "lon": -27.619
+  },
+  {
+   "id": "aka2026zcscal",
+   "time": 1797757831190,
+   "mag": 2.7,
+   "depth": 105.3,
+   "place": "58 km W of Anchor Point, Alaska",
+   "lat": 59.798,
+   "lon": -152.865
+  },
+  {
+   "id": "aka2026zcsyjg",
+   "time": 1797759384378,
+   "mag": 3.5,
+   "depth": 5,
+   "place": "70 km SSW of Kaktovik, Alaska",
+   "lat": 69.537,
+   "lon": -144.214
+  },
+  {
+   "id": "us7000u7eh",
+   "time": 1797759855524,
+   "mag": 4.7,
+   "depth": 10,
+   "place": "southern Mid-Atlantic Ridge",
+   "lat": -43.9571,
+   "lon": -16.2558
+  },
+  {
+   "id": "aka2026zctpln",
+   "time": 1797760564751,
+   "mag": 2.9,
+   "depth": 16.5,
+   "place": "44 km NW of Valdez, Alaska",
+   "lat": 61.365,
+   "lon": -147.019
+  },
+  {
+   "id": "us7000u7el",
+   "time": 1797761635068,
+   "mag": 2.7,
+   "depth": 4.046,
+   "place": "29 km WNW of Whites City, New Mexico",
+   "lat": 32.3151,
+   "lon": -104.6394
+  },
+  {
+   "id": "pr71541938",
+   "time": 1797761936290,
+   "mag": 3.32,
+   "depth": 70.74,
+   "place": "92 km NNE of Suárez, Puerto Rico",
+   "lat": 19.2378333333333,
+   "lon": -65.6188333333333
+  },
+  {
+   "id": "us7000u7ep",
+   "time": 1797763222785,
+   "mag": 4.7,
+   "depth": 143.923,
+   "place": "60 km E of Madang, Papua New Guinea",
+   "lat": -5.2479,
+   "lon": 146.3345
+  },
+  {
+   "id": "aka2026zcvldb",
+   "time": 1797763943514,
+   "mag": 2.6,
+   "depth": 166.1,
+   "place": "42 km NE of Pedro Bay, Alaska",
+   "lat": 60.03,
+   "lon": -153.53
+  },
+  {
+   "id": "aka2026zcyudo",
+   "time": 1797769887430,
+   "mag": 3.2,
+   "depth": 19.9,
+   "place": "143 km S of Cordova, Alaska",
+   "lat": 59.267,
+   "lon": -145.389
+  },
+  {
+   "id": "us7000u7f5",
+   "time": 1797772009426,
+   "mag": 4.3,
+   "depth": 10,
+   "place": "15 km NW of Doğanşehir, Turkey",
+   "lat": 38.1921,
+   "lon": 37.7608
+  },
+  {
+   "id": "us7000u7f6",
+   "time": 1797772165881,
+   "mag": 5.2,
+   "depth": 10,
+   "place": "185 km NE of Neiafu, Tonga",
+   "lat": -17.6194,
+   "lon": -172.5998
+  },
+  {
+   "id": "aka2026zdazyx",
+   "time": 1797773886457,
+   "mag": 2.5,
+   "depth": 5,
+   "place": "3 km WNW of Willow, Alaska",
+   "lat": 61.76,
+   "lon": -150.089
+  },
+  {
+   "id": "aka2026zdcjqd",
+   "time": 1797776353713,
+   "mag": 2.7,
+   "depth": 68.7,
+   "place": "27 km ESE of Skwentna, Alaska",
+   "lat": 61.886,
+   "lon": -150.929
+  },
+  {
+   "id": "us7000u7fl",
+   "time": 1797777423001,
+   "mag": 4.6,
+   "depth": 10,
+   "place": "117 km SSE of Kūh Sefīd, Iran",
+   "lat": 28.2863,
+   "lon": 57.2327
+  },
+  {
+   "id": "us7000u7fm",
+   "time": 1797777663591,
+   "mag": 4.5,
+   "depth": 203.268,
+   "place": "101 km W of El Aguilar, Argentina",
+   "lat": -23.2648,
+   "lon": -66.6695
+  },
+  {
+   "id": "nc75481171",
+   "time": 1797779731940,
+   "mag": 2.9,
+   "depth": 5.15999984741211,
+   "place": "11 km SSW of Tres Pinos, CA",
+   "lat": 36.6985015869141,
+   "lon": -121.362831115723
+  },
+  {
+   "id": "hv75087152",
+   "time": 1797779734620,
+   "mag": 2.51,
+   "depth": 30.2800006866455,
+   "place": "4 km SSW of Pāhala, Hawaii",
+   "lat": 19.1713333129883,
+   "lon": -155.497497558594
+  },
+  {
+   "id": "hv75087162",
+   "time": 1797782227090,
+   "mag": 2.6,
+   "depth": 30.7000007629395,
+   "place": "2 km W of Pāhala, Hawaii",
+   "lat": 19.2000007629395,
+   "lon": -155.504165649414
+  },
+  {
+   "id": "us7000u7gl",
+   "time": 1797789148978,
+   "mag": 2.6,
+   "depth": 46.587,
+   "place": "7 km E of Hilo, Hawaii",
+   "lat": 19.7317,
+   "lon": -155.0152
+  },
+  {
+   "id": "us7000u7gw",
+   "time": 1797792302275,
+   "mag": 3.4,
+   "depth": 136.624,
+   "place": "1 km WNW of Guaymate, Dominican Republic",
+   "lat": 18.5908,
+   "lon": -68.9894
+  },
+  {
+   "id": "aka2026zdlzkw",
+   "time": 1797793639807,
+   "mag": 2.5,
+   "depth": 97.9,
+   "place": "40 km WNW of Ninilchik, Alaska",
+   "lat": 60.229,
+   "lon": -152.298
+  },
+  {
+   "id": "aka2026zdmtsv",
+   "time": 1797795050446,
+   "mag": 2.8,
+   "depth": 87.1,
+   "place": "31 km S of Perryville, Alaska",
+   "lat": 55.632,
+   "lon": -159.218
+  },
+  {
+   "id": "hv75087227",
+   "time": 1797798369400,
+   "mag": 2.59,
+   "depth": 1.12000000476837,
+   "place": "79 km WNW of Kalaoa, Hawaii",
+   "lat": 19.9643325805664,
+   "lon": -156.697998046875
+  },
+  {
+   "id": "aka2026zdpctg",
+   "time": 1797799267678,
+   "mag": 3.7,
+   "depth": 123.5,
+   "place": "66 km N of Petersville, Alaska",
+   "lat": 63.091,
+   "lon": -150.743
+  },
+  {
+   "id": "us7000u7h9",
+   "time": 1797799347499,
+   "mag": 4.3,
+   "depth": 188.006,
+   "place": "94 km E of Ollagüe, Chile",
+   "lat": -21.2464,
+   "lon": -67.3412
+  },
+  {
+   "id": "aka2026zdpwzg",
+   "time": 1797800665909,
+   "mag": 3.5,
+   "depth": 5,
+   "place": "26 km SSE of Denali National Park, Alaska",
+   "lat": 63.31,
+   "lon": -151.614
+  },
+  {
+   "id": "us7000u7hy",
+   "time": 1797806025790,
+   "mag": 4.4,
+   "depth": 198.638,
+   "place": "Banda Sea",
+   "lat": -6.429,
+   "lon": 129.1208
+  }
+ ]
+}

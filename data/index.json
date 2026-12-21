@@ -1,6 +1,14 @@
 {
  "days": [
   {
+   "date": "2026-12-20",
+   "count": 44,
+   "largest": {
+    "mag": 5.8,
+    "place": "South Sandwich Islands region"
+   }
+  },
+  {
    "date": "2026-12-19",
    "count": 44,
    "largest": {
