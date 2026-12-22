@@ -1,6 +1,14 @@
 {
  "days": [
   {
+   "date": "2026-12-21",
+   "count": 41,
+   "largest": {
+    "mag": 5.5,
+    "place": "54 km W of Atka, Alaska"
+   }
+  },
+  {
    "date": "2026-12-20",
    "count": 44,
    "largest": {

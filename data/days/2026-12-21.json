@@ -1,0 +1,375 @@
+{
+ "date": "2026-12-21",
+ "fetchedAt": "2026-12-22T00:30:45.485Z",
+ "quakes": [
+  {
+   "id": "us7000u7ic",
+   "time": 1797811579742,
+   "mag": 4.8,
+   "depth": 10,
+   "place": "150 km NW of Puerto Villamil, Ecuador",
+   "lat": -0.0743,
+   "lon": -92.0008
+  },
+  {
+   "id": "aka2026zdxgsz",
+   "time": 1797813958498,
+   "mag": 3.9,
+   "depth": 5,
+   "place": "131 km SE of Perryville, Alaska",
+   "lat": 55.074,
+   "lon": -157.676
+  },
+  {
+   "id": "pr71541993",
+   "time": 1797814603350,
+   "mag": 2.6,
+   "depth": 16.2,
+   "place": "3 km N of Quebradillas, Puerto Rico",
+   "lat": 18.5071666666667,
+   "lon": -66.9428333333333
+  },
+  {
+   "id": "aka2026zdxqvb",
+   "time": 1797814704535,
+   "mag": 2.9,
+   "depth": 5,
+   "place": "106 km SE of Perryville, Alaska",
+   "lat": 55.238,
+   "lon": -157.944
+  },
+  {
+   "id": "us7000u7in",
+   "time": 1797815979238,
+   "mag": 4.4,
+   "depth": 10,
+   "place": "16 km SE of Aktash, Russia",
+   "lat": 50.2156,
+   "lon": 87.9249
+  },
+  {
+   "id": "us7000u7ip",
+   "time": 1797816179375,
+   "mag": 3.2,
+   "depth": 35,
+   "place": "105 km SE of Atka, Alaska",
+   "lat": 51.5724,
+   "lon": -173.0413
+  },
+  {
+   "id": "us7000u7ir",
+   "time": 1797817725915,
+   "mag": 4.9,
+   "depth": 205.106,
+   "place": "132 km NW of Neiafu, Tonga",
+   "lat": -17.842,
+   "lon": -174.9116
+  },
+  {
+   "id": "us7000u7iy",
+   "time": 1797826092710,
+   "mag": 4.2,
+   "depth": 119.902,
+   "place": "8 km NE of Lluta, Peru",
+   "lat": -15.9571,
+   "lon": -71.9557
+  },
+  {
+   "id": "us7000u7j0",
+   "time": 1797826260728,
+   "mag": 4.5,
+   "depth": 46.888,
+   "place": "85 km SSW of Finschhafen, Papua New Guinea",
+   "lat": -7.2934,
+   "lon": 147.6117
+  },
+  {
+   "id": "aka2026zefuoc",
+   "time": 1797829294015,
+   "mag": 2.5,
+   "depth": 81.9,
+   "place": "94 km ENE of Chignik, Alaska",
+   "lat": 56.559,
+   "lon": -156.953
+  },
+  {
+   "id": "us7000u7jd",
+   "time": 1797829428916,
+   "mag": 4.3,
+   "depth": 35,
+   "place": "162 km SE of Attu Station, Alaska",
+   "lat": 51.7655,
+   "lon": 174.7845
+  },
+  {
+   "id": "aka2026zefxfz",
+   "time": 1797829473077,
+   "mag": 2.5,
+   "depth": 44.1,
+   "place": "21 km ENE of Susitna North, Alaska",
+   "lat": 62.201,
+   "lon": -149.449
+  },
+  {
+   "id": "aka2026zeigur",
+   "time": 1797833731825,
+   "mag": 2.5,
+   "depth": 1,
+   "place": "58 km NW of Eureka Roadhouse, Alaska",
+   "lat": 62.338,
+   "lon": -147.885
+  },
+  {
+   "id": "us7000u7k0",
+   "time": 1797834925096,
+   "mag": 4.3,
+   "depth": 103.507,
+   "place": "65 km S of Jurm, Afghanistan",
+   "lat": 36.2748,
+   "lon": 70.8368
+  },
+  {
+   "id": "us7000u7k7",
+   "time": 1797836046166,
+   "mag": 4.6,
+   "depth": 40.166,
+   "place": "15 km S of Ōarai, Japan",
+   "lat": 36.1702,
+   "lon": 140.5808
+  },
+  {
+   "id": "us7000u7kb",
+   "time": 1797837791957,
+   "mag": 5,
+   "depth": 10,
+   "place": "8 km NE of La Cocha, Argentina",
+   "lat": -27.7143,
+   "lon": -65.5325
+  },
+  {
+   "id": "aka2026zekxnz",
+   "time": 1797838490315,
+   "mag": 3.7,
+   "depth": 54.1,
+   "place": "8 km SSE of Houston, Alaska",
+   "lat": 61.554,
+   "lon": -149.771
+  },
+  {
+   "id": "aka2026zelafh",
+   "time": 1797838673383,
+   "mag": 3.7,
+   "depth": 34.3,
+   "place": "279 km WSW of Adak, Alaska",
+   "lat": 51.27,
+   "lon": 179.453
+  },
+  {
+   "id": "us7000u7kg",
+   "time": 1797840044353,
+   "mag": 4.4,
+   "depth": 264.352,
+   "place": "176 km W of Neiafu, Tonga",
+   "lat": -18.4544,
+   "lon": -175.6391
+  },
+  {
+   "id": "aka2026zemhzn",
+   "time": 1797841011432,
+   "mag": 2.8,
+   "depth": 55.9,
+   "place": "7 km S of Houston, Alaska",
+   "lat": 61.563,
+   "lon": -149.805
+  },
+  {
+   "id": "us7000u7lg",
+   "time": 1797856837432,
+   "mag": 5.3,
+   "depth": 10,
+   "place": "32 km ESE of Erciş, Turkey",
+   "lat": 38.866,
+   "lon": 43.6766
+  },
+  {
+   "id": "us7000u7lr",
+   "time": 1797858954068,
+   "mag": 4.5,
+   "depth": 56.682,
+   "place": "20 km SE of Ōfunato, Japan",
+   "lat": 38.9596,
+   "lon": 141.9074
+  },
+  {
+   "id": "aka2026zewvbm",
+   "time": 1797859906475,
+   "mag": 3.1,
+   "depth": 89.2,
+   "place": "21 km WNW of Anchor Point, Alaska",
+   "lat": 59.872,
+   "lon": -152.166
+  },
+  {
+   "id": "us7000u7lu",
+   "time": 1797860109859,
+   "mag": 4.2,
+   "depth": 10,
+   "place": "56 km WNW of Lebu, Chile",
+   "lat": -37.349,
+   "lon": -74.202
+  },
+  {
+   "id": "us7000u7lw",
+   "time": 1797860704001,
+   "mag": 4.1,
+   "depth": 10,
+   "place": "53 km WNW of Lebu, Chile",
+   "lat": -37.4066,
+   "lon": -74.1972
+  },
+  {
+   "id": "pr71541998",
+   "time": 1797861629800,
+   "mag": 3.03,
+   "depth": 13.88,
+   "place": "1 km N of Magas Arriba, Puerto Rico",
+   "lat": 18.0298333333333,
+   "lon": -66.7708333333333
+  },
+  {
+   "id": "aka2026zeyjbs",
+   "time": 1797862676806,
+   "mag": 3.1,
+   "depth": 82.7,
+   "place": "20 km N of Petersville, Alaska",
+   "lat": 62.676,
+   "lon": -150.772
+  },
+  {
+   "id": "us7000u7p3",
+   "time": 1797871867349,
+   "mag": 3.4,
+   "depth": 10,
+   "place": "242 km ESE of Chiniak, Alaska",
+   "lat": 56.688,
+   "lon": -148.6586
+  },
+  {
+   "id": "us7000u7n8",
+   "time": 1797871985186,
+   "mag": 4.9,
+   "depth": 10,
+   "place": "28 km W of Liuli, Tanzania",
+   "lat": -11.1023,
+   "lon": 34.3729
+  },
+  {
+   "id": "us7000u7nf",
+   "time": 1797872202307,
+   "mag": 4.6,
+   "depth": 35,
+   "place": "136 km S of Dampit, Indonesia",
+   "lat": -9.4352,
+   "lon": 112.8761
+  },
+  {
+   "id": "aka2026zffxdc",
+   "time": 1797876243687,
+   "mag": 2.5,
+   "depth": 11.4,
+   "place": "96 km S of McCarthy, Alaska",
+   "lat": 60.569,
+   "lon": -142.714
+  },
+  {
+   "id": "us7000u7pb",
+   "time": 1797876809933,
+   "mag": 4.3,
+   "depth": 10,
+   "place": "48 km NNW of La Peca, Peru",
+   "lat": -5.1927,
+   "lon": -78.5653
+  },
+  {
+   "id": "aka2026zfgjvw",
+   "time": 1797877125994,
+   "mag": 3.3,
+   "depth": 23,
+   "place": "122 km SSE of Ugashik, Alaska",
+   "lat": 56.55,
+   "lon": -156.43
+  },
+  {
+   "id": "us7000u7pn",
+   "time": 1797879331717,
+   "mag": 5.1,
+   "depth": 54.115,
+   "place": "Izu Islands, Japan region",
+   "lat": 29.1149,
+   "lon": 141.4622
+  },
+  {
+   "id": "aka2026zfirrz",
+   "time": 1797881250289,
+   "mag": 4.2,
+   "depth": 5,
+   "place": "89 km WNW of Elfin Cove, Alaska",
+   "lat": 58.571,
+   "lon": -137.702
+  },
+  {
+   "id": "us7000u7qc",
+   "time": 1797883926778,
+   "mag": 4.4,
+   "depth": 10,
+   "place": "9 km WSW of Quebrada del Rosario, Panama",
+   "lat": 7.6776,
+   "lon": -80.8167
+  },
+  {
+   "id": "us7000u7qu",
+   "time": 1797886024311,
+   "mag": 5.5,
+   "depth": 118.503,
+   "place": "54 km W of Atka, Alaska",
+   "lat": 52.2169,
+   "lon": -174.9995
+  },
+  {
+   "id": "hv75087722",
+   "time": 1797886599050,
+   "mag": 2.51,
+   "depth": 33.25,
+   "place": "5 km SSW of Pāhala, Hawaii",
+   "lat": 19.1508333333333,
+   "lon": -155.493166666667
+  },
+  {
+   "id": "aka2026zfmdmd",
+   "time": 1797887478666,
+   "mag": 3.7,
+   "depth": 12.9,
+   "place": "98 km SSW of Atka, Alaska",
+   "lat": 51.443,
+   "lon": -174.948
+  },
+  {
+   "id": "aka2026zfnfvl",
+   "time": 1797889446257,
+   "mag": 3.1,
+   "depth": 12.2,
+   "place": "110 km S of Adak, Alaska",
+   "lat": 50.898,
+   "lon": -176.356
+  },
+  {
+   "id": "pr71542028",
+   "time": 1797895550820,
+   "mag": 2.56,
+   "depth": 66.36,
+   "place": "4 km W of Hormigueros, Puerto Rico",
+   "lat": 18.1316666666667,
+   "lon": -67.17
+  }
+ ]
+}
