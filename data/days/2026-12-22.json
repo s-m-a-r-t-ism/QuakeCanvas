@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-22",
+ "fetchedAt": "2026-12-23T00:30:46.438Z",
+ "quakes": [
+  {
+   "id": "us7000u7t6",
+   "time": 1797898396262,
+   "mag": 4.5,
+   "depth": 10,
+   "place": "178 km NE of Nagqu, China",
+   "lat": 32.3849,
+   "lon": 93.6104
+  },
+  {
+   "id": "aka2026zfsliz",
+   "time": 1797898817450,
+   "mag": 2.7,
+   "depth": 3.7,
+   "place": "60 km S of Perryville, Alaska",
+   "lat": 55.372,
+   "lon": -159.26
+  },
+  {
+   "id": "us7000u7tc",
+   "time": 1797900538228,
+   "mag": 4.6,
+   "depth": 100.951,
+   "place": "257 km W of Tual, Indonesia",
+   "lat": -5.3599,
+   "lon": 130.447
+  },
+  {
+   "id": "us7000u7tf",
+   "time": 1797902179029,
+   "mag": 4.9,
+   "depth": 23.278,
+   "place": "176 km SE of Vilyuchinsk, Russia",
+   "lat": 51.8132,
+   "lon": 160.2466
+  },
+  {
+   "id": "us7000u7tr",
+   "time": 1797906041181,
+   "mag": 4.5,
+   "depth": 32.091,
+   "place": "53 km WSW of Carahue, Chile",
+   "lat": -38.8972,
+   "lon": -73.7341
+  },
+  {
+   "id": "us7000u7u1",
+   "time": 1797911210062,
+   "mag": 4.7,
+   "depth": 10,
+   "place": "56 km ESE of Neiafu, Tonga",
+   "lat": -18.7536,
+   "lon": -173.463
+  },
+  {
+   "id": "us7000u7u6",
+   "time": 1797914382814,
+   "mag": 3.4,
+   "depth": 57.194,
+   "place": "36 km SSE of La Tirana, Chile",
+   "lat": -20.6323,
+   "lon": -69.5121
+  },
+  {
+   "id": "us7000u7uc",
+   "time": 1797918170246,
+   "mag": 4.9,
+   "depth": 34.867,
+   "place": "41 km WSW of Carahue, Chile",
+   "lat": -38.9123,
+   "lon": -73.5616
+  },
+  {
+   "id": "us7000u7un",
+   "time": 1797920093174,
+   "mag": 4.3,
+   "depth": 36.086,
+   "place": "82 km SSE of Adak, Alaska",
+   "lat": 51.153,
+   "lon": -176.3839
+  },
+  {
+   "id": "aka2026zghkyd",
+   "time": 1797925776775,
+   "mag": 2.7,
+   "depth": 123.4,
+   "place": "67 km N of Petersville, Alaska",
+   "lat": 63.091,
+   "lon": -150.531
+  },
+  {
+   "id": "av94561343",
+   "time": 1797929029400,
+   "mag": 2.65,
+   "depth": -0.46,
+   "place": "39 km W of Nikolski, Alaska",
+   "lat": 52.9151666666667,
+   "lon": -169.446333333333
+  },
+  {
+   "id": "us7000u7v5",
+   "time": 1797930793443,
+   "mag": 3.9,
+   "depth": 10,
+   "place": "83 km NNW of Arthurs Point, New Zealand",
+   "lat": -44.2958,
+   "lon": 168.2416
+  },
+  {
+   "id": "us7000u7v7",
+   "time": 1797931813456,
+   "mag": 5,
+   "depth": 30.82,
+   "place": "111 km SW of Bandar Lampung, Indonesia",
+   "lat": -6.0516,
+   "lon": 104.4741
+  },
+  {
+   "id": "ci41593248",
+   "time": 1797932183360,
+   "mag": 2.96,
+   "depth": 3.63,
+   "place": "3 km SE of Ontario, CA",
+   "lat": 34.03483,
+   "lon": -117.59783
+  },
+  {
+   "id": "aka2026zgmjqz",
+   "time": 1797934693292,
+   "mag": 3.7,
+   "depth": 55.3,
+   "place": "43 km S of Ivanof Bay, Alaska",
+   "lat": 55.512,
+   "lon": -159.387
+  },
+  {
+   "id": "us7000u7vj",
+   "time": 1797939198465,
+   "mag": 4.5,
+   "depth": 10,
+   "place": "203 km ESE of Ust’-Kamchatsk Staryy, Russia",
+   "lat": 55.5117,
+   "lon": 165.4691
+  },
+  {
+   "id": "us7000u7vv",
+   "time": 1797943701255,
+   "mag": 4.4,
+   "depth": 10,
+   "place": "130 km NNE of Ruteng, Indonesia",
+   "lat": -7.5189,
+   "lon": 120.9106
+  },
+  {
+   "id": "nc75482006",
+   "time": 1797944307010,
+   "mag": 3.35,
+   "depth": 22.5300006866455,
+   "place": "28 km WNW of Ferndale, CA",
+   "lat": 40.6935005187988,
+   "lon": -124.558334350586
+  },
+  {
+   "id": "aka2026zgurkd",
+   "time": 1797949613778,
+   "mag": 4.1,
+   "depth": 128.8,
+   "place": "68 km WNW of Happy Valley, Alaska",
+   "lat": 60.108,
+   "lon": -152.927
+  },
+  {
+   "id": "us7000u7w9",
+   "time": 1797951629682,
+   "mag": 4.5,
+   "depth": 68.056,
+   "place": "46 km SW of Kandrian, Papua New Guinea",
+   "lat": -6.5535,
+   "lon": 149.3026
+  },
+  {
+   "id": "aka2026zgwbbz",
+   "time": 1797952085723,
+   "mag": 3,
+   "depth": 5,
+   "place": "165 km SE of Perryville, Alaska",
+   "lat": 54.807,
+   "lon": -157.387
+  },
+  {
+   "id": "us7000u7x6",
+   "time": 1797957155699,
+   "mag": 4.8,
+   "depth": 7.412,
+   "place": "2 km WNW of Agrón, Spain",
+   "lat": 37.0406,
+   "lon": -3.8537
+  },
+  {
+   "id": "us7000u7x8",
+   "time": 1797957479594,
+   "mag": 4.6,
+   "depth": 10,
+   "place": "Carlsberg Ridge",
+   "lat": -1.3491,
+   "lon": 67.6018
+  },
+  {
+   "id": "us7000u7xj",
+   "time": 1797961411332,
+   "mag": 5.4,
+   "depth": 10,
+   "place": "120 km S of Akureyri, Iceland",
+   "lat": 64.6137,
+   "lon": -17.7905
+  },
+  {
+   "id": "us7000u7y1",
+   "time": 1797969301062,
+   "mag": 4.7,
+   "depth": 10,
+   "place": "152 km WSW of Santa Genoveva de Docordó, Colombia",
+   "lat": 3.902,
+   "lon": -78.6952
+  },
+  {
+   "id": "nc75482091",
+   "time": 1797969395810,
+   "mag": 2.65,
+   "depth": 7.73999977111816,
+   "place": "3 km NE of San Ramon, CA",
+   "lat": 37.7958335876465,
+   "lon": -121.949333190918
+  },
+  {
+   "id": "us7000u7y7",
+   "time": 1797970868767,
+   "mag": 5.2,
+   "depth": 10,
+   "place": "229 km SE of Hihifo, Tonga",
+   "lat": -17.2391,
+   "lon": -172.1082
+  },
+  {
+   "id": "us7000u7y9",
+   "time": 1797971993449,
+   "mag": 4.2,
+   "depth": 10,
+   "place": "155 km W of Port Orford, Oregon",
+   "lat": 42.4938,
+   "lon": -126.3616
+  },
+  {
+   "id": "aka2026zhiamk",
+   "time": 1797973631791,
+   "mag": 3.2,
+   "depth": 54.9,
+   "place": "11 km W of Houston, Alaska",
+   "lat": 61.627,
+   "lon": -150.029
+  },
+  {
+   "id": "nc75482216",
+   "time": 1797981813440,
+   "mag": 3.76,
+   "depth": 9.14000034332275,
+   "place": "3 km NE of San Ramon, CA",
+   "lat": 37.7931671142578,
+   "lon": -121.953330993652
+  }
+ ]
+}
