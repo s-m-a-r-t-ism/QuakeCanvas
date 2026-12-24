@@ -1,0 +1,429 @@
+{
+ "date": "2026-12-23",
+ "fetchedAt": "2026-12-24T00:31:05.951Z",
+ "quakes": [
+  {
+   "id": "us7000u7zv",
+   "time": 1797984305160,
+   "mag": 4.7,
+   "depth": 266.679,
+   "place": "62 km NW of Abra Pampa, Argentina",
+   "lat": -22.3661,
+   "lon": -66.1691
+  },
+  {
+   "id": "aka2026zholqs",
+   "time": 1797985200971,
+   "mag": 3.3,
+   "depth": 11.9,
+   "place": "107 km S of Adak, Alaska",
+   "lat": 50.917,
+   "lon": -176.413
+  },
+  {
+   "id": "us7000u804",
+   "time": 1797986713918,
+   "mag": 4.7,
+   "depth": 10,
+   "place": "7 km SE of El Cacao, Panama",
+   "lat": 7.406,
+   "lon": -80.3572
+  },
+  {
+   "id": "aka2026zhpvpw",
+   "time": 1797987686942,
+   "mag": 2.7,
+   "depth": 5,
+   "place": "90 km NNW of Aleneva, Alaska",
+   "lat": 58.776,
+   "lon": -153.659
+  },
+  {
+   "id": "aka2026zhqrvt",
+   "time": 1797989225836,
+   "mag": 3.3,
+   "depth": 44.5,
+   "place": "Rat Islands, Aleutian Islands, Alaska",
+   "lat": 51.379,
+   "lon": 178.785
+  },
+  {
+   "id": "nc75482491",
+   "time": 1797990558050,
+   "mag": 2.67,
+   "depth": 6.11999988555908,
+   "place": "16 km NW of Pinnacles, CA",
+   "lat": 36.6295013427734,
+   "lon": -121.275497436523
+  },
+  {
+   "id": "aka2026zhsoop",
+   "time": 1797992633612,
+   "mag": 3.8,
+   "depth": 23.3,
+   "place": "141 km S of False Pass, Alaska",
+   "lat": 53.59,
+   "lon": -163.235
+  },
+  {
+   "id": "us7000u80r",
+   "time": 1797995278243,
+   "mag": 4.2,
+   "depth": 467.245,
+   "place": "Bonin Islands, Japan region",
+   "lat": 27.8918,
+   "lon": 139.7224
+  },
+  {
+   "id": "aka2026zhwxgg",
+   "time": 1798000399589,
+   "mag": 2.5,
+   "depth": 17.6,
+   "place": "49 km SSE of Glacier View, Alaska",
+   "lat": 61.381,
+   "lon": -147.409
+  },
+  {
+   "id": "aka2026zhytfh",
+   "time": 1798003738280,
+   "mag": 3.3,
+   "depth": 16.3,
+   "place": "163 km SSE of Nikolski, Alaska",
+   "lat": 51.533,
+   "lon": -168.155
+  },
+  {
+   "id": "aka2026zhyvtu",
+   "time": 1798003890730,
+   "mag": 2.7,
+   "depth": 11.8,
+   "place": "29 km SSE of Denali National Park, Alaska",
+   "lat": 63.291,
+   "lon": -151.525
+  },
+  {
+   "id": "aka2026zhzerx",
+   "time": 1798004545886,
+   "mag": 2.6,
+   "depth": 87.7,
+   "place": "44 km WSW of Cantwell, Alaska",
+   "lat": 63.241,
+   "lon": -149.779
+  },
+  {
+   "id": "nc75482696",
+   "time": 1798008154220,
+   "mag": 2.65,
+   "depth": 10.3400001525879,
+   "place": "17 km W of Bridgeport, CA",
+   "lat": 38.2509994506836,
+   "lon": -119.423500061035
+  },
+  {
+   "id": "us7000u81e",
+   "time": 1798009852179,
+   "mag": 4.9,
+   "depth": 521.751,
+   "place": "south of the Fiji Islands",
+   "lat": -23.7772,
+   "lon": 179.9064
+  },
+  {
+   "id": "aka2026ziesxi",
+   "time": 1798014485899,
+   "mag": 2.5,
+   "depth": 93.8,
+   "place": "48 km WNW of Nanwalek, Alaska",
+   "lat": 59.446,
+   "lon": -152.748
+  },
+  {
+   "id": "nc75482731",
+   "time": 1798015313840,
+   "mag": 3.08,
+   "depth": 8.25,
+   "place": "3 km ENE of San Ramon, CA",
+   "lat": 37.7924995422363,
+   "lon": -121.952667236328
+  },
+  {
+   "id": "us7000u820",
+   "time": 1798017072351,
+   "mag": 4.6,
+   "depth": 122.837,
+   "place": "99 km E of La Tirana, Chile",
+   "lat": -20.3034,
+   "lon": -68.7062
+  },
+  {
+   "id": "us7000u821",
+   "time": 1798017990481,
+   "mag": 4.3,
+   "depth": 156.694,
+   "place": "262 km ENE of Lospalos, Timor Leste",
+   "lat": -7.2727,
+   "lon": 129.0201
+  },
+  {
+   "id": "aka2026zigytr",
+   "time": 1798018492291,
+   "mag": 3.6,
+   "depth": 22.2,
+   "place": "60 km S of Adak, Alaska",
+   "lat": 51.334,
+   "lon": -176.763
+  },
+  {
+   "id": "nc75482781",
+   "time": 1798020177590,
+   "mag": 3.34,
+   "depth": 9.39999961853027,
+   "place": "3 km NE of San Ramon, CA",
+   "lat": 37.7970008850098,
+   "lon": -121.951667785645
+  },
+  {
+   "id": "aka2026zikkmn",
+   "time": 1798024721410,
+   "mag": 2.7,
+   "depth": 0.4,
+   "place": "15 km S of Point Possession, Alaska",
+   "lat": 60.788,
+   "lon": -150.637
+  },
+  {
+   "id": "us7000u82k",
+   "time": 1798027372275,
+   "mag": 4.5,
+   "depth": 10,
+   "place": "33 km NE of Okhotsk, Russia",
+   "lat": 59.5424,
+   "lon": 143.6868
+  },
+  {
+   "id": "aka2026zimagz",
+   "time": 1798027593860,
+   "mag": 2.7,
+   "depth": 18,
+   "place": "19 km ESE of Glacier View, Alaska",
+   "lat": 61.746,
+   "lon": -147.31
+  },
+  {
+   "id": "aka2026zimcsc",
+   "time": 1798027786764,
+   "mag": 3.4,
+   "depth": 52.8,
+   "place": "273 km WSW of Adak, Alaska",
+   "lat": 51.374,
+   "lon": 179.503
+  },
+  {
+   "id": "aka2026zimizu",
+   "time": 1798028195875,
+   "mag": 2.5,
+   "depth": 5,
+   "place": "69 km WSW of Akhiok, Alaska",
+   "lat": 56.672,
+   "lon": -155.203
+  },
+  {
+   "id": "aka2026zinwji",
+   "time": 1798030903370,
+   "mag": 4.3,
+   "depth": 10,
+   "place": "254 km ESE of Attu Station, Alaska",
+   "lat": 51.732,
+   "lon": 176.452
+  },
+  {
+   "id": "aka2026zinzdg",
+   "time": 1798031182388,
+   "mag": 2.5,
+   "depth": 79.7,
+   "place": "48 km NNE of Chase, Alaska",
+   "lat": 62.823,
+   "lon": -149.629
+  },
+  {
+   "id": "us7000u82u",
+   "time": 1798031214991,
+   "mag": 5,
+   "depth": 10,
+   "place": "north of Svalbard",
+   "lat": 86.0119,
+   "lon": 29.3635
+  },
+  {
+   "id": "us7000u82x",
+   "time": 1798031625094,
+   "mag": 4.5,
+   "depth": 649.734,
+   "place": "south of the Fiji Islands",
+   "lat": -26.1277,
+   "lon": 178.5877
+  },
+  {
+   "id": "us7000u830",
+   "time": 1798033003256,
+   "mag": 4.3,
+   "depth": 10,
+   "place": "Revilla Gigedo Islands region",
+   "lat": 19.567,
+   "lon": -109.1358
+  },
+  {
+   "id": "aka2026zipglz",
+   "time": 1798033418566,
+   "mag": 2.9,
+   "depth": 113.9,
+   "place": "60 km N of Petersville, Alaska",
+   "lat": 63.029,
+   "lon": -150.549
+  },
+  {
+   "id": "us7000u837",
+   "time": 1798036702906,
+   "mag": 5,
+   "depth": 10,
+   "place": "Southwest Indian Ridge",
+   "lat": -31.2604,
+   "lon": 58.4561
+  },
+  {
+   "id": "us7000u83i",
+   "time": 1798041424809,
+   "mag": 4.9,
+   "depth": 89.38,
+   "place": "71 km SSE of Copiapó, Chile",
+   "lat": -27.9537,
+   "lon": -70.026
+  },
+  {
+   "id": "us7000u83r",
+   "time": 1798042915041,
+   "mag": 5.3,
+   "depth": 35,
+   "place": "South Sandwich Islands region",
+   "lat": -57.7781,
+   "lon": -25.2217
+  },
+  {
+   "id": "us7000u863",
+   "time": 1798045994769,
+   "mag": 4.4,
+   "depth": 10,
+   "place": "38 km NNW of Padangsidempuan, Indonesia",
+   "lat": 1.6982,
+   "lon": 99.1433
+  },
+  {
+   "id": "aka2026ziwihb",
+   "time": 1798046293269,
+   "mag": 2.9,
+   "depth": 6.4,
+   "place": "87 km SE of King Cove, Alaska",
+   "lat": 54.607,
+   "lon": -161.204
+  },
+  {
+   "id": "aka2026ziwzbp",
+   "time": 1798047300148,
+   "mag": 2.5,
+   "depth": 8.9,
+   "place": "76 km S of Perryville, Alaska",
+   "lat": 55.224,
+   "lon": -159.092
+  },
+  {
+   "id": "hv75088497",
+   "time": 1798047693970,
+   "mag": 2.72,
+   "depth": 29.8799991607666,
+   "place": "3 km SW of Pāhala, Hawaii",
+   "lat": 19.1768341064453,
+   "lon": -155.500671386719
+  },
+  {
+   "id": "aka2026zjaoym",
+   "time": 1798053800706,
+   "mag": 3,
+   "depth": 2.7,
+   "place": "147 km ESE of Nikolski, Alaska",
+   "lat": 52.546,
+   "lon": -166.778
+  },
+  {
+   "id": "us7000u85e",
+   "time": 1798055154433,
+   "mag": 4.4,
+   "depth": 10,
+   "place": "32 km N of Kerben, Kyrgyzstan",
+   "lat": 41.7849,
+   "lon": 71.7139
+  },
+  {
+   "id": "us7000u85u",
+   "time": 1798056735246,
+   "mag": 5.1,
+   "depth": 10,
+   "place": "124 km S of Kokopo, Papua New Guinea",
+   "lat": -5.4651,
+   "lon": 152.2608
+  },
+  {
+   "id": "ci41379551",
+   "time": 1798057387740,
+   "mag": 2.7,
+   "depth": 12.68,
+   "place": "1 km SW of Brawley, CA",
+   "lat": 32.97383,
+   "lon": -115.538
+  },
+  {
+   "id": "aka2026zjdoxo",
+   "time": 1798059191834,
+   "mag": 2.7,
+   "depth": 49.8,
+   "place": "9 km SSE of Susitna North, Alaska",
+   "lat": 62.082,
+   "lon": -149.812
+  },
+  {
+   "id": "us7000u86p",
+   "time": 1798059509784,
+   "mag": 4.3,
+   "depth": 29.316,
+   "place": "97 km S of Adak, Alaska",
+   "lat": 51.0111,
+   "lon": -176.3815
+  },
+  {
+   "id": "us7000u87a",
+   "time": 1798063123595,
+   "mag": 4.8,
+   "depth": 10,
+   "place": "Kermadec Islands, New Zealand",
+   "lat": -30.1158,
+   "lon": -178.4153
+  },
+  {
+   "id": "us7000u87h",
+   "time": 1798064451743,
+   "mag": 5,
+   "depth": 86.662,
+   "place": "27 km NNW of Port-Olry, Vanuatu",
+   "lat": -14.8093,
+   "lon": 166.9776
+  },
+  {
+   "id": "pr71542073",
+   "time": 1798066089840,
+   "mag": 3.34,
+   "depth": 97.33,
+   "place": "66 km SE of Punta Cana, Dominican Republic",
+   "lat": 18.1803333333333,
+   "lon": -67.939
+  }
+ ]
+}
