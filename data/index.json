@@ -1,6 +1,14 @@
 {
  "days": [
   {
+   "date": "2026-12-24",
+   "count": 40,
+   "largest": {
+    "mag": 5.4,
+    "place": "Pacific-Antarctic Ridge"
+   }
+  },
+  {
    "date": "2026-12-23",
    "count": 47,
    "largest": {

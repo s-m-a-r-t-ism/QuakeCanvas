@@ -1,0 +1,366 @@
+{
+ "date": "2026-12-24",
+ "fetchedAt": "2026-12-25T00:30:48.231Z",
+ "quakes": [
+  {
+   "id": "nc75483181",
+   "time": 1798072171880,
+   "mag": 2.68,
+   "depth": 8.60999965667725,
+   "place": "3 km NE of San Ramon, CA",
+   "lat": 37.7961654663086,
+   "lon": -121.957832336426
+  },
+  {
+   "id": "nc75483186",
+   "time": 1798072554960,
+   "mag": 2.86,
+   "depth": 7.3600001335144,
+   "place": "11 km S of South Lake Tahoe, CA",
+   "lat": 38.8296661376953,
+   "lon": -120.004165649414
+  },
+  {
+   "id": "nc75483196",
+   "time": 1798073947670,
+   "mag": 2.57,
+   "depth": 4.84000015258789,
+   "place": "9 km SSW of Muir Beach, CA",
+   "lat": 37.7985000610352,
+   "lon": -122.635498046875
+  },
+  {
+   "id": "aka2026zjlxpx",
+   "time": 1798074184350,
+   "mag": 2.8,
+   "depth": 5,
+   "place": "134 km SSE of Perryville, Alaska",
+   "lat": 54.9,
+   "lon": -157.969
+  },
+  {
+   "id": "aka2026zjmnyb",
+   "time": 1798075315322,
+   "mag": 2.6,
+   "depth": 5.4,
+   "place": "135 km SSE of Perryville, Alaska",
+   "lat": 54.852,
+   "lon": -158.094
+  },
+  {
+   "id": "us7000u88x",
+   "time": 1798077214740,
+   "mag": 3,
+   "depth": 2.634,
+   "place": "9 km S of Greenfield, Ohio",
+   "lat": 39.2647,
+   "lon": -83.3773
+  },
+  {
+   "id": "us7000u88z",
+   "time": 1798077345185,
+   "mag": 4.5,
+   "depth": 48.282,
+   "place": "9 km WNW of Ōzu, Japan",
+   "lat": 33.5463,
+   "lon": 132.461
+  },
+  {
+   "id": "us7000u890",
+   "time": 1798077851887,
+   "mag": 4.6,
+   "depth": 187.454,
+   "place": "254 km SSE of Amahai, Indonesia",
+   "lat": -5.4834,
+   "lon": 129.7653
+  },
+  {
+   "id": "nn00928521",
+   "time": 1798078609814,
+   "mag": 3.17,
+   "depth": 7.1159,
+   "place": "18 km SE of Silver Springs, Nevada",
+   "lat": 39.3,
+   "lon": -119.0737
+  },
+  {
+   "id": "us7000u899",
+   "time": 1798081327579,
+   "mag": 4.2,
+   "depth": 40.422,
+   "place": "1 km S of Cumbre de Barranca Honda, Mexico",
+   "lat": 16.7213,
+   "lon": -98.3367
+  },
+  {
+   "id": "aka2026zjqezh",
+   "time": 1798081891619,
+   "mag": 3.2,
+   "depth": 54.4,
+   "place": "68 km ENE of Chignik, Alaska",
+   "lat": 56.452,
+   "lon": -157.33
+  },
+  {
+   "id": "us7000u89d",
+   "time": 1798082951270,
+   "mag": 4.2,
+   "depth": 10,
+   "place": "western Xizang",
+   "lat": 34.418,
+   "lon": 86.715
+  },
+  {
+   "id": "us7000u89g",
+   "time": 1798085189632,
+   "mag": 5.1,
+   "depth": 42.351,
+   "place": "88 km SE of Shinmachi, Japan",
+   "lat": 34.6553,
+   "lon": 141.0788
+  },
+  {
+   "id": "us7000u89s",
+   "time": 1798089795754,
+   "mag": 4.8,
+   "depth": 10,
+   "place": "15 km NNE of Netrakona, Bangladesh",
+   "lat": 25.0111,
+   "lon": 90.7791
+  },
+  {
+   "id": "us7000u89z",
+   "time": 1798091715373,
+   "mag": 5.4,
+   "depth": 10,
+   "place": "Pacific-Antarctic Ridge",
+   "lat": -56.6385,
+   "lon": -141.7883
+  },
+  {
+   "id": "us7000u8a2",
+   "time": 1798093951471,
+   "mag": 3.3,
+   "depth": 10,
+   "place": "279 km SSW of Akhiok, Alaska",
+   "lat": 54.5051,
+   "lon": -155.2388
+  },
+  {
+   "id": "us7000u8a6",
+   "time": 1798095837071,
+   "mag": 4.7,
+   "depth": 10,
+   "place": "13 km SSW of Santiago Tepextla, Mexico",
+   "lat": 16.228,
+   "lon": -98.5026
+  },
+  {
+   "id": "aka2026zjycbx",
+   "time": 1798096084110,
+   "mag": 3.9,
+   "depth": 5,
+   "place": "44 km NNW of Juneau, Alaska",
+   "lat": 58.689,
+   "lon": -134.621
+  },
+  {
+   "id": "aka2026zjykue",
+   "time": 1798096687948,
+   "mag": 2.5,
+   "depth": 7.9,
+   "place": "19 km N of Fishhook, Alaska",
+   "lat": 61.915,
+   "lon": -149.166
+  },
+  {
+   "id": "us7000u8ac",
+   "time": 1798098046161,
+   "mag": 4.5,
+   "depth": 121.268,
+   "place": "83 km ENE of Puerto Ocopa, Peru",
+   "lat": -10.7401,
+   "lon": -73.6635
+  },
+  {
+   "id": "us7000u8ad",
+   "time": 1798098911495,
+   "mag": 4.1,
+   "depth": 56.611,
+   "place": "13 km S of Cuya, Chile",
+   "lat": -19.283,
+   "lon": -70.1776
+  },
+  {
+   "id": "aka2026zkagwh",
+   "time": 1798100015473,
+   "mag": 2.6,
+   "depth": 9.9,
+   "place": "59 km E of Egegik, Alaska",
+   "lat": 58.129,
+   "lon": -156.381
+  },
+  {
+   "id": "aka2026zkbnmy",
+   "time": 1798102295971,
+   "mag": 2.6,
+   "depth": 92.5,
+   "place": "44 km WSW of Cantwell, Alaska",
+   "lat": 63.264,
+   "lon": -149.792
+  },
+  {
+   "id": "us7000u8b6",
+   "time": 1798116457365,
+   "mag": 5,
+   "depth": 530.803,
+   "place": "south of the Fiji Islands",
+   "lat": -25.8638,
+   "lon": 179.2782
+  },
+  {
+   "id": "ci41379807",
+   "time": 1798116509850,
+   "mag": 3.1,
+   "depth": 2.05,
+   "place": "20 km SSW of San Pedro, CA",
+   "lat": 33.56183,
+   "lon": -118.34767
+  },
+  {
+   "id": "us7000u8bf",
+   "time": 1798119891920,
+   "mag": 4.4,
+   "depth": 10,
+   "place": "108 km ENE of Nabire, Indonesia",
+   "lat": -2.9078,
+   "lon": 136.3705
+  },
+  {
+   "id": "us7000u8bi",
+   "time": 1798122159831,
+   "mag": 5.2,
+   "depth": 10,
+   "place": "78 km WSW of Tuapejat, Indonesia",
+   "lat": -2.1893,
+   "lon": 98.8987
+  },
+  {
+   "id": "aka2026zkmzcl",
+   "time": 1798122914716,
+   "mag": 2.6,
+   "depth": 21.2,
+   "place": "29 km N of Chickaloon, Alaska",
+   "lat": 62.063,
+   "lon": -148.428
+  },
+  {
+   "id": "us7000u8bk",
+   "time": 1798123032397,
+   "mag": 5.3,
+   "depth": 114.925,
+   "place": "76 km SSE of Pondaguitan, Philippines",
+   "lat": 5.6923,
+   "lon": 126.344
+  },
+  {
+   "id": "us7000u8bl",
+   "time": 1798123311035,
+   "mag": 4.5,
+   "depth": 93.186,
+   "place": "17 km ENE of San Clemente, Chile",
+   "lat": -35.4832,
+   "lon": -71.3057
+  },
+  {
+   "id": "pr71542078",
+   "time": 1798125890000,
+   "mag": 2.85,
+   "depth": 13.9,
+   "place": "6 km SSW of Indios, Puerto Rico",
+   "lat": 17.9368333333333,
+   "lon": -66.842
+  },
+  {
+   "id": "us7000u8bu",
+   "time": 1798125917666,
+   "mag": 4.5,
+   "depth": 10,
+   "place": "western Indian-Antarctic Ridge",
+   "lat": -49.758,
+   "lon": 125.5391
+  },
+  {
+   "id": "aka2026zkpulk",
+   "time": 1798127932270,
+   "mag": 2.6,
+   "depth": 5,
+   "place": "110 km SSW of Clarks Point, Alaska",
+   "lat": 57.957,
+   "lon": -159.428
+  },
+  {
+   "id": "us7000u8c3",
+   "time": 1798129433844,
+   "mag": 5,
+   "depth": 10,
+   "place": "17 km NNE of Dharamsala, India",
+   "lat": 32.3667,
+   "lon": 76.39
+  },
+  {
+   "id": "aka2026zkrpnc",
+   "time": 1798131198188,
+   "mag": 2.5,
+   "depth": 109.3,
+   "place": "63 km W of Ninilchik, Alaska",
+   "lat": 60.166,
+   "lon": -152.786
+  },
+  {
+   "id": "us7000u8cb",
+   "time": 1798131597192,
+   "mag": 5.1,
+   "depth": 10,
+   "place": "130 km S of Kokopo, Papua New Guinea",
+   "lat": -5.5214,
+   "lon": 152.1982
+  },
+  {
+   "id": "us7000u8cg",
+   "time": 1798133711036,
+   "mag": 5,
+   "depth": 10,
+   "place": "Southwest Indian Ridge",
+   "lat": -31.2808,
+   "lon": 58.4175
+  },
+  {
+   "id": "us7000u8ck",
+   "time": 1798137662641,
+   "mag": 4.4,
+   "depth": 10,
+   "place": "Owen Fracture Zone region",
+   "lat": 14.2139,
+   "lon": 56.6363
+  },
+  {
+   "id": "aka2026zkwmot",
+   "time": 1798139980014,
+   "mag": 2.7,
+   "depth": 5.1,
+   "place": "113 km ENE of Ouzinkie, Alaska",
+   "lat": 58.404,
+   "lon": -150.801
+  },
+  {
+   "id": "us7000u8dl",
+   "time": 1798153223005,
+   "mag": 4.8,
+   "depth": 106.938,
+   "place": "2 km S of Yamato, Japan",
+   "lat": 35.4465,
+   "lon": 139.4503
+  }
+ ]
+}
