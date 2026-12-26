@@ -1,6 +1,14 @@
 {
  "days": [
   {
+   "date": "2026-12-25",
+   "count": 51,
+   "largest": {
+    "mag": 5.5,
+    "place": "199 km N of Palu, Indonesia"
+   }
+  },
+  {
    "date": "2026-12-24",
    "count": 40,
    "largest": {
