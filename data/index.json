@@ -1,6 +1,14 @@
 {
  "days": [
   {
+   "date": "2026-12-26",
+   "count": 30,
+   "largest": {
+    "mag": 5.5,
+    "place": "190 km SSE of Baubau, Indonesia"
+   }
+  },
+  {
    "date": "2026-12-25",
    "count": 51,
    "largest": {

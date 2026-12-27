@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-26",
+ "fetchedAt": "2026-12-27T00:30:45.240Z",
+ "quakes": [
+  {
+   "id": "us7000u8l1",
+   "time": 1798250036838,
+   "mag": 4.6,
+   "depth": 48.744,
+   "place": "23 km SE of Kushima, Japan",
+   "lat": 31.3369,
+   "lon": 131.4107
+  },
+  {
+   "id": "aka2026znhbgn",
+   "time": 1798252556185,
+   "mag": 2.8,
+   "depth": 112.1,
+   "place": "71 km SSE of Kokhanok, Alaska",
+   "lat": 58.841,
+   "lon": -154.318
+  },
+  {
+   "id": "tx2026zjfckl",
+   "time": 1798252990269,
+   "mag": 2.6,
+   "depth": 8.8135,
+   "place": "13 km W of Stanton, Texas",
+   "lat": 32.107,
+   "lon": -101.924
+  },
+  {
+   "id": "us7000u8l8",
+   "time": 1798253231850,
+   "mag": 4.1,
+   "depth": 408.564,
+   "place": "127 km NNE of Lospalos, Timor Leste",
+   "lat": -7.5411,
+   "lon": 127.6024
+  },
+  {
+   "id": "us7000u8lg",
+   "time": 1798253665661,
+   "mag": 2.6,
+   "depth": 35,
+   "place": "67 km SE of Adak, Alaska",
+   "lat": 51.3729,
+   "lon": -176.0801
+  },
+  {
+   "id": "aka2026zniamh",
+   "time": 1798254305926,
+   "mag": 2.6,
+   "depth": 9.2,
+   "place": "43 km E of Yakutat, Alaska",
+   "lat": 59.581,
+   "lon": -138.956
+  },
+  {
+   "id": "us7000u8le",
+   "time": 1798256809548,
+   "mag": 4.2,
+   "depth": 136.391,
+   "place": "50 km NNW of Yonakuni, Japan",
+   "lat": 24.8803,
+   "lon": 122.7819
+  },
+  {
+   "id": "us7000u8ly",
+   "time": 1798261502791,
+   "mag": 4.6,
+   "depth": 10,
+   "place": "183 km SE of Gizo, Solomon Islands",
+   "lat": -9.2832,
+   "lon": 158.0181
+  },
+  {
+   "id": "aka2026znmilr",
+   "time": 1798262053069,
+   "mag": 2.7,
+   "depth": 109,
+   "place": "47 km WNW of Anchor Point, Alaska",
+   "lat": 59.967,
+   "lon": -152.592
+  },
+  {
+   "id": "aka2026znpdnk",
+   "time": 1798267108144,
+   "mag": 2.5,
+   "depth": 72.5,
+   "place": "68 km SSW of False Pass, Alaska",
+   "lat": 54.267,
+   "lon": -163.736
+  },
+  {
+   "id": "us7000u8mg",
+   "time": 1798269468280,
+   "mag": 4.4,
+   "depth": 32.459,
+   "place": "20 km SSW of Púcuro, Panama",
+   "lat": 7.8166,
+   "lon": -77.5747
+  },
+  {
+   "id": "us7000u8mi",
+   "time": 1798270899381,
+   "mag": 4.9,
+   "depth": 10,
+   "place": "Mid-Indian Ridge",
+   "lat": -28.5982,
+   "lon": 74.3125
+  },
+  {
+   "id": "aka2026znsfpy",
+   "time": 1798272651023,
+   "mag": 2.6,
+   "depth": 27.5,
+   "place": "92 km SW of Adak, Alaska",
+   "lat": 51.369,
+   "lon": -177.694
+  },
+  {
+   "id": "aka2026znskpa",
+   "time": 1798272995657,
+   "mag": 3.2,
+   "depth": 37.2,
+   "place": "62 km SE of Akutan, Alaska",
+   "lat": 53.679,
+   "lon": -165.227
+  },
+  {
+   "id": "us7000u8mn",
+   "time": 1798275365974,
+   "mag": 4.6,
+   "depth": 21.843,
+   "place": "49 km NNE of Chamba, India",
+   "lat": 32.9365,
+   "lon": 76.4055
+  },
+  {
+   "id": "us7000u8mq",
+   "time": 1798275487116,
+   "mag": 5.1,
+   "depth": 10,
+   "place": "0 km WNW of Yunjin, China",
+   "lat": 29.0843,
+   "lon": 105.6369
+  },
+  {
+   "id": "nm60629736",
+   "time": 1798279851190,
+   "mag": 3.67,
+   "depth": 9.89,
+   "place": "2 km SSE of Ridgely, Tennessee",
+   "lat": 36.2435,
+   "lon": -89.4813333333333
+  },
+  {
+   "id": "ci41380703",
+   "time": 1798283457620,
+   "mag": 2.79,
+   "depth": 7.27,
+   "place": "88 km SSW of Alberto Oviedo Mota, B.C., MX",
+   "lat": 31.488,
+   "lon": -115.50167
+  },
+  {
+   "id": "nc75484381",
+   "time": 1798295952260,
+   "mag": 2.79,
+   "depth": 7.51999998092651,
+   "place": "16 km NW of Pinnacles, CA",
+   "lat": 36.6326675415039,
+   "lon": -121.272331237793
+  },
+  {
+   "id": "us7000u8nl",
+   "time": 1798297052650,
+   "mag": 5,
+   "depth": 34.676,
+   "place": "77 km WNW of Diego de Almagro, Chile",
+   "lat": -26.248,
+   "lon": -70.8028
+  },
+  {
+   "id": "aka2026zohcqp",
+   "time": 1798299432938,
+   "mag": 2.9,
+   "depth": 13.5,
+   "place": "78 km SSE of Port Graham, Alaska",
+   "lat": 58.718,
+   "lon": -151.222
+  },
+  {
+   "id": "pr71542243",
+   "time": 1798299596180,
+   "mag": 3.06,
+   "depth": 63.1,
+   "place": "59 km SE of Boca de Yuma, Dominican Republic",
+   "lat": 17.9915,
+   "lon": -68.2178333333333
+  },
+  {
+   "id": "aka2026zoisun",
+   "time": 1798302368098,
+   "mag": 2.6,
+   "depth": 79.9,
+   "place": "82 km NNW of Aleneva, Alaska",
+   "lat": 58.704,
+   "lon": -153.6
+  },
+  {
+   "id": "us7000u8p5",
+   "time": 1798309525844,
+   "mag": 2.8,
+   "depth": 32.757,
+   "place": "29 km E of Honaunau-Napoopoo, Hawaii",
+   "lat": 19.4713,
+   "lon": -155.5874
+  },
+  {
+   "id": "us7000u8pf",
+   "time": 1798319317510,
+   "mag": 5.5,
+   "depth": 639.433,
+   "place": "190 km SSE of Baubau, Indonesia",
+   "lat": -6.9537,
+   "lon": 123.4662
+  },
+  {
+   "id": "aka2026zosvrk",
+   "time": 1798320542098,
+   "mag": 2.5,
+   "depth": 0.2,
+   "place": "90 km W of Akhiok, Alaska",
+   "lat": 56.843,
+   "lon": -155.646
+  },
+  {
+   "id": "us7000u8pv",
+   "time": 1798320560884,
+   "mag": 5.3,
+   "depth": 116.606,
+   "place": "South Sandwich Islands region",
+   "lat": -58.7072,
+   "lon": -25.5328
+  },
+  {
+   "id": "us7000u8px",
+   "time": 1798321436117,
+   "mag": 4.2,
+   "depth": 10,
+   "place": "70 km W of San Juan, Peru",
+   "lat": -15.332,
+   "lon": -75.8208
+  },
+  {
+   "id": "pr71542263",
+   "time": 1798322715180,
+   "mag": 2.8,
+   "depth": 17.19,
+   "place": "43 km W of Pole Ojea, Puerto Rico",
+   "lat": 17.9811666666667,
+   "lon": -67.5926666666667
+  },
+  {
+   "id": "aka2026zovldg",
+   "time": 1798325208217,
+   "mag": 2.6,
+   "depth": 116.6,
+   "place": "74 km W of Salamatof, Alaska",
+   "lat": 60.547,
+   "lon": -152.666
+  }
+ ]
+}
