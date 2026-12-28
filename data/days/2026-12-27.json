@@ -1,0 +1,375 @@
+{
+ "date": "2026-12-27",
+ "fetchedAt": "2026-12-28T00:30:43.758Z",
+ "quakes": [
+  {
+   "id": "pr71542278",
+   "time": 1798331091400,
+   "mag": 2.53,
+   "depth": 13.35,
+   "place": "16 km NNE of Hatillo, Puerto Rico",
+   "lat": 18.629,
+   "lon": -66.7948333333333
+  },
+  {
+   "id": "us7000u8qy",
+   "time": 1798331340212,
+   "mag": 4.4,
+   "depth": 188.045,
+   "place": "40 km NNW of Dededo Village, Guam",
+   "lat": 13.8629,
+   "lon": 144.7242
+  },
+  {
+   "id": "us7000u8r0",
+   "time": 1798332490903,
+   "mag": 4.4,
+   "depth": 104.18,
+   "place": "8 km W of Colbún, Chile",
+   "lat": -35.686,
+   "lon": -71.495
+  },
+  {
+   "id": "aka2026zozmxk",
+   "time": 1798332529360,
+   "mag": 2.6,
+   "depth": 47.3,
+   "place": "67 km ESE of King Cove, Alaska",
+   "lat": 54.826,
+   "lon": -161.355
+  },
+  {
+   "id": "us7000u8r8",
+   "time": 1798336765597,
+   "mag": 4.5,
+   "depth": 10,
+   "place": "147 km NNE of Lospalos, Timor Leste",
+   "lat": -7.3514,
+   "lon": 127.6472
+  },
+  {
+   "id": "us7000u8ra",
+   "time": 1798338634799,
+   "mag": 5.1,
+   "depth": 96.612,
+   "place": "115 km E of Sarangani, Philippines",
+   "lat": 5.326,
+   "lon": 126.5033
+  },
+  {
+   "id": "us7000u8rh",
+   "time": 1798341724166,
+   "mag": 2.8,
+   "depth": 35.502,
+   "place": "46 km WNW of Queets, Washington",
+   "lat": 47.6974,
+   "lon": -124.9076
+  },
+  {
+   "id": "us7000u8rj",
+   "time": 1798342102772,
+   "mag": 4.7,
+   "depth": 112.964,
+   "place": "30 km SE of Camiña, Chile",
+   "lat": -19.471,
+   "lon": -69.1896
+  },
+  {
+   "id": "us7000u8rs",
+   "time": 1798344188377,
+   "mag": 5.4,
+   "depth": 10,
+   "place": "124 km WNW of Ambon, Indonesia",
+   "lat": -3.1129,
+   "lon": 127.2231
+  },
+  {
+   "id": "us7000u8ry",
+   "time": 1798346996998,
+   "mag": 4.5,
+   "depth": 118.62,
+   "place": "235 km WSW of Tual, Indonesia",
+   "lat": -6.1334,
+   "lon": 130.6849
+  },
+  {
+   "id": "us7000u8s0",
+   "time": 1798349616856,
+   "mag": 4,
+   "depth": 162.435,
+   "place": "8 km NE of Murghob, Tajikistan",
+   "lat": 38.2153,
+   "lon": 74.042
+  },
+  {
+   "id": "pr71542283",
+   "time": 1798349857550,
+   "mag": 3.03,
+   "depth": 30.4,
+   "place": "79 km S of La Parguera, Puerto Rico",
+   "lat": 17.253,
+   "lon": -67.0538333333333
+  },
+  {
+   "id": "aka2026zpkqau",
+   "time": 1798352536665,
+   "mag": 2.7,
+   "depth": 23.6,
+   "place": "105 km ESE of Akutan, Alaska",
+   "lat": 53.701,
+   "lon": -164.345
+  },
+  {
+   "id": "us7000u8s7",
+   "time": 1798352875469,
+   "mag": 4.4,
+   "depth": 10,
+   "place": "175 km WSW of Sagres, Portugal",
+   "lat": 36.2266,
+   "lon": -10.6515
+  },
+  {
+   "id": "aka2026zpmoqs",
+   "time": 1798356042622,
+   "mag": 3.5,
+   "depth": 5,
+   "place": "68 km ESE of Sand Point, Alaska",
+   "lat": 55.156,
+   "lon": -159.472
+  },
+  {
+   "id": "pr71542288",
+   "time": 1798360348000,
+   "mag": 3.3,
+   "depth": 20.93,
+   "place": "86 km S of La Parguera, Puerto Rico",
+   "lat": 17.1963333333333,
+   "lon": -67.0826666666667
+  },
+  {
+   "id": "us7000u8sg",
+   "time": 1798360890972,
+   "mag": 5,
+   "depth": 149.949,
+   "place": "South Sandwich Islands region",
+   "lat": -60.0381,
+   "lon": -27.9694
+  },
+  {
+   "id": "us7000u8sn",
+   "time": 1798363319758,
+   "mag": 3.4,
+   "depth": 16.817,
+   "place": "116 km WSW of Captain Cook, Hawaii",
+   "lat": 19.0305,
+   "lon": -156.9103
+  },
+  {
+   "id": "hv75089987",
+   "time": 1798363345600,
+   "mag": 2.65,
+   "depth": 14.6899995803833,
+   "place": "7 km WSW of Volcano, Hawaii",
+   "lat": 19.4101657867432,
+   "lon": -155.301666259766
+  },
+  {
+   "id": "us7000u8t8",
+   "time": 1798367033874,
+   "mag": 4.4,
+   "depth": 159.517,
+   "place": "41 km ENE of Palca, Peru",
+   "lat": -17.6701,
+   "lon": -69.5829
+  },
+  {
+   "id": "us7000u8tg",
+   "time": 1798370868593,
+   "mag": 4.7,
+   "depth": 10,
+   "place": "Reykjanes Ridge",
+   "lat": 57.8537,
+   "lon": -32.8488
+  },
+  {
+   "id": "us7000u8tj",
+   "time": 1798372042498,
+   "mag": 5,
+   "depth": 10,
+   "place": "Reykjanes Ridge",
+   "lat": 57.7208,
+   "lon": -32.7721
+  },
+  {
+   "id": "us7000u8tp",
+   "time": 1798374543508,
+   "mag": 4.9,
+   "depth": 10,
+   "place": "47 km NNE of Chamba, India",
+   "lat": 32.9329,
+   "lon": 76.3612
+  },
+  {
+   "id": "nc75484716",
+   "time": 1798378857420,
+   "mag": 2.62,
+   "depth": 8.15999984741211,
+   "place": "3 km NE of San Ramon, CA",
+   "lat": 37.7934989929199,
+   "lon": -121.954002380371
+  },
+  {
+   "id": "us7000u8uh",
+   "time": 1798379947547,
+   "mag": 4.5,
+   "depth": 29.806,
+   "place": "68 km ESE of Maleyevsk, Kazakhstan",
+   "lat": 49.5963,
+   "lon": 85.1826
+  },
+  {
+   "id": "aka2026zqcqgk",
+   "time": 1798384936331,
+   "mag": 3.1,
+   "depth": 20.9,
+   "place": "6 km S of Big Lake, Alaska",
+   "lat": 61.466,
+   "lon": -149.949
+  },
+  {
+   "id": "pr2026361000",
+   "time": 1798395268550,
+   "mag": 3.76,
+   "depth": 48,
+   "place": "3 km W of Aguas Buenas, Puerto Rico",
+   "lat": 18.255,
+   "lon": -66.1336
+  },
+  {
+   "id": "pr71542333",
+   "time": 1798396615770,
+   "mag": 2.51,
+   "depth": 17.39,
+   "place": "6 km SE of Adjuntas, Puerto Rico",
+   "lat": 18.1203333333333,
+   "lon": -66.6758333333333
+  },
+  {
+   "id": "uu80168836",
+   "time": 1798396735900,
+   "mag": 2.57,
+   "depth": 7.95,
+   "place": "15 km E of Brian Head, Utah",
+   "lat": 37.7051666666667,
+   "lon": -112.677666666667
+  },
+  {
+   "id": "us7000u8wa",
+   "time": 1798403578193,
+   "mag": 4.7,
+   "depth": 177.272,
+   "place": "Banda Sea",
+   "lat": -6.5956,
+   "lon": 129.8352
+  },
+  {
+   "id": "nc75484811",
+   "time": 1798404429530,
+   "mag": 3.4,
+   "depth": 27.7000007629395,
+   "place": "12 km WSW of Rio Dell, CA",
+   "lat": 40.4496650695801,
+   "lon": -124.228164672852
+  },
+  {
+   "id": "us7000u8wc",
+   "time": 1798404627216,
+   "mag": 4.3,
+   "depth": 448.032,
+   "place": "Kermadec Islands region",
+   "lat": -31.371,
+   "lon": 179.699
+  },
+  {
+   "id": "us7000u8wi",
+   "time": 1798405605110,
+   "mag": 4.9,
+   "depth": 10,
+   "place": "36 km WNW of Fry, Greece",
+   "lat": 35.5881,
+   "lon": 26.5743
+  },
+  {
+   "id": "us7000u8wj",
+   "time": 1798406959544,
+   "mag": 5.8,
+   "depth": 10,
+   "place": "211 km SE of Lorengau, Papua New Guinea",
+   "lat": -3.3174,
+   "lon": 148.6842
+  },
+  {
+   "id": "us7000u8wk",
+   "time": 1798407607858,
+   "mag": 5.1,
+   "depth": 35,
+   "place": "133 km SW of Merizo Village, Guam",
+   "lat": 12.5296,
+   "lon": 143.6892
+  },
+  {
+   "id": "us7000u8wl",
+   "time": 1798407813640,
+   "mag": 5.8,
+   "depth": 10,
+   "place": "234 km WSW of Kavieng, Papua New Guinea",
+   "lat": -3.5039,
+   "lon": 148.8987
+  },
+  {
+   "id": "us7000u8wm",
+   "time": 1798408351402,
+   "mag": 2.7,
+   "depth": 10,
+   "place": "2 km SW of Walker, California",
+   "lat": 38.4978,
+   "lon": -119.5005
+  },
+  {
+   "id": "us7000u8wr",
+   "time": 1798409046753,
+   "mag": 5.3,
+   "depth": 10,
+   "place": "39 km NW of Fry, Greece",
+   "lat": 35.6289,
+   "lon": 26.5764
+  },
+  {
+   "id": "us7000u8wt",
+   "time": 1798409499725,
+   "mag": 5,
+   "depth": 232.071,
+   "place": "30 km SW of Ashkāsham, Afghanistan",
+   "lat": 36.5121,
+   "lon": 71.2692
+  },
+  {
+   "id": "us7000u8ww",
+   "time": 1798410636739,
+   "mag": 4.9,
+   "depth": 10,
+   "place": "31 km WNW of Fry, Greece",
+   "lat": 35.527,
+   "lon": 26.6068
+  },
+  {
+   "id": "pr71542343",
+   "time": 1798414693550,
+   "mag": 2.97,
+   "depth": 13.74,
+   "place": "3 km S of Guánica, Puerto Rico",
+   "lat": 17.9425,
+   "lon": -66.911
+  }
+ ]
+}

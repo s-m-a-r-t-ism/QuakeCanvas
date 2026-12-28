@@ -1,6 +1,14 @@
 {
  "days": [
   {
+   "date": "2026-12-27",
+   "count": 41,
+   "largest": {
+    "mag": 5.8,
+    "place": "211 km SE of Lorengau, Papua New Guinea"
+   }
+  },
+  {
    "date": "2026-12-26",
    "count": 30,
    "largest": {
