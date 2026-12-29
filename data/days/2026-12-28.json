@@ -1,0 +1,339 @@
+{
+ "date": "2026-12-28",
+ "fetchedAt": "2026-12-29T00:30:45.155Z",
+ "quakes": [
+  {
+   "id": "nc75484881",
+   "time": 1798416602730,
+   "mag": 2.93,
+   "depth": 9.1899995803833,
+   "place": "3 km NE of San Ramon, CA",
+   "lat": 37.7936668395996,
+   "lon": -121.954002380371
+  },
+  {
+   "id": "aka2026zquint",
+   "time": 1798416778327,
+   "mag": 2.5,
+   "depth": 79.6,
+   "place": "20 km NW of Beluga, Alaska",
+   "lat": 61.261,
+   "lon": -151.362
+  },
+  {
+   "id": "nc75484906",
+   "time": 1798417509140,
+   "mag": 2.54,
+   "depth": 8.67000007629395,
+   "place": "2 km NE of San Ramon, CA",
+   "lat": 37.7923316955566,
+   "lon": -121.956169128418
+  },
+  {
+   "id": "us7000u8xk",
+   "time": 1798417747949,
+   "mag": 4.3,
+   "depth": 10,
+   "place": "27 km W of Fry, Greece",
+   "lat": 35.4133,
+   "lon": 26.6232
+  },
+  {
+   "id": "aka2026zquzse",
+   "time": 1798417975386,
+   "mag": 2.5,
+   "depth": 93.5,
+   "place": "20 km SSW of Skwentna, Alaska",
+   "lat": 61.82,
+   "lon": -151.532
+  },
+  {
+   "id": "aka2026zqvfaj",
+   "time": 1798418344826,
+   "mag": 3.4,
+   "depth": 27.3,
+   "place": "140 km SE of Perryville, Alaska",
+   "lat": 54.995,
+   "lon": -157.611
+  },
+  {
+   "id": "aka2026zqwgod",
+   "time": 1798420247480,
+   "mag": 2.7,
+   "depth": 20.1,
+   "place": "36 km NE of Chenega, Alaska",
+   "lat": 60.278,
+   "lon": -147.511
+  },
+  {
+   "id": "us7000u8y2",
+   "time": 1798421834901,
+   "mag": 4.6,
+   "depth": 10,
+   "place": "Chagos Archipelago region",
+   "lat": -5.3502,
+   "lon": 68.7262
+  },
+  {
+   "id": "us7000u8y8",
+   "time": 1798423839402,
+   "mag": 4.6,
+   "depth": 84.579,
+   "place": "24 km WSW of Apongo, Peru",
+   "lat": -14.0998,
+   "lon": -74.1448
+  },
+  {
+   "id": "us7000u8yc",
+   "time": 1798424351186,
+   "mag": 4.3,
+   "depth": 10,
+   "place": "171 km SSE of Vilyuchinsk, Russia",
+   "lat": 51.6279,
+   "lon": 159.7549
+  },
+  {
+   "id": "us7000u8yg",
+   "time": 1798426197992,
+   "mag": 4.4,
+   "depth": 174.254,
+   "place": "86 km W of San Antonio de los Cobres, Argentina",
+   "lat": -24.2844,
+   "lon": -67.1706
+  },
+  {
+   "id": "aka2026zqzsdq",
+   "time": 1798426452628,
+   "mag": 2.6,
+   "depth": 8.6,
+   "place": "99 km SSE of Chignik, Alaska",
+   "lat": 55.478,
+   "lon": -157.763
+  },
+  {
+   "id": "us7000u8yx",
+   "time": 1798438145894,
+   "mag": 4.4,
+   "depth": 10,
+   "place": "104 km SW of Puerto Cortés, Costa Rica",
+   "lat": 8.2981,
+   "lon": -84.2061
+  },
+  {
+   "id": "us7000u8z1",
+   "time": 1798441724591,
+   "mag": 5.6,
+   "depth": 618.708,
+   "place": "295 km E of Levuka, Fiji",
+   "lat": -17.9939,
+   "lon": -177.8961
+  },
+  {
+   "id": "us7000u8z2",
+   "time": 1798442465135,
+   "mag": 4.5,
+   "depth": 50.372,
+   "place": "27 km NNW of Coquimbo, Chile",
+   "lat": -29.7404,
+   "lon": -71.4942
+  },
+  {
+   "id": "aka2026zriqla",
+   "time": 1798442531914,
+   "mag": 2.8,
+   "depth": 53.2,
+   "place": "23 km S of Nanwalek, Alaska",
+   "lat": 59.149,
+   "lon": -151.962
+  },
+  {
+   "id": "aka2026zrizcp",
+   "time": 1798443122425,
+   "mag": 2.5,
+   "depth": 0.5,
+   "place": "106 km SE of Ugashik, Alaska",
+   "lat": 56.879,
+   "lon": -156.08
+  },
+  {
+   "id": "us7000u8zh",
+   "time": 1798447447909,
+   "mag": 4.4,
+   "depth": 130.149,
+   "place": "122 km E of Kokopo, Papua New Guinea",
+   "lat": -4.3142,
+   "lon": 153.3747
+  },
+  {
+   "id": "us7000u8zv",
+   "time": 1798453634919,
+   "mag": 5,
+   "depth": 10,
+   "place": "37 km WNW of Fry, Greece",
+   "lat": 35.572,
+   "lon": 26.5551
+  },
+  {
+   "id": "us7000u8zy",
+   "time": 1798455834130,
+   "mag": 4.5,
+   "depth": 10,
+   "place": "289 km ESE of Attu Station, Alaska",
+   "lat": 51.5955,
+   "lon": 176.8934
+  },
+  {
+   "id": "us7000u8zz",
+   "time": 1798457192865,
+   "mag": 5,
+   "depth": 10,
+   "place": "29 km W of Fry, Greece",
+   "lat": 35.4687,
+   "lon": 26.6019
+  },
+  {
+   "id": "us7000u900",
+   "time": 1798457279379,
+   "mag": 4.1,
+   "depth": 17.857,
+   "place": "87 km SE of Unalaska, Alaska",
+   "lat": 53.3349,
+   "lon": -165.5665
+  },
+  {
+   "id": "aka2026zrqwyn",
+   "time": 1798457388149,
+   "mag": 3.1,
+   "depth": 133.1,
+   "place": "80 km S of Kokhanok, Alaska",
+   "lat": 58.715,
+   "lon": -154.78
+  },
+  {
+   "id": "aka2026zrrzsq",
+   "time": 1798459367874,
+   "mag": 2.7,
+   "depth": 96.9,
+   "place": "61 km W of Anchor Point, Alaska",
+   "lat": 59.732,
+   "lon": -152.926
+  },
+  {
+   "id": "aka2026zrurzv",
+   "time": 1798464221017,
+   "mag": 2.6,
+   "depth": 139.8,
+   "place": "51 km S of Kokhanok, Alaska",
+   "lat": 58.975,
+   "lon": -154.79
+  },
+  {
+   "id": "ci41381455",
+   "time": 1798464806970,
+   "mag": 3.18,
+   "depth": 6.31,
+   "place": "6 km NNW of Delta, B.C., MX",
+   "lat": 32.4045,
+   "lon": -115.22134
+  },
+  {
+   "id": "pr71542383",
+   "time": 1798467006200,
+   "mag": 2.96,
+   "depth": 9.16,
+   "place": "72 km S of Guánica, Puerto Rico",
+   "lat": 17.3143333333333,
+   "lon": -66.9613333333333
+  },
+  {
+   "id": "tx2026zntsph",
+   "time": 1798467746726,
+   "mag": 3.1,
+   "depth": 8.4473,
+   "place": "10 km SSE of Midland, Texas",
+   "lat": 31.902,
+   "lon": -102.054
+  },
+  {
+   "id": "us7000u90m",
+   "time": 1798467923613,
+   "mag": 4.9,
+   "depth": 535.469,
+   "place": "Fiji region",
+   "lat": -21.0791,
+   "lon": -178.5066
+  },
+  {
+   "id": "uu80168866",
+   "time": 1798472389100,
+   "mag": 2.97,
+   "depth": 2.48,
+   "place": "17 km NE of Milford, Utah",
+   "lat": 38.5215,
+   "lon": -112.881
+  },
+  {
+   "id": "us7000u91j",
+   "time": 1798480027498,
+   "mag": 4.5,
+   "depth": 92.231,
+   "place": "18 km ESE of Jurm, Afghanistan",
+   "lat": 36.8105,
+   "lon": 71.0275
+  },
+  {
+   "id": "pr71542388",
+   "time": 1798480504220,
+   "mag": 3.43,
+   "depth": 75.06,
+   "place": "99 km NNW of Charlotte Amalie, U.S. Virgin Islands",
+   "lat": 19.2163333333333,
+   "lon": -65.1505
+  },
+  {
+   "id": "us7000u91t",
+   "time": 1798483533494,
+   "mag": 5.1,
+   "depth": 64.499,
+   "place": "61 km WSW of Ternate, Indonesia",
+   "lat": 0.5208,
+   "lon": 126.9013
+  },
+  {
+   "id": "us7000u921",
+   "time": 1798486101711,
+   "mag": 4.7,
+   "depth": 10,
+   "place": "153 km NNW of Caluula, Somalia",
+   "lat": 13.291,
+   "lon": 50.3283
+  },
+  {
+   "id": "us7000u928",
+   "time": 1798487294766,
+   "mag": 5.3,
+   "depth": 26.168,
+   "place": "86 km SSW of Acajutla, El Salvador",
+   "lat": 12.8949,
+   "lon": -90.1782
+  },
+  {
+   "id": "us7000u92r",
+   "time": 1798494134206,
+   "mag": 4.2,
+   "depth": 198.71,
+   "place": "29 km SE of Jurm, Afghanistan",
+   "lat": 36.6422,
+   "lon": 71.0243
+  },
+  {
+   "id": "pr71542413",
+   "time": 1798502154600,
+   "mag": 2.61,
+   "depth": 48.82,
+   "place": "2 km WSW of Aguas Buenas, Puerto Rico",
+   "lat": 18.2515,
+   "lon": -66.1261666666667
+  }
+ ]
+}
