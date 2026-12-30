@@ -1,0 +1,312 @@
+{
+ "date": "2026-12-29",
+ "fetchedAt": "2026-12-30T00:30:45.760Z",
+ "quakes": [
+  {
+   "id": "us7000u933",
+   "time": 1798502724449,
+   "mag": 4.2,
+   "depth": 126.696,
+   "place": "25 km SE of Khorugh, Tajikistan",
+   "lat": 37.3475,
+   "lon": 71.7786
+  },
+  {
+   "id": "us7000u93a",
+   "time": 1798506494392,
+   "mag": 4.7,
+   "depth": 10,
+   "place": "Southwest Indian Ridge",
+   "lat": -31.2929,
+   "lon": 58.3322
+  },
+  {
+   "id": "aka2026zssmyl",
+   "time": 1798507051732,
+   "mag": 3.1,
+   "depth": 20.2,
+   "place": "60 km SSE of Atka, Alaska",
+   "lat": 51.742,
+   "lon": -173.71
+  },
+  {
+   "id": "us7000u94w",
+   "time": 1798519577367,
+   "mag": 5,
+   "depth": 10,
+   "place": "southern Mid-Atlantic Ridge",
+   "lat": -14.2084,
+   "lon": -13.7961
+  },
+  {
+   "id": "aka2026ztathf",
+   "time": 1798521881796,
+   "mag": 3.3,
+   "depth": 3.7,
+   "place": "129 km WSW of Adak, Alaska",
+   "lat": 51.471,
+   "lon": -178.391
+  },
+  {
+   "id": "us7000u95t",
+   "time": 1798528862237,
+   "mag": 3.9,
+   "depth": 10,
+   "place": "36 km SE of Panguipulli, Chile",
+   "lat": -39.8344,
+   "lon": -71.9867
+  },
+  {
+   "id": "us7000u95x",
+   "time": 1798529605127,
+   "mag": 4.4,
+   "depth": 104.349,
+   "place": "12 km ESE of Puente Alto, Chile",
+   "lat": -33.6588,
+   "lon": -70.4546
+  },
+  {
+   "id": "pr71542428",
+   "time": 1798529752470,
+   "mag": 2.93,
+   "depth": 15.28,
+   "place": "41 km NNW of San Antonio, Puerto Rico",
+   "lat": 18.8143333333333,
+   "lon": -67.296
+  },
+  {
+   "id": "aka2026ztfqul",
+   "time": 1798530707323,
+   "mag": 3.8,
+   "depth": 5.5,
+   "place": "296 km ESE of Attu Station, Alaska",
+   "lat": 51.665,
+   "lon": 177.081
+  },
+  {
+   "id": "us7000u96g",
+   "time": 1798534221234,
+   "mag": 4.6,
+   "depth": 142.952,
+   "place": "6 km NNW of Cepitá, Colombia",
+   "lat": 6.8046,
+   "lon": -72.9947
+  },
+  {
+   "id": "us7000u96k",
+   "time": 1798534751106,
+   "mag": 4.6,
+   "depth": 35,
+   "place": "167 km SSW of Severo-Kuril’sk, Russia",
+   "lat": 49.2113,
+   "lon": 155.5883
+  },
+  {
+   "id": "aka2026ztinxp",
+   "time": 1798535877332,
+   "mag": 3.1,
+   "depth": 5,
+   "place": "79 km N of Eagle, Alaska",
+   "lat": 65.501,
+   "lon": -141.228
+  },
+  {
+   "id": "ci41381831",
+   "time": 1798536663230,
+   "mag": 3.1,
+   "depth": 11.32,
+   "place": "9 km WSW of Hermosa Beach, CA",
+   "lat": 33.8375,
+   "lon": -118.48666
+  },
+  {
+   "id": "aka2026ztjdid",
+   "time": 1798536971684,
+   "mag": 3.7,
+   "depth": 5,
+   "place": "95 km SE of King Cove, Alaska",
+   "lat": 54.364,
+   "lon": -161.453
+  },
+  {
+   "id": "ci41381847",
+   "time": 1798537012340,
+   "mag": 3.43,
+   "depth": 18.18,
+   "place": "44 km ENE of Ensenada, B.C., MX",
+   "lat": 31.978,
+   "lon": -116.16683
+  },
+  {
+   "id": "us7000u96w",
+   "time": 1798539679977,
+   "mag": 2.5,
+   "depth": 10,
+   "place": "72 km N of Eagle, Alaska",
+   "lat": 65.4353,
+   "lon": -141.254
+  },
+  {
+   "id": "aka2026ztlwcj",
+   "time": 1798541867616,
+   "mag": 2.7,
+   "depth": 93.9,
+   "place": "59 km NNW of Karluk, Alaska",
+   "lat": 58.082,
+   "lon": -154.733
+  },
+  {
+   "id": "aka2026ztntze",
+   "time": 1798545313469,
+   "mag": 2.6,
+   "depth": 0.3,
+   "place": "119 km WSW of Covenant Life, Alaska",
+   "lat": 58.922,
+   "lon": -137.888
+  },
+  {
+   "id": "us7000u97g",
+   "time": 1798550261976,
+   "mag": 5.3,
+   "depth": 10,
+   "place": "48 km E of ‘Ohonua, Tonga",
+   "lat": -21.3759,
+   "lon": -174.4942
+  },
+  {
+   "id": "aka2026ztqxhc",
+   "time": 1798550946346,
+   "mag": 2.9,
+   "depth": 81.7,
+   "place": "36 km W of Kalifornsky, Alaska",
+   "lat": 60.446,
+   "lon": -151.959
+  },
+  {
+   "id": "aka2026ztrqxc",
+   "time": 1798552302892,
+   "mag": 2.8,
+   "depth": 112.3,
+   "place": "8 km E of Healy, Alaska",
+   "lat": 63.867,
+   "lon": -148.793
+  },
+  {
+   "id": "us7000u97k",
+   "time": 1798552501796,
+   "mag": 4.1,
+   "depth": 102.733,
+   "place": "76 km S of Amahai, Indonesia",
+   "lat": -4.0357,
+   "lon": 128.9282
+  },
+  {
+   "id": "aka2026zttktv",
+   "time": 1798555478291,
+   "mag": 2.6,
+   "depth": 90.1,
+   "place": "27 km NW of Petersville, Alaska",
+   "lat": 62.655,
+   "lon": -151.182
+  },
+  {
+   "id": "aka2026zttvne",
+   "time": 1798556241076,
+   "mag": 3.2,
+   "depth": 27.7,
+   "place": "7 km NW of Hope, Alaska",
+   "lat": 60.97,
+   "lon": -149.713
+  },
+  {
+   "id": "us7000u97r",
+   "time": 1798556403655,
+   "mag": 4.3,
+   "depth": 82.313,
+   "place": "42 km SSE of Shikotan, Russia",
+   "lat": 43.428,
+   "lon": 146.8711
+  },
+  {
+   "id": "pr2026363000",
+   "time": 1798556572000,
+   "mag": 3.75,
+   "depth": 32,
+   "place": "148 km NNW of The Valley, Anguilla",
+   "lat": 19.4838,
+   "lon": -63.5113
+  },
+  {
+   "id": "us7000u97x",
+   "time": 1798560216896,
+   "mag": 4.5,
+   "depth": 10,
+   "place": "Bonin Islands, Japan region",
+   "lat": 27.4162,
+   "lon": 142.87
+  },
+  {
+   "id": "aka2026ztwtsy",
+   "time": 1798561495899,
+   "mag": 3.1,
+   "depth": 1,
+   "place": "67 km SE of Yakutat, Alaska",
+   "lat": 59.182,
+   "lon": -138.769
+  },
+  {
+   "id": "us7000u983",
+   "time": 1798563713715,
+   "mag": 5,
+   "depth": 77.242,
+   "place": "103 km W of Lata, Solomon Islands",
+   "lat": -10.6589,
+   "lon": 164.8563
+  },
+  {
+   "id": "us7000u98q",
+   "time": 1798572093938,
+   "mag": 4.3,
+   "depth": 424.851,
+   "place": "south of the Fiji Islands",
+   "lat": -24.9924,
+   "lon": -179.0639
+  },
+  {
+   "id": "us7000u99p",
+   "time": 1798584050903,
+   "mag": 4.4,
+   "depth": 73.396,
+   "place": "248 km NW of Tobelo, Indonesia",
+   "lat": 3.3405,
+   "lon": 126.4474
+  },
+  {
+   "id": "us7000u99t",
+   "time": 1798585964433,
+   "mag": 4.9,
+   "depth": 10,
+   "place": "South Sandwich Islands region",
+   "lat": -60.7182,
+   "lon": -25.9346
+  },
+  {
+   "id": "pr71542453",
+   "time": 1798587591820,
+   "mag": 2.86,
+   "depth": 13.72,
+   "place": "0 km NNW of Guánica, Puerto Rico",
+   "lat": 17.9778333333333,
+   "lon": -66.9101666666667
+  },
+  {
+   "id": "pr71542488",
+   "time": 1798588554670,
+   "mag": 2.5,
+   "depth": 8.81,
+   "place": "4 km SSE of Indios, Puerto Rico",
+   "lat": 17.9563333333333,
+   "lon": -66.797
+  }
+ ]
+}

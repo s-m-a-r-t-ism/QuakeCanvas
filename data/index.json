@@ -1,6 +1,14 @@
 {
  "days": [
   {
+   "date": "2026-12-29",
+   "count": 34,
+   "largest": {
+    "mag": 5.3,
+    "place": "48 km E of ‘Ohonua, Tonga"
+   }
+  },
+  {
    "date": "2026-12-28",
    "count": 37,
    "largest": {
