@@ -1,0 +1,600 @@
+{
+ "date": "2026-12-30",
+ "fetchedAt": "2026-12-31T00:30:58.511Z",
+ "quakes": [
+  {
+   "id": "aka2026zuotbs",
+   "time": 1798593839998,
+   "mag": 2.6,
+   "depth": 117.1,
+   "place": "62 km WNW of Ninilchik, Alaska",
+   "lat": 60.34,
+   "lon": -152.629
+  },
+  {
+   "id": "pr71542503",
+   "time": 1798594001440,
+   "mag": 3.03,
+   "depth": 13.82,
+   "place": "1 km S of Guánica, Puerto Rico",
+   "lat": 17.9606666666667,
+   "lon": -66.9081666666667
+  },
+  {
+   "id": "us7000u9ah",
+   "time": 1798596849215,
+   "mag": 5.1,
+   "depth": 10.321,
+   "place": "13 km SSE of Aomori, Japan",
+   "lat": 40.7188,
+   "lon": 140.8193
+  },
+  {
+   "id": "us7000u9b0",
+   "time": 1798598852553,
+   "mag": 3,
+   "depth": 10.043,
+   "place": "Rat Islands, Aleutian Islands, Alaska",
+   "lat": 51.8032,
+   "lon": 177.2761
+  },
+  {
+   "id": "us7000u9aq",
+   "time": 1798599339477,
+   "mag": 3.1,
+   "depth": 175.371,
+   "place": "63 km NE of Cold Bay, Alaska",
+   "lat": 55.6434,
+   "lon": -162.1171
+  },
+  {
+   "id": "us7000u9ap",
+   "time": 1798600930665,
+   "mag": 3,
+   "depth": 8.916,
+   "place": "289 km ESE of Attu Station, Alaska",
+   "lat": 51.8296,
+   "lon": 177.1026
+  },
+  {
+   "id": "nc75485636",
+   "time": 1798602134970,
+   "mag": 2.87,
+   "depth": 8.17000007629395,
+   "place": "3 km ENE of San Ramon, CA",
+   "lat": 37.7946662902832,
+   "lon": -121.949165344238
+  },
+  {
+   "id": "nc75485641",
+   "time": 1798602140630,
+   "mag": 2.78,
+   "depth": 8.44999980926514,
+   "place": "3 km NE of San Ramon, CA",
+   "lat": 37.7971649169922,
+   "lon": -121.950164794922
+  },
+  {
+   "id": "us7000u9an",
+   "time": 1798602490847,
+   "mag": 5,
+   "depth": 10,
+   "place": "West Chile Rise",
+   "lat": -40.9735,
+   "lon": -86.1878
+  },
+  {
+   "id": "us7000u9ay",
+   "time": 1798604567732,
+   "mag": 5.1,
+   "depth": 10,
+   "place": "88 km S of Lata, Solomon Islands",
+   "lat": -11.523,
+   "lon": 165.6935
+  },
+  {
+   "id": "us7000u9dj",
+   "time": 1798606407696,
+   "mag": 3.4,
+   "depth": 33.006,
+   "place": "147 km SW of Nikolski, Alaska",
+   "lat": 52.1607,
+   "lon": -170.6176
+  },
+  {
+   "id": "aka2026zuvyut",
+   "time": 1798606824359,
+   "mag": 3,
+   "depth": 71.7,
+   "place": "59 km WNW of Aleneva, Alaska",
+   "lat": 58.301,
+   "lon": -153.817
+  },
+  {
+   "id": "us7000u9bj",
+   "time": 1798611943532,
+   "mag": 4.2,
+   "depth": 10,
+   "place": "28 km WNW of Fry, Greece",
+   "lat": 35.4684,
+   "lon": 26.6123
+  },
+  {
+   "id": "pr71542528",
+   "time": 1798620188420,
+   "mag": 3.19,
+   "depth": 12.15,
+   "place": "0 km NNE of Guánica, Puerto Rico",
+   "lat": 17.9775,
+   "lon": -66.9055
+  },
+  {
+   "id": "aka2026zveekk",
+   "time": 1798621605184,
+   "mag": 2.5,
+   "depth": 11.3,
+   "place": "19 km WNW of Ivanof Bay, Alaska",
+   "lat": 55.95,
+   "lon": -159.775
+  },
+  {
+   "id": "aka2026zvexca",
+   "time": 1798622867914,
+   "mag": 3.8,
+   "depth": 5,
+   "place": "279 km ESE of Attu Station, Alaska",
+   "lat": 52.016,
+   "lon": 177.059
+  },
+  {
+   "id": "us7000u9c7",
+   "time": 1798622993830,
+   "mag": 4.1,
+   "depth": 448.679,
+   "place": "Kermadec Islands region",
+   "lat": -31.6097,
+   "lon": 179.3274
+  },
+  {
+   "id": "aka2026zvezsb",
+   "time": 1798623081478,
+   "mag": 2.8,
+   "depth": 23.5,
+   "place": "21 km S of Sunrise, Alaska",
+   "lat": 60.689,
+   "lon": -149.403
+  },
+  {
+   "id": "aka2026zvfawj",
+   "time": 1798623160556,
+   "mag": 2.6,
+   "depth": 6.7,
+   "place": "129 km SSW of Atka, Alaska",
+   "lat": 51.167,
+   "lon": -175.088
+  },
+  {
+   "id": "aka2026zvfmjl",
+   "time": 1798623955472,
+   "mag": 3.6,
+   "depth": 4.2,
+   "place": "284 km ESE of Attu Station, Alaska",
+   "lat": 51.958,
+   "lon": 177.11
+  },
+  {
+   "id": "aka2026zvftxi",
+   "time": 1798624482613,
+   "mag": 2.6,
+   "depth": 23.7,
+   "place": "60 km S of Adak, Alaska",
+   "lat": 51.336,
+   "lon": -176.494
+  },
+  {
+   "id": "aka2026zvgghe",
+   "time": 1798625336178,
+   "mag": 3.2,
+   "depth": 24.2,
+   "place": "100 km SSW of Unalaska, Alaska",
+   "lat": 53.007,
+   "lon": -166.962
+  },
+  {
+   "id": "us7000u9cf",
+   "time": 1798626128174,
+   "mag": 4.2,
+   "depth": 10,
+   "place": "3 km ENE of Shëngjin, Albania",
+   "lat": 41.8311,
+   "lon": 19.6341
+  },
+  {
+   "id": "aka2026zvidtr",
+   "time": 1798628829340,
+   "mag": 2.5,
+   "depth": 82.3,
+   "place": "16 km WSW of Petersville, Alaska",
+   "lat": 62.464,
+   "lon": -151.073
+  },
+  {
+   "id": "aka2026zvkoeu",
+   "time": 1798633087045,
+   "mag": 3.8,
+   "depth": 26.1,
+   "place": "87 km SSW of Nikolski, Alaska",
+   "lat": 52.209,
+   "lon": -169.356
+  },
+  {
+   "id": "aka2026zvlcdh",
+   "time": 1798634050760,
+   "mag": 3,
+   "depth": 18.4,
+   "place": "182 km WSW of Adak, Alaska",
+   "lat": 51.107,
+   "lon": -178.964
+  },
+  {
+   "id": "aka2026zvlevm",
+   "time": 1798634231275,
+   "mag": 2.9,
+   "depth": 17.6,
+   "place": "52 km SSE of Nikolski, Alaska",
+   "lat": 52.525,
+   "lon": -168.493
+  },
+  {
+   "id": "nc75485781",
+   "time": 1798635544710,
+   "mag": 2.54,
+   "depth": 2.72000002861023,
+   "place": "11 km NNW of Laytonville, CA",
+   "lat": 39.783332824707,
+   "lon": -123.532333374023
+  },
+  {
+   "id": "us7000u9d2",
+   "time": 1798636121538,
+   "mag": 6,
+   "depth": 186.875,
+   "place": "50 km WNW of San Antonio de los Cobres, Argentina",
+   "lat": -23.9806,
+   "lon": -66.7402
+  },
+  {
+   "id": "aka2026zvmqrr",
+   "time": 1798636849701,
+   "mag": 3.2,
+   "depth": 80,
+   "place": "63 km W of Karluk, Alaska",
+   "lat": 57.635,
+   "lon": -155.502
+  },
+  {
+   "id": "us7000u9dr",
+   "time": 1798638701092,
+   "mag": 3.2,
+   "depth": 9.217,
+   "place": "Rat Islands, Aleutian Islands, Alaska",
+   "lat": 51.7825,
+   "lon": 177.3524
+  },
+  {
+   "id": "us7000u9d9",
+   "time": 1798639867320,
+   "mag": 4.6,
+   "depth": 78.414,
+   "place": "11 km N of Cortes, Philippines",
+   "lat": 9.3879,
+   "lon": 126.1867
+  },
+  {
+   "id": "us7000u9da",
+   "time": 1798640230809,
+   "mag": 4.3,
+   "depth": 134.629,
+   "place": "37 km ESE of Khorugh, Tajikistan",
+   "lat": 37.3451,
+   "lon": 71.94
+  },
+  {
+   "id": "us7000u9ds",
+   "time": 1798642774631,
+   "mag": 2.9,
+   "depth": 32.498,
+   "place": "93 km SW of Atka, Alaska",
+   "lat": 51.5417,
+   "lon": -175.0631
+  },
+  {
+   "id": "aka2026zvqqkh",
+   "time": 1798644033761,
+   "mag": 2.8,
+   "depth": 23.4,
+   "place": "98 km SE of Akutan, Alaska",
+   "lat": 53.477,
+   "lon": -164.784
+  },
+  {
+   "id": "aka2026zvqqyr",
+   "time": 1798644066825,
+   "mag": 2.8,
+   "depth": 2.3,
+   "place": "23 km SSW of Egegik, Alaska",
+   "lat": 58.027,
+   "lon": -157.565
+  },
+  {
+   "id": "us7000u9df",
+   "time": 1798644418186,
+   "mag": 4.6,
+   "depth": 52.553,
+   "place": "28 km S of Palaióchora, Greece",
+   "lat": 34.9781,
+   "lon": 23.6644
+  },
+  {
+   "id": "us7000u9dt",
+   "time": 1798645312496,
+   "mag": 3.5,
+   "depth": 10,
+   "place": "Rat Islands, Aleutian Islands, Alaska",
+   "lat": 51.3787,
+   "lon": 177.2486
+  },
+  {
+   "id": "aka2026zvrmux",
+   "time": 1798645577350,
+   "mag": 2.5,
+   "depth": 130.4,
+   "place": "67 km SE of Kokhanok, Alaska",
+   "lat": 59.025,
+   "lon": -153.91
+  },
+  {
+   "id": "us7000u9du",
+   "time": 1798646221985,
+   "mag": 3.7,
+   "depth": 17.806,
+   "place": "92 km SSE of Akutan, Alaska",
+   "lat": 53.3881,
+   "lon": -165.1412
+  },
+  {
+   "id": "us7000u9dv",
+   "time": 1798646788759,
+   "mag": 2.8,
+   "depth": 35,
+   "place": "97 km SSE of Akutan, Alaska",
+   "lat": 53.3583,
+   "lon": -165.0817
+  },
+  {
+   "id": "aka2026zvscvo",
+   "time": 1798646912606,
+   "mag": 2.7,
+   "depth": 29.4,
+   "place": "89 km SSE of Akutan, Alaska",
+   "lat": 53.415,
+   "lon": -165.169
+  },
+  {
+   "id": "aka2026zvsqle",
+   "time": 1798647626784,
+   "mag": 2.7,
+   "depth": 18.1,
+   "place": "151 km SW of Adak, Alaska",
+   "lat": 51.086,
+   "lon": -178.421
+  },
+  {
+   "id": "us7000u9dw",
+   "time": 1798648279072,
+   "mag": 3.2,
+   "depth": 2.284,
+   "place": "96 km SSE of Akutan, Alaska",
+   "lat": 53.3429,
+   "lon": -165.165
+  },
+  {
+   "id": "aka2026zvtdys",
+   "time": 1798648563670,
+   "mag": 2.5,
+   "depth": 27.9,
+   "place": "43 km SSW of Karluk, Alaska",
+   "lat": 57.236,
+   "lon": -154.821
+  },
+  {
+   "id": "us7000u9dy",
+   "time": 1798651076266,
+   "mag": 4.4,
+   "depth": 163.865,
+   "place": "70 km ENE of San Pedro de Atacama, Chile",
+   "lat": -22.6002,
+   "lon": -67.6064
+  },
+  {
+   "id": "us7000u9g2",
+   "time": 1798651420011,
+   "mag": 3.2,
+   "depth": 12.795,
+   "place": "283 km ESE of Attu Station, Alaska",
+   "lat": 52.098,
+   "lon": 177.1747
+  },
+  {
+   "id": "nm60629806",
+   "time": 1798653656710,
+   "mag": 3.14,
+   "depth": 7.33,
+   "place": "4 km N of Ridgely, Tennessee",
+   "lat": 36.3071666666667,
+   "lon": -89.4788333333333
+  },
+  {
+   "id": "us7000u9ec",
+   "time": 1798654982959,
+   "mag": 4.8,
+   "depth": 10,
+   "place": "232 km ENE of Neiafu, Tonga",
+   "lat": -17.577,
+   "lon": -172.0961
+  },
+  {
+   "id": "pr71542573",
+   "time": 1798655200180,
+   "mag": 2.67,
+   "depth": 12.54,
+   "place": "5 km NNW of Quebradillas, Puerto Rico",
+   "lat": 18.5145,
+   "lon": -66.9638333333333
+  },
+  {
+   "id": "nc75485896",
+   "time": 1798656020740,
+   "mag": 2.57,
+   "depth": 14.6199998855591,
+   "place": "16 km SW of Round Valley, CA",
+   "lat": 37.3325004577637,
+   "lon": -118.7431640625
+  },
+  {
+   "id": "aka2026zvybij",
+   "time": 1798657378888,
+   "mag": 2.5,
+   "depth": 19.9,
+   "place": "46 km SSW of Glacier View, Alaska",
+   "lat": 61.417,
+   "lon": -147.939
+  },
+  {
+   "id": "pr71542578",
+   "time": 1798658584410,
+   "mag": 2.82,
+   "depth": 36.99,
+   "place": "4 km NW of Orocovis, Puerto Rico",
+   "lat": 18.2538333333333,
+   "lon": -66.4213333333333
+  },
+  {
+   "id": "nn00928712",
+   "time": 1798659623227,
+   "mag": 2.7,
+   "depth": 4.4753,
+   "place": "38 km S of Mina, Nevada",
+   "lat": 38.0467,
+   "lon": -118.05
+  },
+  {
+   "id": "us7000u9ey",
+   "time": 1798660610098,
+   "mag": 5.1,
+   "depth": 10,
+   "place": "South Indian Ocean",
+   "lat": -12.6749,
+   "lon": 88.2862
+  },
+  {
+   "id": "aka2026zwardo",
+   "time": 1798662065641,
+   "mag": 2.7,
+   "depth": 76.4,
+   "place": "37 km W of Anchor Point, Alaska",
+   "lat": 59.767,
+   "lon": -152.49
+  },
+  {
+   "id": "us7000u9f6",
+   "time": 1798662318091,
+   "mag": 5.4,
+   "depth": 105.919,
+   "place": "62 km NNE of Hihifo, Tonga",
+   "lat": -15.3972,
+   "lon": -173.6792
+  },
+  {
+   "id": "us7000u9fb",
+   "time": 1798663306170,
+   "mag": 4.5,
+   "depth": 72.831,
+   "place": "5 km N of Ahuehuepan, Mexico",
+   "lat": 18.0594,
+   "lon": -99.496
+  },
+  {
+   "id": "us7000u9gl",
+   "time": 1798665592347,
+   "mag": 3.3,
+   "depth": 35,
+   "place": "81 km SSE of Akutan, Alaska",
+   "lat": 53.4712,
+   "lon": -165.2342
+  },
+  {
+   "id": "us7000u9fv",
+   "time": 1798665899949,
+   "mag": 4.6,
+   "depth": 10,
+   "place": "central Mid-Atlantic Ridge",
+   "lat": -0.1716,
+   "lon": -18.1903
+  },
+  {
+   "id": "us7000u9fs",
+   "time": 1798666086345,
+   "mag": 4,
+   "depth": 10,
+   "place": "110 km NE of Bāfq, Iran",
+   "lat": 32.418,
+   "lon": 56.0779
+  },
+  {
+   "id": "se60629871",
+   "time": 1798666161840,
+   "mag": 2.58,
+   "depth": 14.03,
+   "place": "8 km NNE of Middlesboro, Kentucky",
+   "lat": 36.683,
+   "lon": -83.6911666666667
+  },
+  {
+   "id": "aka2026zwdtug",
+   "time": 1798667651256,
+   "mag": 2.7,
+   "depth": 21.9,
+   "place": "91 km SSE of Akutan, Alaska",
+   "lat": 53.397,
+   "lon": -165.16
+  },
+  {
+   "id": "pr71542593",
+   "time": 1798667708490,
+   "mag": 3.04,
+   "depth": 16.92,
+   "place": "11 km NW of Rincón, Puerto Rico",
+   "lat": 18.4185,
+   "lon": -67.3275
+  },
+  {
+   "id": "us7000u9gt",
+   "time": 1798667975421,
+   "mag": 2.8,
+   "depth": 10,
+   "place": "239 km WSW of Adak, Alaska",
+   "lat": 51.4621,
+   "lon": 179.9676
+  },
+  {
+   "id": "aka2026zweahn",
+   "time": 1798668098279,
+   "mag": 2.6,
+   "depth": 21.6,
+   "place": "75 km SSE of Unalaska, Alaska",
+   "lat": 53.261,
+   "lon": -166.036
+  }
+ ]
+}

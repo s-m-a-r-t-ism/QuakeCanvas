@@ -1,6 +1,14 @@
 {
  "days": [
   {
+   "date": "2026-12-30",
+   "count": 66,
+   "largest": {
+    "mag": 6,
+    "place": "50 km WNW of San Antonio de los Cobres, Argentina"
+   }
+  },
+  {
    "date": "2026-12-29",
    "count": 34,
    "largest": {
