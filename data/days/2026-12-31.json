@@ -1,0 +1,519 @@
+{
+ "date": "2026-12-31",
+ "fetchedAt": "2027-01-01T00:30:59.839Z",
+ "quakes": [
+  {
+   "id": "us7000u9hi",
+   "time": 1798676136703,
+   "mag": 4.1,
+   "depth": 43.934,
+   "place": "28 km WNW of La Ligua, Chile",
+   "lat": -32.3645,
+   "lon": -71.5172
+  },
+  {
+   "id": "hv75091952",
+   "time": 1798676268630,
+   "mag": 2.53,
+   "depth": 33.44,
+   "place": "2 km SW of Pāhala, Hawaii",
+   "lat": 19.1808333333333,
+   "lon": -155.4945
+  },
+  {
+   "id": "aka2026zwitar",
+   "time": 1798676595864,
+   "mag": 2.7,
+   "depth": 11.9,
+   "place": "93 km SSE of Akutan, Alaska",
+   "lat": 53.372,
+   "lon": -165.187
+  },
+  {
+   "id": "us7000u9hn",
+   "time": 1798677372002,
+   "mag": 4.6,
+   "depth": 626.047,
+   "place": "273 km E of Levuka, Fiji",
+   "lat": -17.9585,
+   "lon": -178.1052
+  },
+  {
+   "id": "aka2026zwjsxw",
+   "time": 1798678389615,
+   "mag": 3.5,
+   "depth": 159.8,
+   "place": "55 km ESE of King Salmon, Alaska",
+   "lat": 58.444,
+   "lon": -155.84
+  },
+  {
+   "id": "aka2026zwjvsg",
+   "time": 1798678580336,
+   "mag": 3.3,
+   "depth": 1.4,
+   "place": "236 km WSW of Adak, Alaska",
+   "lat": 51.486,
+   "lon": -179.998
+  },
+  {
+   "id": "us7000u9hu",
+   "time": 1798682764773,
+   "mag": 4.5,
+   "depth": 10,
+   "place": "Southwest Indian Ridge",
+   "lat": -31.2906,
+   "lon": 58.3831
+  },
+  {
+   "id": "us7000u9hv",
+   "time": 1798683420127,
+   "mag": 6,
+   "depth": 67,
+   "place": "144 km S of Boyolangu, Indonesia",
+   "lat": -9.4194,
+   "lon": 111.8264
+  },
+  {
+   "id": "nc75486026",
+   "time": 1798684069260,
+   "mag": 2.67,
+   "depth": 2.79999995231628,
+   "place": "3 km ESE of The Geysers, CA",
+   "lat": 38.7641677856445,
+   "lon": -122.729835510254
+  },
+  {
+   "id": "aka2026zwnzhu",
+   "time": 1798686025413,
+   "mag": 2.6,
+   "depth": 55.4,
+   "place": "38 km SSE of Funny River, Alaska",
+   "lat": 60.197,
+   "lon": -150.443
+  },
+  {
+   "id": "pr71542618",
+   "time": 1798686964520,
+   "mag": 3.34,
+   "depth": 10.83,
+   "place": "3 km E of Maria Antonia, Puerto Rico",
+   "lat": 17.977,
+   "lon": -66.8573333333333
+  },
+  {
+   "id": "aka2026zwqgfh",
+   "time": 1798690102806,
+   "mag": 2.6,
+   "depth": 58.8,
+   "place": "26 km SSW of Nanwalek, Alaska",
+   "lat": 59.126,
+   "lon": -152.025
+  },
+  {
+   "id": "ci41382367",
+   "time": 1798691437050,
+   "mag": 3.16,
+   "depth": 10.31,
+   "place": "10 km WSW of Manhattan Beach, CA",
+   "lat": 33.84033,
+   "lon": -118.50517
+  },
+  {
+   "id": "aka2026zwrhra",
+   "time": 1798691996735,
+   "mag": 2.6,
+   "depth": 140.2,
+   "place": "55 km ENE of Pedro Bay, Alaska",
+   "lat": 60.01,
+   "lon": -153.227
+  },
+  {
+   "id": "us7000u9jb",
+   "time": 1798692578826,
+   "mag": 4.6,
+   "depth": 10,
+   "place": "15 km SSW of Methóni, Greece",
+   "lat": 36.693,
+   "lon": 21.6329
+  },
+  {
+   "id": "aka2026zwsxek",
+   "time": 1798694872978,
+   "mag": 2.6,
+   "depth": 149.7,
+   "place": "73 km ENE of Port Alsworth, Alaska",
+   "lat": 60.341,
+   "lon": -153.013
+  },
+  {
+   "id": "aka2026zwtjxe",
+   "time": 1798695753887,
+   "mag": 2.5,
+   "depth": 1.7,
+   "place": "37 km NNW of Paxson, Alaska",
+   "lat": 63.406,
+   "lon": -145.848
+  },
+  {
+   "id": "us7000u9k8",
+   "time": 1798696007370,
+   "mag": 2.8,
+   "depth": 30.108,
+   "place": "68 km SSW of Adak, Alaska",
+   "lat": 51.2923,
+   "lon": -176.974
+  },
+  {
+   "id": "us7000u9jm",
+   "time": 1798697134897,
+   "mag": 4.3,
+   "depth": 121.73,
+   "place": "7 km ENE of Palaiá Epídavros, Greece",
+   "lat": 37.6731,
+   "lon": 23.2284
+  },
+  {
+   "id": "aka2026zwvbpq",
+   "time": 1798698778593,
+   "mag": 3.9,
+   "depth": 19.9,
+   "place": "37 km NNW of Valdez, Alaska",
+   "lat": 61.453,
+   "lon": -146.57
+  },
+  {
+   "id": "us7000u9k0",
+   "time": 1798699459787,
+   "mag": 4.7,
+   "depth": 10,
+   "place": "23 km ESE of Flor de Cacao, Mexico",
+   "lat": 16.0463,
+   "lon": -90.2528
+  },
+  {
+   "id": "us7000u9ke",
+   "time": 1798703262677,
+   "mag": 4.3,
+   "depth": 10,
+   "place": "127 km NNE of Savannah Bight, Honduras",
+   "lat": 17.4359,
+   "lon": -85.2235
+  },
+  {
+   "id": "aka2026zwygpy",
+   "time": 1798704524109,
+   "mag": 2.5,
+   "depth": 16,
+   "place": "85 km NNW of Aleneva, Alaska",
+   "lat": 58.729,
+   "lon": -153.621
+  },
+  {
+   "id": "aka2026zwyyrw",
+   "time": 1798705774604,
+   "mag": 2.6,
+   "depth": 70.6,
+   "place": "40 km SW of Nanwalek, Alaska",
+   "lat": 59.136,
+   "lon": -152.484
+  },
+  {
+   "id": "aka2026zwzeqi",
+   "time": 1798706185079,
+   "mag": 2.6,
+   "depth": 3,
+   "place": "102 km N of Yakutat, Alaska",
+   "lat": 60.462,
+   "lon": -139.553
+  },
+  {
+   "id": "hv75092147",
+   "time": 1798706892580,
+   "mag": 2.84,
+   "depth": 29.91,
+   "place": "2 km WSW of Pāhala, Hawaii",
+   "lat": 19.1988333333333,
+   "lon": -155.497333333333
+  },
+  {
+   "id": "aka2026zwzske",
+   "time": 1798707143869,
+   "mag": 2.5,
+   "depth": 20,
+   "place": "92 km SSE of Akutan, Alaska",
+   "lat": 53.379,
+   "lon": -165.198
+  },
+  {
+   "id": "aka2026zwztmk",
+   "time": 1798707220257,
+   "mag": 3.9,
+   "depth": 5,
+   "place": "240 km ESE of Chiniak, Alaska",
+   "lat": 56.712,
+   "lon": -148.672
+  },
+  {
+   "id": "aka2026zxboit",
+   "time": 1798710455137,
+   "mag": 2.6,
+   "depth": 14.1,
+   "place": "36 km NNE of Chenega, Alaska",
+   "lat": 60.377,
+   "lon": -147.812
+  },
+  {
+   "id": "aka2026zxbssn",
+   "time": 1798710758369,
+   "mag": 3.8,
+   "depth": 39.8,
+   "place": "Rat Islands, Aleutian Islands, Alaska",
+   "lat": 51.382,
+   "lon": 178.741
+  },
+  {
+   "id": "aka2026zxcjcu",
+   "time": 1798711896464,
+   "mag": 3,
+   "depth": 6.8,
+   "place": "104 km SE of Akutan, Alaska",
+   "lat": 53.537,
+   "lon": -164.558
+  },
+  {
+   "id": "aka2026zxejej",
+   "time": 1798715474202,
+   "mag": 2.9,
+   "depth": 12.6,
+   "place": "95 km SSE of Sand Point, Alaska",
+   "lat": 54.546,
+   "lon": -159.907
+  },
+  {
+   "id": "aka2026zxewep",
+   "time": 1798716402347,
+   "mag": 3,
+   "depth": 22,
+   "place": "60 km SSE of Atka, Alaska",
+   "lat": 51.699,
+   "lon": -173.834
+  },
+  {
+   "id": "aka2026zxfdrx",
+   "time": 1798716913978,
+   "mag": 2.5,
+   "depth": 10.7,
+   "place": "41 km S of False Pass, Alaska",
+   "lat": 54.486,
+   "lon": -163.294
+  },
+  {
+   "id": "us7000u9kz",
+   "time": 1798717024620,
+   "mag": 5.1,
+   "depth": 25.572,
+   "place": "248 km ESE of Biak, Indonesia",
+   "lat": -2.1748,
+   "lon": 138.0829
+  },
+  {
+   "id": "nc75486196",
+   "time": 1798718940300,
+   "mag": 3.3,
+   "depth": 4.90000009536743,
+   "place": "32 km NE of Pinnacles, CA",
+   "lat": 36.7531661987305,
+   "lon": -120.918167114258
+  },
+  {
+   "id": "us7000u9l8",
+   "time": 1798722165928,
+   "mag": 4.7,
+   "depth": 10,
+   "place": "73 km SW of Lixoúri, Greece",
+   "lat": 37.7929,
+   "lon": 19.781
+  },
+  {
+   "id": "aka2026zxjlqu",
+   "time": 1798724663172,
+   "mag": 2.6,
+   "depth": 58.6,
+   "place": "5 km NNE of Nikolaevsk, Alaska",
+   "lat": 59.858,
+   "lon": -151.59
+  },
+  {
+   "id": "aka2026zxkyiw",
+   "time": 1798727350188,
+   "mag": 2.5,
+   "depth": 54.5,
+   "place": "39 km SW of Karluk, Alaska",
+   "lat": 57.278,
+   "lon": -154.84
+  },
+  {
+   "id": "aka2026zxltmq",
+   "time": 1798728812724,
+   "mag": 2.8,
+   "depth": 127.1,
+   "place": "66 km ESE of Denali National Park, Alaska",
+   "lat": 63.293,
+   "lon": -150.506
+  },
+  {
+   "id": "aka2026zxmhvv",
+   "time": 1798729797361,
+   "mag": 2.5,
+   "depth": 22.3,
+   "place": "52 km ESE of Cordova, Alaska",
+   "lat": 60.31,
+   "lon": -144.92
+  },
+  {
+   "id": "aka2026zxodar",
+   "time": 1798733063624,
+   "mag": 2.6,
+   "depth": 17.8,
+   "place": "98 km SSE of Sand Point, Alaska",
+   "lat": 54.469,
+   "lon": -160.169
+  },
+  {
+   "id": "aka2026zxounr",
+   "time": 1798734273392,
+   "mag": 2.9,
+   "depth": 10.2,
+   "place": "47 km E of Yakutat, Alaska",
+   "lat": 59.622,
+   "lon": -138.907
+  },
+  {
+   "id": "aka2026zxpgkk",
+   "time": 1798735092184,
+   "mag": 2.7,
+   "depth": 89.7,
+   "place": "36 km NW of Petersville, Alaska",
+   "lat": 62.758,
+   "lon": -151.207
+  },
+  {
+   "id": "aka2026zxqghw",
+   "time": 1798736888197,
+   "mag": 2.6,
+   "depth": 50.6,
+   "place": "21 km NNW of Willow, Alaska",
+   "lat": 61.933,
+   "lon": -150.149
+  },
+  {
+   "id": "aka2026zxqisp",
+   "time": 1798737058239,
+   "mag": 2.5,
+   "depth": 135.3,
+   "place": "38 km WSW of Healy, Alaska",
+   "lat": 63.745,
+   "lon": -149.713
+  },
+  {
+   "id": "aka2026zxrouj",
+   "time": 1798739273216,
+   "mag": 2.6,
+   "depth": 49.1,
+   "place": "55 km E of Chase, Alaska",
+   "lat": 62.54,
+   "lon": -149.043
+  },
+  {
+   "id": "aka2026zxsdwj",
+   "time": 1798740316727,
+   "mag": 2.7,
+   "depth": 16.4,
+   "place": "16 km SSE of Valdez, Alaska",
+   "lat": 60.997,
+   "lon": -146.222
+  },
+  {
+   "id": "aka2026zxspps",
+   "time": 1798741130981,
+   "mag": 2.8,
+   "depth": 15.6,
+   "place": "110 km ESE of Akutan, Alaska",
+   "lat": 53.713,
+   "lon": -164.257
+  },
+  {
+   "id": "ci41382551",
+   "time": 1798741580270,
+   "mag": 2.98,
+   "depth": 11.62,
+   "place": "11 km WSW of Manhattan Beach, CA",
+   "lat": 33.83917,
+   "lon": -118.51667
+  },
+  {
+   "id": "aka2026zxtabi",
+   "time": 1798742084009,
+   "mag": 2.5,
+   "depth": 4.3,
+   "place": "56 km S of Ivanof Bay, Alaska",
+   "lat": 55.404,
+   "lon": -159.318
+  },
+  {
+   "id": "aka2026zxtdyz",
+   "time": 1798742122967,
+   "mag": 2.8,
+   "depth": 4.7,
+   "place": "84 km SSW of Cordova, Alaska",
+   "lat": 59.827,
+   "lon": -146.253
+  },
+  {
+   "id": "aka2026zxvnfz",
+   "time": 1798746364151,
+   "mag": 2.6,
+   "depth": 125.8,
+   "place": "36 km E of Pedro Bay, Alaska",
+   "lat": 59.791,
+   "lon": -153.45
+  },
+  {
+   "id": "aka2026zxxirh",
+   "time": 1798749636470,
+   "mag": 2.5,
+   "depth": 5,
+   "place": "52 km SSE of Denali National Park, Alaska",
+   "lat": 63.087,
+   "lon": -151.453
+  },
+  {
+   "id": "aka2026zxxxvf",
+   "time": 1798750690883,
+   "mag": 3.3,
+   "depth": 11,
+   "place": "78 km SE of Perryville, Alaska",
+   "lat": 55.374,
+   "lon": -158.331
+  },
+  {
+   "id": "pr71542688",
+   "time": 1798755127690,
+   "mag": 3.08,
+   "depth": 3.76,
+   "place": "73 km NW of San Antonio, Puerto Rico",
+   "lat": 18.9263333333333,
+   "lon": -67.6215
+  },
+  {
+   "id": "us7000u9p8",
+   "time": 1798757262370,
+   "mag": 4.8,
+   "depth": 72.812,
+   "place": "92 km SSE of Lakatoro, Vanuatu",
+   "lat": -16.8127,
+   "lon": 167.8677
+  }
+ ]
+}

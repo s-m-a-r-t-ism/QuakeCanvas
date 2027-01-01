@@ -1,6 +1,14 @@
 {
  "days": [
   {
+   "date": "2026-12-31",
+   "count": 57,
+   "largest": {
+    "mag": 6,
+    "place": "144 km S of Boyolangu, Indonesia"
+   }
+  },
+  {
    "date": "2026-12-30",
    "count": 66,
    "largest": {
