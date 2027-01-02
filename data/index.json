@@ -1,6 +1,14 @@
 {
  "days": [
   {
+   "date": "2027-01-01",
+   "count": 40,
+   "largest": {
+    "mag": 5.4,
+    "place": "80 km WNW of Kirakira, Solomon Islands"
+   }
+  },
+  {
    "date": "2026-12-31",
    "count": 57,
    "largest": {
